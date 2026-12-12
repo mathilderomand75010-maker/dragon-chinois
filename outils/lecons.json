@@ -1,66 +1,230 @@
 [
  {
-  "titre": "数字 · Les nombres (1 à 10)",
+  "titre": "动起来 · Bouger comme l'oie",
   "mots": [
    {
-    "hanzi": "一",
-    "pinyin": "yī",
-    "fr": "un",
-    "emoji": "1️⃣"
+    "hanzi": "鸡",
+    "pinyin": "jī",
+    "fr": "la poule",
+    "emoji": "🐔"
    },
    {
-    "hanzi": "二",
-    "pinyin": "èr",
-    "fr": "deux",
-    "emoji": "2️⃣"
+    "hanzi": "毛",
+    "pinyin": "máo",
+    "fr": "les plumes, les poils",
+    "emoji": "🪶"
    },
    {
-    "hanzi": "三",
-    "pinyin": "sān",
-    "fr": "trois",
-    "emoji": "3️⃣"
+    "hanzi": "飞",
+    "pinyin": "fēi",
+    "fr": "voler",
+    "emoji": "🕊️"
    },
    {
-    "hanzi": "四",
-    "pinyin": "sì",
-    "fr": "quatre",
-    "emoji": "4️⃣"
+    "hanzi": "走",
+    "pinyin": "zǒu",
+    "fr": "marcher",
+    "emoji": "🚶"
    },
    {
-    "hanzi": "五",
-    "pinyin": "wǔ",
-    "fr": "cinq",
-    "emoji": "5️⃣"
+    "hanzi": "跑",
+    "pinyin": "pǎo",
+    "fr": "courir",
+    "emoji": "🏃"
    },
    {
-    "hanzi": "六",
-    "pinyin": "liù",
-    "fr": "six",
-    "emoji": "6️⃣"
+    "hanzi": "唱",
+    "pinyin": "chàng",
+    "fr": "chanter",
+    "emoji": "🎤"
    },
    {
-    "hanzi": "七",
-    "pinyin": "qī",
-    "fr": "sept",
-    "emoji": "7️⃣"
+    "hanzi": "歌",
+    "pinyin": "gē",
+    "fr": "la chanson",
+    "emoji": "🎶"
    },
    {
-    "hanzi": "八",
-    "pinyin": "bā",
-    "fr": "huit",
-    "emoji": "8️⃣"
+    "hanzi": "身",
+    "pinyin": "shēn",
+    "fr": "le corps",
+    "emoji": "🧍"
    },
    {
-    "hanzi": "九",
-    "pinyin": "jiǔ",
-    "fr": "neuf",
-    "emoji": "9️⃣"
+    "hanzi": "体",
+    "pinyin": "tǐ",
+    "fr": "le corps (身体)",
+    "emoji": "🤸"
    },
    {
-    "hanzi": "十",
-    "pinyin": "shí",
-    "fr": "dix",
-    "emoji": "🔟"
+    "hanzi": "动",
+    "pinyin": "dòng",
+    "fr": "bouger",
+    "emoji": "💃"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "鹅",
+    "pinyin": "é",
+    "fr": "l'oie",
+    "emoji": "🦢"
+   },
+   {
+    "hanzi": "天",
+    "pinyin": "tiān",
+    "fr": "le ciel",
+    "emoji": "☁️"
+   },
+   {
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "fr": "l'eau",
+    "emoji": "💧"
+   },
+   {
+    "hanzi": "白",
+    "pinyin": "bái",
+    "fr": "blanc",
+    "emoji": "⚪"
+   }
+  ],
+  "poeme": {
+   "titre": "咏鹅 · Chanson de l'oie",
+   "auteur": "骆宾王 Luo Binwang (vers 640-684), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "鹅，鹅，鹅，",
+     "pinyin": "É, é, é,",
+     "fr": "Oie, oie, oie,",
+     "emoji": "🦢",
+     "morceaux": [
+      [
+       "鹅鹅鹅",
+       "é é é",
+       "oie, oie, oie"
+      ]
+     ]
+    },
+    {
+     "hanzi": "曲项向天歌。",
+     "pinyin": "qū xiàng xiàng tiān gē.",
+     "fr": "le cou courbé, elle chante vers le ciel.",
+     "emoji": "🦢🎶",
+     "morceaux": [
+      [
+       "曲项",
+       "qū xiàng",
+       "le cou courbé"
+      ],
+      [
+       "向天歌",
+       "xiàng tiān gē",
+       "chante vers le ciel"
+      ]
+     ]
+    },
+    {
+     "hanzi": "白毛浮绿水，",
+     "pinyin": "Bái máo fú lǜ shuǐ,",
+     "fr": "Ses plumes blanches flottent sur l'eau verte,",
+     "emoji": "🪶💧",
+     "morceaux": [
+      [
+       "白毛",
+       "bái máo",
+       "les plumes blanches"
+      ],
+      [
+       "浮绿水",
+       "fú lǜ shuǐ",
+       "flottent sur l'eau verte"
+      ]
+     ]
+    },
+    {
+     "hanzi": "红掌拨清波。",
+     "pinyin": "hóng zhǎng bō qīng bō.",
+     "fr": "ses pattes rouges remuent les vagues claires.",
+     "emoji": "🌊",
+     "morceaux": [
+      [
+       "红掌",
+       "hóng zhǎng",
+       "les pattes rouges"
+      ],
+      [
+       "拨清波",
+       "bō qīng bō",
+       "remuent l'eau claire"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "titre": "数一数 · Compter plus loin",
+  "mots": [
+   {
+    "hanzi": "零",
+    "pinyin": "líng",
+    "fr": "zéro",
+    "emoji": "0️⃣"
+   },
+   {
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "fr": "deux (deux choses)",
+    "emoji": "✌️"
+   },
+   {
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "fr": "cent",
+    "emoji": "💯"
+   },
+   {
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "fr": "combien ?",
+    "emoji": "🧮"
+   },
+   {
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "fr": "l'âge, … ans",
+    "emoji": "🎂"
+   },
+   {
+    "hanzi": "半",
+    "pinyin": "bàn",
+    "fr": "la moitié",
+    "emoji": "🌗"
+   },
+   {
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "fr": "le yuan (l'argent)",
+    "emoji": "🪙"
+   },
+   {
+    "hanzi": "号",
+    "pinyin": "hào",
+    "fr": "le numéro, la date",
+    "emoji": "🔢"
+   },
+   {
+    "hanzi": "第",
+    "pinyin": "dì",
+    "fr": "premier, deuxième…",
+    "emoji": "🥇"
+   },
+   {
+    "hanzi": "次",
+    "pinyin": "cì",
+    "fr": "la fois",
+    "emoji": "🔁"
    }
   ],
   "vocab": [
@@ -175,163 +339,168 @@
   }
  },
  {
-  "titre": "大白鹅 · La grande oie blanche",
+  "titre": "他是谁 · Qui est-ce ?",
   "mots": [
    {
-    "hanzi": "大",
-    "pinyin": "dà",
-    "fr": "grand",
-    "emoji": "🐘"
+    "hanzi": "他",
+    "pinyin": "tā",
+    "fr": "lui, il",
+    "emoji": "👦"
    },
    {
-    "hanzi": "小",
-    "pinyin": "xiǎo",
-    "fr": "petit",
-    "emoji": "🐭"
+    "hanzi": "她",
+    "pinyin": "tā",
+    "fr": "elle",
+    "emoji": "👧"
    },
    {
-    "hanzi": "白",
-    "pinyin": "bái",
-    "fr": "blanc",
-    "emoji": "⚪"
+    "hanzi": "们",
+    "pinyin": "men",
+    "fr": "(pluriel) nous, vous, eux",
+    "emoji": "👥"
    },
    {
-    "hanzi": "水",
-    "pinyin": "shuǐ",
-    "fr": "l'eau",
-    "emoji": "💧"
+    "hanzi": "谁",
+    "pinyin": "shéi",
+    "fr": "qui ?",
+    "emoji": "🕵️"
    },
    {
-    "hanzi": "天",
-    "pinyin": "tiān",
-    "fr": "le ciel",
-    "emoji": "☁️"
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "fr": "ceci, ici",
+    "emoji": "👇"
    },
    {
-    "hanzi": "马",
-    "pinyin": "mǎ",
-    "fr": "le cheval",
-    "emoji": "🐴"
+    "hanzi": "那",
+    "pinyin": "nà",
+    "fr": "cela, là-bas",
+    "emoji": "👉"
    },
    {
-    "hanzi": "牛",
-    "pinyin": "niú",
-    "fr": "la vache, le bœuf",
-    "emoji": "🐮"
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "fr": "tous, tout",
+    "emoji": "🙌"
    },
    {
-    "hanzi": "鸡",
-    "pinyin": "jī",
-    "fr": "la poule",
-    "emoji": "🐔"
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "fr": "lequel ? où ?",
+    "emoji": "🤔"
    },
    {
-    "hanzi": "毛",
-    "pinyin": "máo",
-    "fr": "les plumes, les poils",
-    "emoji": "🪶"
+    "hanzi": "些",
+    "pinyin": "xiē",
+    "fr": "quelques",
+    "emoji": "🫘"
    },
    {
-    "hanzi": "歌",
-    "pinyin": "gē",
-    "fr": "la chanson",
-    "emoji": "🎶"
+    "hanzi": "也",
+    "pinyin": "yě",
+    "fr": "aussi",
+    "emoji": "➕"
    }
   ],
   "vocab": [
    {
-    "hanzi": "鹅",
-    "pinyin": "é",
-    "fr": "l'oie",
-    "emoji": "🦢"
+    "hanzi": "小娃",
+    "pinyin": "xiǎo wá",
+    "fr": "le petit enfant",
+    "emoji": "🧒"
    },
    {
-    "hanzi": "红",
-    "pinyin": "hóng",
-    "fr": "rouge",
-    "emoji": "🔴"
+    "hanzi": "白莲",
+    "pinyin": "bái lián",
+    "fr": "le lotus blanc",
+    "emoji": "🪷"
    },
    {
-    "hanzi": "绿",
-    "pinyin": "lǜ",
-    "fr": "vert",
-    "emoji": "🟢"
+    "hanzi": "回",
+    "pinyin": "huí",
+    "fr": "revenir",
+    "emoji": "🔙"
    },
    {
-    "hanzi": "唱歌",
-    "pinyin": "chàng gē",
-    "fr": "chanter",
-    "emoji": "🎤"
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "fr": "s'ouvrir",
+    "emoji": "🔓"
    }
   ],
   "poeme": {
-   "titre": "咏鹅 · Chanson de l'oie",
-   "auteur": "骆宾王 Luo Binwang (vers 640-684), dynastie Tang",
+   "titre": "池上 · Sur l'étang",
+   "auteur": "白居易 Bai Juyi (772-846), dynastie Tang",
    "lignes": [
     {
-     "hanzi": "鹅，鹅，鹅，",
-     "pinyin": "É, é, é,",
-     "fr": "Oie, oie, oie,",
-     "emoji": "🦢",
+     "hanzi": "小娃撑小艇，",
+     "pinyin": "Xiǎo wá chēng xiǎo tǐng,",
+     "fr": "Un petit enfant pousse une petite barque,",
+     "emoji": "🧒🛶",
      "morceaux": [
       [
-       "鹅鹅鹅",
-       "é é é",
-       "oie, oie, oie"
+       "小娃",
+       "xiǎo wá",
+       "le petit enfant"
+      ],
+      [
+       "撑小艇",
+       "chēng xiǎo tǐng",
+       "pousse une petite barque"
       ]
      ]
     },
     {
-     "hanzi": "曲项向天歌。",
-     "pinyin": "qū xiàng xiàng tiān gē.",
-     "fr": "le cou courbé, elle chante vers le ciel.",
-     "emoji": "🦢🎶",
+     "hanzi": "偷采白莲回。",
+     "pinyin": "tōu cǎi bái lián huí.",
+     "fr": "il revient en cachette avec des lotus blancs.",
+     "emoji": "🪷",
      "morceaux": [
       [
-       "曲项",
-       "qū xiàng",
-       "le cou courbé"
+       "偷采",
+       "tōu cǎi",
+       "cueille en cachette"
       ],
       [
-       "向天歌",
-       "xiàng tiān gē",
-       "chante vers le ciel"
+       "白莲回",
+       "bái lián huí",
+       "revient avec des lotus blancs"
       ]
      ]
     },
     {
-     "hanzi": "白毛浮绿水，",
-     "pinyin": "Bái máo fú lǜ shuǐ,",
-     "fr": "Ses plumes blanches flottent sur l'eau verte,",
-     "emoji": "🪶💧",
+     "hanzi": "不解藏踪迹，",
+     "pinyin": "Bù jiě cáng zōng jì,",
+     "fr": "Il ne sait pas cacher ses traces :",
+     "emoji": "🙈",
      "morceaux": [
       [
-       "白毛",
-       "bái máo",
-       "les plumes blanches"
+       "不解",
+       "bù jiě",
+       "il ne sait pas"
       ],
       [
-       "浮绿水",
-       "fú lǜ shuǐ",
-       "flottent sur l'eau verte"
+       "藏踪迹",
+       "cáng zōng jì",
+       "cacher ses traces"
       ]
      ]
     },
     {
-     "hanzi": "红掌拨清波。",
-     "pinyin": "hóng zhǎng bō qīng bō.",
-     "fr": "ses pattes rouges remuent les vagues claires.",
-     "emoji": "🌊",
+     "hanzi": "浮萍一道开。",
+     "pinyin": "fú píng yí dào kāi.",
+     "fr": "dans les plantes de l'eau, un chemin s'ouvre.",
+     "emoji": "🌿",
      "morceaux": [
       [
-       "红掌",
-       "hóng zhǎng",
-       "les pattes rouges"
+       "浮萍",
+       "fú píng",
+       "les plantes de l'eau"
       ],
       [
-       "拨清波",
-       "bō qīng bō",
-       "remuent l'eau claire"
+       "一道开",
+       "yí dào kāi",
+       "un chemin s'ouvre"
       ]
      ]
     }
@@ -339,218 +508,13 @@
   }
  },
  {
-  "titre": "画 · Le tableau",
+  "titre": "晚上 · Le soir",
   "mots": [
-   {
-    "hanzi": "人",
-    "pinyin": "rén",
-    "fr": "la personne",
-    "emoji": "🧑"
-   },
-   {
-    "hanzi": "口",
-    "pinyin": "kǒu",
-    "fr": "la bouche",
-    "emoji": "👄"
-   },
-   {
-    "hanzi": "山",
-    "pinyin": "shān",
-    "fr": "la montagne",
-    "emoji": "⛰️"
-   },
-   {
-    "hanzi": "花",
-    "pinyin": "huā",
-    "fr": "la fleur",
-    "emoji": "🌸"
-   },
-   {
-    "hanzi": "看",
-    "pinyin": "kàn",
-    "fr": "regarder",
-    "emoji": "👀"
-   },
-   {
-    "hanzi": "听",
-    "pinyin": "tīng",
-    "fr": "écouter",
-    "emoji": "👂"
-   },
-   {
-    "hanzi": "有",
-    "pinyin": "yǒu",
-    "fr": "avoir, il y a",
-    "emoji": "🤲"
-   },
-   {
-    "hanzi": "来",
-    "pinyin": "lái",
-    "fr": "venir",
-    "emoji": "👋"
-   },
-   {
-    "hanzi": "不",
-    "pinyin": "bù",
-    "fr": "non, ne… pas",
-    "emoji": "🙅"
-   },
-   {
-    "hanzi": "远",
-    "pinyin": "yuǎn",
-    "fr": "loin",
-    "emoji": "🔭"
-   }
-  ],
-  "vocab": [
-   {
-    "hanzi": "鸟",
-    "pinyin": "niǎo",
-    "fr": "l'oiseau",
-    "emoji": "🐦"
-   },
-   {
-    "hanzi": "春",
-    "pinyin": "chūn",
-    "fr": "le printemps",
-    "emoji": "🌷"
-   },
-   {
-    "hanzi": "近",
-    "pinyin": "jìn",
-    "fr": "près",
-    "emoji": "🤏"
-   },
-   {
-    "hanzi": "声",
-    "pinyin": "shēng",
-    "fr": "le bruit, le son",
-    "emoji": "🔊"
-   }
-  ],
-  "poeme": {
-   "titre": "画 · Le tableau",
-   "auteur": "attribué à 王维 Wang Wei (vers 701-761), dynastie Tang",
-   "lignes": [
-    {
-     "hanzi": "远看山有色，",
-     "pinyin": "Yuǎn kàn shān yǒu sè,",
-     "fr": "De loin, on voit les couleurs de la montagne,",
-     "emoji": "⛰️",
-     "morceaux": [
-      [
-       "远看",
-       "yuǎn kàn",
-       "de loin, on voit"
-      ],
-      [
-       "山有色",
-       "shān yǒu sè",
-       "la montagne en couleurs"
-      ]
-     ]
-    },
-    {
-     "hanzi": "近听水无声。",
-     "pinyin": "jìn tīng shuǐ wú shēng.",
-     "fr": "de près, on écoute : l'eau ne fait pas de bruit.",
-     "emoji": "💧",
-     "morceaux": [
-      [
-       "近听",
-       "jìn tīng",
-       "de près, on écoute"
-      ],
-      [
-       "水无声",
-       "shuǐ wú shēng",
-       "l'eau sans bruit"
-      ]
-     ]
-    },
-    {
-     "hanzi": "春去花还在，",
-     "pinyin": "Chūn qù huā hái zài,",
-     "fr": "Le printemps s'en va, la fleur est encore là,",
-     "emoji": "🌸",
-     "morceaux": [
-      [
-       "春去",
-       "chūn qù",
-       "le printemps s'en va"
-      ],
-      [
-       "花还在",
-       "huā hái zài",
-       "la fleur est encore là"
-      ]
-     ]
-    },
-    {
-     "hanzi": "人来鸟不惊。",
-     "pinyin": "rén lái niǎo bù jīng.",
-     "fr": "quelqu'un arrive, l'oiseau n'a pas peur.",
-     "emoji": "🐦",
-     "morceaux": [
-      [
-       "人来",
-       "rén lái",
-       "quelqu'un arrive"
-      ],
-      [
-       "鸟不惊",
-       "niǎo bù jīng",
-       "l'oiseau n'a pas peur"
-      ]
-     ]
-    }
-   ]
-  }
- },
- {
-  "titre": "静夜思 · Nuit tranquille",
-  "mots": [
-   {
-    "hanzi": "日",
-    "pinyin": "rì",
-    "fr": "le soleil, le jour",
-    "emoji": "☀️"
-   },
-   {
-    "hanzi": "月",
-    "pinyin": "yuè",
-    "fr": "la lune",
-    "emoji": "🌙"
-   },
-   {
-    "hanzi": "星",
-    "pinyin": "xīng",
-    "fr": "l'étoile",
-    "emoji": "⭐"
-   },
    {
     "hanzi": "床",
     "pinyin": "chuáng",
     "fr": "le lit",
     "emoji": "🛏️"
-   },
-   {
-    "hanzi": "明",
-    "pinyin": "míng",
-    "fr": "clair, lumineux",
-    "emoji": "💡"
-   },
-   {
-    "hanzi": "前",
-    "pinyin": "qián",
-    "fr": "devant",
-    "emoji": "⬆️"
-   },
-   {
-    "hanzi": "晚",
-    "pinyin": "wǎn",
-    "fr": "le soir",
-    "emoji": "🌆"
    },
    {
     "hanzi": "睡",
@@ -561,14 +525,50 @@
    {
     "hanzi": "觉",
     "pinyin": "jiào",
-    "fr": "le sommeil",
+    "fr": "le sommeil (睡觉 : dormir)",
     "emoji": "💤"
+   },
+   {
+    "hanzi": "晚",
+    "pinyin": "wǎn",
+    "fr": "le soir",
+    "emoji": "🌆"
+   },
+   {
+    "hanzi": "前",
+    "pinyin": "qián",
+    "fr": "devant, avant",
+    "emoji": "⬆️"
+   },
+   {
+    "hanzi": "后",
+    "pinyin": "hòu",
+    "fr": "derrière, après",
+    "emoji": "↩️"
+   },
+   {
+    "hanzi": "今",
+    "pinyin": "jīn",
+    "fr": "aujourd'hui",
+    "emoji": "📆"
    },
    {
     "hanzi": "年",
     "pinyin": "nián",
     "fr": "l'année",
-    "emoji": "📅"
+    "emoji": "🗓️"
+   },
+   {
+    "hanzi": "时",
+    "pinyin": "shí",
+    "fr": "le moment, l'heure",
+    "emoji": "⏰"
+   },
+   {
+    "hanzi": "候",
+    "pinyin": "hòu",
+    "fr": "le moment (时候)",
+    "emoji": "⏳"
    }
   ],
   "vocab": [
@@ -677,387 +677,13 @@
   }
  },
  {
-  "titre": "春晓 · Matin de printemps",
+  "titre": "东南西北 · Les directions",
   "mots": [
-   {
-    "hanzi": "风",
-    "pinyin": "fēng",
-    "fr": "le vent",
-    "emoji": "🌬️"
-   },
-   {
-    "hanzi": "雨",
-    "pinyin": "yǔ",
-    "fr": "la pluie",
-    "emoji": "🌧️"
-   },
-   {
-    "hanzi": "冷",
-    "pinyin": "lěng",
-    "fr": "froid",
-    "emoji": "🥶"
-   },
-   {
-    "hanzi": "热",
-    "pinyin": "rè",
-    "fr": "chaud",
-    "emoji": "🥵"
-   },
-   {
-    "hanzi": "早",
-    "pinyin": "zǎo",
-    "fr": "tôt, le matin",
-    "emoji": "🌅"
-   },
-   {
-    "hanzi": "多",
-    "pinyin": "duō",
-    "fr": "beaucoup",
-    "emoji": "🍇"
-   },
-   {
-    "hanzi": "少",
-    "pinyin": "shǎo",
-    "fr": "peu",
-    "emoji": "🤏"
-   },
-   {
-    "hanzi": "气",
-    "pinyin": "qì",
-    "fr": "l'air",
-    "emoji": "💨"
-   },
-   {
-    "hanzi": "知",
-    "pinyin": "zhī",
-    "fr": "savoir",
-    "emoji": "💡"
-   },
-   {
-    "hanzi": "道",
-    "pinyin": "dào",
-    "fr": "le chemin ; dire",
-    "emoji": "🛤️"
-   }
-  ],
-  "vocab": [
-   {
-    "hanzi": "春",
-    "pinyin": "chūn",
-    "fr": "le printemps",
-    "emoji": "🌷"
-   },
-   {
-    "hanzi": "鸟",
-    "pinyin": "niǎo",
-    "fr": "l'oiseau",
-    "emoji": "🐦"
-   },
-   {
-    "hanzi": "夜",
-    "pinyin": "yè",
-    "fr": "la nuit",
-    "emoji": "🌃"
-   },
-   {
-    "hanzi": "花",
-    "pinyin": "huā",
-    "fr": "la fleur",
-    "emoji": "🌸"
-   },
-   {
-    "hanzi": "多少",
-    "pinyin": "duō shǎo",
-    "fr": "combien",
-    "emoji": "🔢"
-   }
-  ],
-  "poeme": {
-   "titre": "春晓 · Matin de printemps",
-   "auteur": "孟浩然 Meng Haoran (689-740), dynastie Tang",
-   "lignes": [
-    {
-     "hanzi": "春眠不觉晓，",
-     "pinyin": "Chūn mián bù jué xiǎo,",
-     "fr": "Au printemps, je dors sans voir l'aube,",
-     "emoji": "😴🌷",
-     "morceaux": [
-      [
-       "春眠",
-       "chūn mián",
-       "sommeil de printemps"
-      ],
-      [
-       "不觉晓",
-       "bù jué xiǎo",
-       "sans voir l'aube"
-      ]
-     ]
-    },
-    {
-     "hanzi": "处处闻啼鸟。",
-     "pinyin": "chù chù wén tí niǎo.",
-     "fr": "partout, j'entends chanter les oiseaux.",
-     "emoji": "🐦🎶",
-     "morceaux": [
-      [
-       "处处",
-       "chù chù",
-       "partout"
-      ],
-      [
-       "闻啼鸟",
-       "wén tí niǎo",
-       "j'entends les oiseaux"
-      ]
-     ]
-    },
-    {
-     "hanzi": "夜来风雨声，",
-     "pinyin": "Yè lái fēng yǔ shēng,",
-     "fr": "Cette nuit, le bruit du vent et de la pluie,",
-     "emoji": "🌬️🌧️",
-     "morceaux": [
-      [
-       "夜来",
-       "yè lái",
-       "pendant la nuit"
-      ],
-      [
-       "风雨声",
-       "fēng yǔ shēng",
-       "le bruit du vent et de la pluie"
-      ]
-     ]
-    },
-    {
-     "hanzi": "花落知多少。",
-     "pinyin": "huā luò zhī duō shǎo.",
-     "fr": "combien de fleurs sont tombées ?",
-     "emoji": "🌸🍂",
-     "morceaux": [
-      [
-       "花落",
-       "huā luò",
-       "les fleurs tombées"
-      ],
-      [
-       "知多少",
-       "zhī duō shǎo",
-       "qui sait combien"
-      ]
-     ]
-    }
-   ]
-  }
- },
- {
-  "titre": "悯农 · Le riz du paysan",
-  "mots": [
-   {
-    "hanzi": "米",
-    "pinyin": "mǐ",
-    "fr": "le riz (grain)",
-    "emoji": "🌾"
-   },
-   {
-    "hanzi": "饭",
-    "pinyin": "fàn",
-    "fr": "le repas, le riz cuit",
-    "emoji": "🍚"
-   },
-   {
-    "hanzi": "菜",
-    "pinyin": "cài",
-    "fr": "les légumes, le plat",
-    "emoji": "🥬"
-   },
-   {
-    "hanzi": "果",
-    "pinyin": "guǒ",
-    "fr": "le fruit",
-    "emoji": "🍎"
-   },
-   {
-    "hanzi": "蛋",
-    "pinyin": "dàn",
-    "fr": "l'œuf",
-    "emoji": "🥚"
-   },
-   {
-    "hanzi": "肉",
-    "pinyin": "ròu",
-    "fr": "la viande",
-    "emoji": "🍖"
-   },
-   {
-    "hanzi": "面",
-    "pinyin": "miàn",
-    "fr": "les nouilles",
-    "emoji": "🍜"
-   },
-   {
-    "hanzi": "茶",
-    "pinyin": "chá",
-    "fr": "le thé",
-    "emoji": "🍵"
-   },
-   {
-    "hanzi": "吃",
-    "pinyin": "chī",
-    "fr": "manger",
-    "emoji": "😋"
-   },
-   {
-    "hanzi": "喝",
-    "pinyin": "hē",
-    "fr": "boire",
-    "emoji": "🥤"
-   }
-  ],
-  "vocab": [
-   {
-    "hanzi": "日",
-    "pinyin": "rì",
-    "fr": "le soleil",
-    "emoji": "☀️"
-   },
-   {
-    "hanzi": "土",
-    "pinyin": "tǔ",
-    "fr": "la terre",
-    "emoji": "🟫"
-   },
-   {
-    "hanzi": "中午",
-    "pinyin": "zhōng wǔ",
-    "fr": "midi",
-    "emoji": "🕛"
-   },
-   {
-    "hanzi": "辛苦",
-    "pinyin": "xīn kǔ",
-    "fr": "dur, fatigant",
-    "emoji": "💪"
-   }
-  ],
-  "poeme": {
-   "titre": "悯农 · Pitié pour les paysans",
-   "auteur": "李绅 Li Shen (772-846), dynastie Tang",
-   "lignes": [
-    {
-     "hanzi": "锄禾日当午，",
-     "pinyin": "Chú hé rì dāng wǔ,",
-     "fr": "Il bine le riz sous le soleil de midi,",
-     "emoji": "👨‍🌾☀️",
-     "morceaux": [
-      [
-       "锄禾",
-       "chú hé",
-       "biner les plants"
-      ],
-      [
-       "日当午",
-       "rì dāng wǔ",
-       "le soleil de midi"
-      ]
-     ]
-    },
-    {
-     "hanzi": "汗滴禾下土。",
-     "pinyin": "hàn dī hé xià tǔ.",
-     "fr": "sa sueur coule sur la terre des plants.",
-     "emoji": "💦",
-     "morceaux": [
-      [
-       "汗滴",
-       "hàn dī",
-       "la sueur coule"
-      ],
-      [
-       "禾下土",
-       "hé xià tǔ",
-       "sur la terre des plants"
-      ]
-     ]
-    },
-    {
-     "hanzi": "谁知盘中餐，",
-     "pinyin": "Shéi zhī pán zhōng cān,",
-     "fr": "Qui sait que, dans notre assiette,",
-     "emoji": "🍚",
-     "morceaux": [
-      [
-       "谁知",
-       "shéi zhī",
-       "qui sait"
-      ],
-      [
-       "盘中餐",
-       "pán zhōng cān",
-       "le repas dans l'assiette"
-      ]
-     ]
-    },
-    {
-     "hanzi": "粒粒皆辛苦。",
-     "pinyin": "lì lì jiē xīn kǔ.",
-     "fr": "chaque grain est un dur travail ?",
-     "emoji": "🌾",
-     "morceaux": [
-      [
-       "粒粒",
-       "lì lì",
-       "chaque grain"
-      ],
-      [
-       "皆辛苦",
-       "jiē xīn kǔ",
-       "est un dur travail"
-      ]
-     ]
-    }
-   ]
-  }
- },
- {
-  "titre": "江南 · Les lotus du Sud",
-  "mots": [
-   {
-    "hanzi": "上",
-    "pinyin": "shàng",
-    "fr": "en haut",
-    "emoji": "⬆️"
-   },
-   {
-    "hanzi": "下",
-    "pinyin": "xià",
-    "fr": "en bas",
-    "emoji": "⬇️"
-   },
-   {
-    "hanzi": "中",
-    "pinyin": "zhōng",
-    "fr": "au milieu",
-    "emoji": "🎯"
-   },
-   {
-    "hanzi": "左",
-    "pinyin": "zuǒ",
-    "fr": "à gauche",
-    "emoji": "⬅️"
-   },
-   {
-    "hanzi": "右",
-    "pinyin": "yòu",
-    "fr": "à droite",
-    "emoji": "➡️"
-   },
    {
     "hanzi": "东",
     "pinyin": "dōng",
     "fr": "l'est",
-    "emoji": "🌅"
+    "emoji": "🌄"
    },
    {
     "hanzi": "西",
@@ -1078,10 +704,40 @@
     "emoji": "❄️"
    },
    {
-    "hanzi": "里",
-    "pinyin": "lǐ",
-    "fr": "dedans",
-    "emoji": "📦"
+    "hanzi": "边",
+    "pinyin": "biān",
+    "fr": "le côté, le bord",
+    "emoji": "🔲"
+   },
+   {
+    "hanzi": "旁",
+    "pinyin": "páng",
+    "fr": "à côté",
+    "emoji": "↔️"
+   },
+   {
+    "hanzi": "外",
+    "pinyin": "wài",
+    "fr": "dehors",
+    "emoji": "🏞️"
+   },
+   {
+    "hanzi": "间",
+    "pinyin": "jiān",
+    "fr": "entre ; la pièce",
+    "emoji": "🚪"
+   },
+   {
+    "hanzi": "方",
+    "pinyin": "fāng",
+    "fr": "le carré ; la direction",
+    "emoji": "🟥"
+   },
+   {
+    "hanzi": "京",
+    "pinyin": "jīng",
+    "fr": "la capitale (Pékin)",
+    "emoji": "🏯"
    }
   ],
   "vocab": [
@@ -1207,8 +863,245 @@
   }
  },
  {
-  "titre": "夜宿山寺 · La tour très haute",
+  "titre": "你好吗 · Comment ça va ?",
   "mots": [
+   {
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "fr": "froid",
+    "emoji": "🥶"
+   },
+   {
+    "hanzi": "热",
+    "pinyin": "rè",
+    "fr": "chaud",
+    "emoji": "🥵"
+   },
+   {
+    "hanzi": "饿",
+    "pinyin": "è",
+    "fr": "avoir faim",
+    "emoji": "🤤"
+   },
+   {
+    "hanzi": "渴",
+    "pinyin": "kě",
+    "fr": "avoir soif",
+    "emoji": "💧"
+   },
+   {
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "fr": "fatigué",
+    "emoji": "🥱"
+   },
+   {
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "fr": "rapide",
+    "emoji": "🐇"
+   },
+   {
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "fr": "lent",
+    "emoji": "🐢"
+   },
+   {
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "fr": "occupé",
+    "emoji": "📋"
+   },
+   {
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "fr": "vraiment",
+    "emoji": "✅"
+   },
+   {
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "fr": "très",
+    "emoji": "💪"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "梅花",
+    "pinyin": "méi huā",
+    "fr": "la fleur de prunier",
+    "emoji": "🌸"
+   },
+   {
+    "hanzi": "雪",
+    "pinyin": "xuě",
+    "fr": "la neige",
+    "emoji": "❄️"
+   },
+   {
+    "hanzi": "香",
+    "pinyin": "xiāng",
+    "fr": "le parfum",
+    "emoji": "👃"
+   },
+   {
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "fr": "fleurir",
+    "emoji": "🌼"
+   }
+  ],
+  "poeme": {
+   "titre": "梅花 · Les fleurs de prunier",
+   "auteur": "王安石 Wang Anshi (1021-1086), dynastie Song",
+   "lignes": [
+    {
+     "hanzi": "墙角数枝梅，",
+     "pinyin": "Qiáng jiǎo shù zhī méi,",
+     "fr": "Au coin du mur, quelques branches de prunier",
+     "emoji": "🧱🌸",
+     "morceaux": [
+      [
+       "墙角",
+       "qiáng jiǎo",
+       "au coin du mur"
+      ],
+      [
+       "数枝梅",
+       "shù zhī méi",
+       "quelques branches de prunier"
+      ]
+     ]
+    },
+    {
+     "hanzi": "凌寒独自开。",
+     "pinyin": "líng hán dú zì kāi.",
+     "fr": "fleurissent toutes seules dans le froid.",
+     "emoji": "🥶🌸",
+     "morceaux": [
+      [
+       "凌寒",
+       "líng hán",
+       "malgré le froid"
+      ],
+      [
+       "独自开",
+       "dú zì kāi",
+       "fleurissent toutes seules"
+      ]
+     ]
+    },
+    {
+     "hanzi": "遥知不是雪，",
+     "pinyin": "Yáo zhī bú shì xuě,",
+     "fr": "De loin, on sait que ce n'est pas de la neige,",
+     "emoji": "❄️",
+     "morceaux": [
+      [
+       "遥知",
+       "yáo zhī",
+       "de loin, on sait"
+      ],
+      [
+       "不是雪",
+       "bú shì xuě",
+       "ce n'est pas de la neige"
+      ]
+     ]
+    },
+    {
+     "hanzi": "为有暗香来。",
+     "pinyin": "wèi yǒu àn xiāng lái.",
+     "fr": "car un doux parfum arrive jusqu'à nous.",
+     "emoji": "👃",
+     "morceaux": [
+      [
+       "为有",
+       "wèi yǒu",
+       "car il y a"
+      ],
+      [
+       "暗香来",
+       "àn xiāng lái",
+       "un doux parfum qui arrive"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "titre": "买东西 · Faire les courses",
+  "mots": [
+   {
+    "hanzi": "门",
+    "pinyin": "mén",
+    "fr": "la porte",
+    "emoji": "🚪"
+   },
+   {
+    "hanzi": "杯",
+    "pinyin": "bēi",
+    "fr": "le verre, la tasse",
+    "emoji": "☕"
+   },
+   {
+    "hanzi": "衣",
+    "pinyin": "yī",
+    "fr": "le vêtement",
+    "emoji": "👕"
+   },
+   {
+    "hanzi": "服",
+    "pinyin": "fú",
+    "fr": "les habits (衣服)",
+    "emoji": "👗"
+   },
+   {
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "fr": "l'argent",
+    "emoji": "💰"
+   },
+   {
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "fr": "acheter",
+    "emoji": "🛒"
+   },
+   {
+    "hanzi": "店",
+    "pinyin": "diàn",
+    "fr": "le magasin",
+    "emoji": "🏪"
+   },
+   {
+    "hanzi": "楼",
+    "pinyin": "lóu",
+    "fr": "l'immeuble, l'étage",
+    "emoji": "🏢"
+   },
+   {
+    "hanzi": "桌",
+    "pinyin": "zhuō",
+    "fr": "la table",
+    "emoji": "🍽️"
+   },
+   {
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "fr": "cher",
+    "emoji": "💎"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "高",
+    "pinyin": "gāo",
+    "fr": "haut",
+    "emoji": "🦒"
+   },
    {
     "hanzi": "手",
     "pinyin": "shǒu",
@@ -1216,84 +1109,16 @@
     "emoji": "✋"
    },
    {
-    "hanzi": "我",
-    "pinyin": "wǒ",
-    "fr": "moi, je",
-    "emoji": "🙋"
-   },
-   {
-    "hanzi": "你",
-    "pinyin": "nǐ",
-    "fr": "toi, tu",
-    "emoji": "🫵"
-   },
-   {
-    "hanzi": "他",
-    "pinyin": "tā",
-    "fr": "lui, il",
-    "emoji": "👦"
-   },
-   {
-    "hanzi": "她",
-    "pinyin": "tā",
-    "fr": "elle",
-    "emoji": "👧"
-   },
-   {
-    "hanzi": "好",
-    "pinyin": "hǎo",
-    "fr": "bien, bon",
-    "emoji": "👍"
-   },
-   {
-    "hanzi": "高",
-    "pinyin": "gāo",
-    "fr": "haut, grand",
-    "emoji": "🦒"
-   },
-   {
-    "hanzi": "说",
-    "pinyin": "shuō",
-    "fr": "parler, dire",
-    "emoji": "🗣️"
-   },
-   {
-    "hanzi": "话",
-    "pinyin": "huà",
-    "fr": "la parole",
-    "emoji": "💬"
-   },
-   {
-    "hanzi": "们",
-    "pinyin": "men",
-    "fr": "(pluriel) nous, vous…",
-    "emoji": "👥"
-   }
-  ],
-  "vocab": [
-   {
-    "hanzi": "楼",
-    "pinyin": "lóu",
-    "fr": "la tour, l'étage",
-    "emoji": "🏢"
-   },
-   {
-    "hanzi": "星星",
-    "pinyin": "xīng xing",
-    "fr": "les étoiles",
-    "emoji": "✨"
+    "hanzi": "星",
+    "pinyin": "xīng",
+    "fr": "l'étoile",
+    "emoji": "⭐"
    },
    {
     "hanzi": "天上",
     "pinyin": "tiān shàng",
     "fr": "dans le ciel",
     "emoji": "☁️"
-   },
-   {
-    "hanzi": "人",
-    "pinyin": "rén",
-    "fr": "la personne",
-    "emoji": "🧑"
    }
   ],
   "poeme": {
@@ -1376,14 +1201,8 @@
   }
  },
  {
-  "titre": "登鹳雀楼 · En haut de la tour",
+  "titre": "去哪儿 · Où va-t-on ?",
   "mots": [
-   {
-    "hanzi": "门",
-    "pinyin": "mén",
-    "fr": "la porte",
-    "emoji": "🚪"
-   },
    {
     "hanzi": "车",
     "pinyin": "chē",
@@ -1397,28 +1216,16 @@
     "emoji": "🛣️"
    },
    {
-    "hanzi": "家",
-    "pinyin": "jiā",
-    "fr": "la maison, la famille",
-    "emoji": "🏠"
+    "hanzi": "站",
+    "pinyin": "zhàn",
+    "fr": "la gare, l'arrêt",
+    "emoji": "🚏"
    },
    {
-    "hanzi": "楼",
-    "pinyin": "lóu",
-    "fr": "l'étage, l'immeuble",
-    "emoji": "🏢"
-   },
-   {
-    "hanzi": "开",
-    "pinyin": "kāi",
-    "fr": "ouvrir",
-    "emoji": "🔓"
-   },
-   {
-    "hanzi": "走",
-    "pinyin": "zǒu",
-    "fr": "marcher",
-    "emoji": "🚶"
+    "hanzi": "机",
+    "pinyin": "jī",
+    "fr": "la machine (飞机 : l'avion)",
+    "emoji": "✈️"
    },
    {
     "hanzi": "进",
@@ -1435,8 +1242,26 @@
    {
     "hanzi": "回",
     "pinyin": "huí",
-    "fr": "revenir, rentrer",
+    "fr": "rentrer",
     "emoji": "🔙"
+   },
+   {
+    "hanzi": "到",
+    "pinyin": "dào",
+    "fr": "arriver",
+    "emoji": "🏁"
+   },
+   {
+    "hanzi": "从",
+    "pinyin": "cóng",
+    "fr": "depuis, à partir de",
+    "emoji": "🚩"
+   },
+   {
+    "hanzi": "汽",
+    "pinyin": "qì",
+    "fr": "la vapeur (汽车 : la voiture)",
+    "emoji": "♨️"
    }
   ],
   "vocab": [
@@ -1545,43 +1370,31 @@
   }
  },
  {
-  "titre": "寻隐者不遇 · Le maître dans la montagne",
+  "titre": "上课 · En classe",
   "mots": [
    {
-    "hanzi": "书",
-    "pinyin": "shū",
-    "fr": "le livre",
-    "emoji": "📖"
+    "hanzi": "校",
+    "pinyin": "xiào",
+    "fr": "l'école",
+    "emoji": "🏫"
    },
    {
-    "hanzi": "字",
-    "pinyin": "zì",
-    "fr": "le caractère",
-    "emoji": "🈶"
-   },
-   {
-    "hanzi": "老",
-    "pinyin": "lǎo",
-    "fr": "vieux",
-    "emoji": "👴"
+    "hanzi": "班",
+    "pinyin": "bān",
+    "fr": "la classe",
+    "emoji": "🎒"
    },
    {
     "hanzi": "师",
     "pinyin": "shī",
-    "fr": "le maître",
+    "fr": "le maître, la maîtresse",
     "emoji": "🧑‍🏫"
    },
    {
-    "hanzi": "学",
-    "pinyin": "xué",
-    "fr": "apprendre",
-    "emoji": "🎓"
-   },
-   {
-    "hanzi": "生",
-    "pinyin": "shēng",
-    "fr": "naître ; l'élève",
-    "emoji": "🐣"
+    "hanzi": "课",
+    "pinyin": "kè",
+    "fr": "le cours",
+    "emoji": "📓"
    },
    {
     "hanzi": "写",
@@ -1590,22 +1403,223 @@
     "emoji": "✍️"
    },
    {
-    "hanzi": "读",
-    "pinyin": "dú",
-    "fr": "lire",
-    "emoji": "📚"
+    "hanzi": "字",
+    "pinyin": "zì",
+    "fr": "le caractère",
+    "emoji": "🈶"
    },
    {
     "hanzi": "问",
     "pinyin": "wèn",
     "fr": "demander",
-    "emoji": "❓"
+    "emoji": "🙋"
    },
    {
-    "hanzi": "校",
-    "pinyin": "xiào",
-    "fr": "l'école",
-    "emoji": "🏫"
+    "hanzi": "答",
+    "pinyin": "dá",
+    "fr": "répondre",
+    "emoji": "🗨️"
+   },
+   {
+    "hanzi": "习",
+    "pinyin": "xí",
+    "fr": "s'exercer (学习 : étudier)",
+    "emoji": "📝"
+   },
+   {
+    "hanzi": "考",
+    "pinyin": "kǎo",
+    "fr": "l'examen",
+    "emoji": "📋"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "儿童",
+    "pinyin": "ér tóng",
+    "fr": "les enfants",
+    "emoji": "🧒"
+   },
+   {
+    "hanzi": "草",
+    "pinyin": "cǎo",
+    "fr": "l'herbe",
+    "emoji": "🌱"
+   },
+   {
+    "hanzi": "东风",
+    "pinyin": "dōng fēng",
+    "fr": "le vent d'est",
+    "emoji": "🌬️"
+   },
+   {
+    "hanzi": "纸鸢",
+    "pinyin": "zhǐ yuān",
+    "fr": "le cerf-volant",
+    "emoji": "🪁"
+   }
+  ],
+  "poeme": {
+   "titre": "村居 · La vie au village",
+   "auteur": "高鼎 Gao Ding (1828-1880), dynastie Qing",
+   "lignes": [
+    {
+     "hanzi": "草长莺飞二月天，",
+     "pinyin": "Cǎo zhǎng yīng fēi èr yuè tiān,",
+     "fr": "L'herbe pousse, les oiseaux volent, c'est le printemps ;",
+     "emoji": "🌱🐦",
+     "morceaux": [
+      [
+       "草长",
+       "cǎo zhǎng",
+       "l'herbe pousse"
+      ],
+      [
+       "莺飞",
+       "yīng fēi",
+       "les oiseaux volent"
+      ],
+      [
+       "二月天",
+       "èr yuè tiān",
+       "au deuxième mois"
+      ]
+     ]
+    },
+    {
+     "hanzi": "拂堤杨柳醉春烟。",
+     "pinyin": "fú dī yáng liǔ zuì chūn yān.",
+     "fr": "les saules caressent la digue dans la brume.",
+     "emoji": "🌳🌫️",
+     "morceaux": [
+      [
+       "拂堤",
+       "fú dī",
+       "caressent la digue"
+      ],
+      [
+       "杨柳",
+       "yáng liǔ",
+       "les saules"
+      ],
+      [
+       "醉春烟",
+       "zuì chūn yān",
+       "dans la brume du printemps"
+      ]
+     ]
+    },
+    {
+     "hanzi": "儿童散学归来早，",
+     "pinyin": "Ér tóng sàn xué guī lái zǎo,",
+     "fr": "Les enfants sortent tôt de l'école",
+     "emoji": "🧒🏫",
+     "morceaux": [
+      [
+       "儿童",
+       "ér tóng",
+       "les enfants"
+      ],
+      [
+       "散学",
+       "sàn xué",
+       "sortent de l'école"
+      ],
+      [
+       "归来早",
+       "guī lái zǎo",
+       "rentrent tôt"
+      ]
+     ]
+    },
+    {
+     "hanzi": "忙趁东风放纸鸢。",
+     "pinyin": "máng chèn dōng fēng fàng zhǐ yuān.",
+     "fr": "et vite, avec le vent d'est, font voler leurs cerfs-volants.",
+     "emoji": "🪁",
+     "morceaux": [
+      [
+       "忙趁",
+       "máng chèn",
+       "vite, ils profitent"
+      ],
+      [
+       "东风",
+       "dōng fēng",
+       "du vent d'est"
+      ],
+      [
+       "放纸鸢",
+       "fàng zhǐ yuān",
+       "font voler les cerfs-volants"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "titre": "你叫什么 · Comment tu t'appelles ?",
+  "mots": [
+   {
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "fr": "chercher",
+    "emoji": "🔍"
+   },
+   {
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "fr": "appeler, s'appeler",
+    "emoji": "📣"
+   },
+   {
+    "hanzi": "名",
+    "pinyin": "míng",
+    "fr": "le nom",
+    "emoji": "📛"
+   },
+   {
+    "hanzi": "话",
+    "pinyin": "huà",
+    "fr": "la parole",
+    "emoji": "💬"
+   },
+   {
+    "hanzi": "知",
+    "pinyin": "zhī",
+    "fr": "savoir",
+    "emoji": "💡"
+   },
+   {
+    "hanzi": "道",
+    "pinyin": "dào",
+    "fr": "le chemin (知道 : savoir)",
+    "emoji": "🛤️"
+   },
+   {
+    "hanzi": "认",
+    "pinyin": "rèn",
+    "fr": "reconnaître",
+    "emoji": "👀"
+   },
+   {
+    "hanzi": "识",
+    "pinyin": "shí",
+    "fr": "connaître (认识)",
+    "emoji": "🧠"
+   },
+   {
+    "hanzi": "告",
+    "pinyin": "gào",
+    "fr": "annoncer (告诉 : dire)",
+    "emoji": "📢"
+   },
+   {
+    "hanzi": "诉",
+    "pinyin": "sù",
+    "fr": "raconter (告诉)",
+    "emoji": "🗣️"
    }
   ],
   "vocab": [
@@ -1714,67 +1728,67 @@
   }
  },
  {
-  "titre": "古朗月行 · La lune de mon enfance",
+  "titre": "吃饭 · À table !",
   "mots": [
    {
-    "hanzi": "树",
-    "pinyin": "shù",
-    "fr": "l'arbre",
-    "emoji": "🌳"
+    "hanzi": "饭",
+    "pinyin": "fàn",
+    "fr": "le repas, le riz",
+    "emoji": "🍚"
    },
    {
-    "hanzi": "今",
-    "pinyin": "jīn",
-    "fr": "aujourd'hui, maintenant",
-    "emoji": "📆"
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "fr": "les légumes, le plat",
+    "emoji": "🥬"
    },
    {
-    "hanzi": "昨",
-    "pinyin": "zuó",
-    "fr": "hier",
-    "emoji": "⏪"
+    "hanzi": "肉",
+    "pinyin": "ròu",
+    "fr": "la viande",
+    "emoji": "🍖"
    },
    {
-    "hanzi": "时",
-    "pinyin": "shí",
-    "fr": "le moment, l'heure",
-    "emoji": "⏰"
+    "hanzi": "蛋",
+    "pinyin": "dàn",
+    "fr": "l'œuf",
+    "emoji": "🥚"
    },
    {
-    "hanzi": "点",
-    "pinyin": "diǎn",
-    "fr": "l'heure ; le point",
-    "emoji": "🕐"
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "fr": "le thé",
+    "emoji": "🍵"
    },
    {
-    "hanzi": "分",
-    "pinyin": "fēn",
-    "fr": "la minute",
-    "emoji": "⏱️"
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "fr": "manger",
+    "emoji": "😋"
    },
    {
-    "hanzi": "午",
-    "pinyin": "wǔ",
-    "fr": "midi",
-    "emoji": "🕛"
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "fr": "boire",
+    "emoji": "🥤"
    },
    {
-    "hanzi": "现",
-    "pinyin": "xiàn",
-    "fr": "maintenant",
-    "emoji": "⌚"
+    "hanzi": "馆",
+    "pinyin": "guǎn",
+    "fr": "(饭馆) le restaurant",
+    "emoji": "🍜"
    },
    {
-    "hanzi": "在",
-    "pinyin": "zài",
-    "fr": "être à",
-    "emoji": "📍"
+    "hanzi": "客",
+    "pinyin": "kè",
+    "fr": "l'invité",
+    "emoji": "🛎️"
    },
    {
-    "hanzi": "再",
-    "pinyin": "zài",
-    "fr": "encore, à nouveau",
-    "emoji": "🔁"
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "fr": "s'il te plaît ; inviter",
+    "emoji": "💌"
    }
   ],
   "vocab": [
@@ -1889,38 +1903,8 @@
   }
  },
  {
-  "titre": "风 · Le vent",
+  "titre": "一起玩 · On joue !",
   "mots": [
-   {
-    "hanzi": "飞",
-    "pinyin": "fēi",
-    "fr": "voler",
-    "emoji": "🕊️"
-   },
-   {
-    "hanzi": "跑",
-    "pinyin": "pǎo",
-    "fr": "courir",
-    "emoji": "🏃"
-   },
-   {
-    "hanzi": "坐",
-    "pinyin": "zuò",
-    "fr": "s'asseoir",
-    "emoji": "🪑"
-   },
-   {
-    "hanzi": "站",
-    "pinyin": "zhàn",
-    "fr": "se tenir debout",
-    "emoji": "🧍"
-   },
-   {
-    "hanzi": "打",
-    "pinyin": "dǎ",
-    "fr": "frapper, taper",
-    "emoji": "🥁"
-   },
    {
     "hanzi": "玩",
     "pinyin": "wán",
@@ -1928,10 +1912,16 @@
     "emoji": "🧸"
    },
    {
-    "hanzi": "住",
-    "pinyin": "zhù",
-    "fr": "habiter",
-    "emoji": "🏡"
+    "hanzi": "球",
+    "pinyin": "qiú",
+    "fr": "le ballon",
+    "emoji": "⚽"
+   },
+   {
+    "hanzi": "打",
+    "pinyin": "dǎ",
+    "fr": "taper, jouer (au ballon)",
+    "emoji": "🏓"
    },
    {
     "hanzi": "放",
@@ -1940,16 +1930,40 @@
     "emoji": "🎈"
    },
    {
-    "hanzi": "过",
-    "pinyin": "guò",
-    "fr": "passer, traverser",
-    "emoji": "🌉"
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "fr": "aimer",
+    "emoji": "❤️"
    },
    {
-    "hanzi": "能",
-    "pinyin": "néng",
-    "fr": "pouvoir",
-    "emoji": "💪"
+    "hanzi": "喜",
+    "pinyin": "xǐ",
+    "fr": "la joie",
+    "emoji": "😄"
+   },
+   {
+    "hanzi": "欢",
+    "pinyin": "huān",
+    "fr": "joyeux (喜欢 : aimer bien)",
+    "emoji": "🎉"
+   },
+   {
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "fr": "penser, avoir envie",
+    "emoji": "💭"
+   },
+   {
+    "hanzi": "要",
+    "pinyin": "yào",
+    "fr": "vouloir",
+    "emoji": "🫴"
+   },
+   {
+    "hanzi": "休",
+    "pinyin": "xiū",
+    "fr": "se reposer (休息)",
+    "emoji": "🛋️"
    }
   ],
   "vocab": [
@@ -2058,67 +2072,67 @@
   }
  },
  {
-  "titre": "所见 · Le petit vacher",
+  "titre": "我的一天 · Ma journée",
   "mots": [
    {
-    "hanzi": "爱",
-    "pinyin": "ài",
-    "fr": "aimer",
-    "emoji": "❤️"
+    "hanzi": "起",
+    "pinyin": "qǐ",
+    "fr": "se lever",
+    "emoji": "🌅"
    },
    {
-    "hanzi": "喜",
-    "pinyin": "xǐ",
-    "fr": "la joie",
-    "emoji": "😄"
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "fr": "mettre (un habit)",
+    "emoji": "🧥"
    },
    {
-    "hanzi": "欢",
-    "pinyin": "huān",
-    "fr": "joyeux",
-    "emoji": "🎉"
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "fr": "faire",
+    "emoji": "🛠️"
    },
    {
-    "hanzi": "笑",
-    "pinyin": "xiào",
-    "fr": "rire, sourire",
-    "emoji": "😊"
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "fr": "habiter",
+    "emoji": "🏡"
    },
    {
-    "hanzi": "想",
-    "pinyin": "xiǎng",
-    "fr": "penser, vouloir",
-    "emoji": "💭"
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "fr": "l'heure (… heures)",
+    "emoji": "🕐"
    },
    {
-    "hanzi": "要",
-    "pinyin": "yào",
-    "fr": "vouloir",
-    "emoji": "🙏"
+    "hanzi": "午",
+    "pinyin": "wǔ",
+    "fr": "midi",
+    "emoji": "🕛"
    },
    {
-    "hanzi": "饿",
-    "pinyin": "è",
-    "fr": "avoir faim",
-    "emoji": "🍽️"
+    "hanzi": "昨",
+    "pinyin": "zuó",
+    "fr": "hier",
+    "emoji": "⏪"
    },
    {
-    "hanzi": "渴",
-    "pinyin": "kě",
-    "fr": "avoir soif",
-    "emoji": "🥤"
+    "hanzi": "现",
+    "pinyin": "xiàn",
+    "fr": "maintenant (现在)",
+    "emoji": "⌚"
    },
    {
-    "hanzi": "累",
-    "pinyin": "lèi",
-    "fr": "fatigué",
-    "emoji": "🥱"
+    "hanzi": "分",
+    "pinyin": "fēn",
+    "fr": "la minute",
+    "emoji": "⏱️"
    },
    {
-    "hanzi": "忙",
-    "pinyin": "máng",
-    "fr": "occupé",
-    "emoji": "🏃"
+    "hanzi": "期",
+    "pinyin": "qī",
+    "fr": "la période (星期 : la semaine)",
+    "emoji": "📅"
    }
   ],
   "vocab": [
@@ -2227,67 +2241,67 @@
   }
  },
  {
-  "titre": "游子吟 · L'amour d'une maman",
+  "titre": "谢谢你 · Merci !",
   "mots": [
    {
-    "hanzi": "爸",
-    "pinyin": "bà",
-    "fr": "papa",
-    "emoji": "👨"
+    "hanzi": "谢",
+    "pinyin": "xiè",
+    "fr": "merci",
+    "emoji": "🙏"
    },
    {
-    "hanzi": "妈",
-    "pinyin": "mā",
-    "fr": "maman",
-    "emoji": "👩"
+    "hanzi": "送",
+    "pinyin": "sòng",
+    "fr": "offrir",
+    "emoji": "🎁"
    },
    {
-    "hanzi": "哥",
-    "pinyin": "gē",
-    "fr": "le grand frère",
-    "emoji": "👦"
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "fr": "donner",
+    "emoji": "🤲"
    },
    {
-    "hanzi": "姐",
-    "pinyin": "jiě",
-    "fr": "la grande sœur",
-    "emoji": "👧"
+    "hanzi": "帮",
+    "pinyin": "bāng",
+    "fr": "aider",
+    "emoji": "🤝"
    },
    {
-    "hanzi": "弟",
-    "pinyin": "dì",
-    "fr": "le petit frère",
-    "emoji": "👶"
+    "hanzi": "跟",
+    "pinyin": "gēn",
+    "fr": "avec ; suivre",
+    "emoji": "🐾"
    },
    {
-    "hanzi": "妹",
-    "pinyin": "mèi",
-    "fr": "la petite sœur",
-    "emoji": "👧"
+    "hanzi": "您",
+    "pinyin": "nín",
+    "fr": "vous (poli)",
+    "emoji": "🎩"
    },
    {
-    "hanzi": "爷",
-    "pinyin": "yé",
-    "fr": "le grand-père",
-    "emoji": "👴"
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "fr": "nouveau",
+    "emoji": "🆕"
    },
    {
-    "hanzi": "奶",
-    "pinyin": "nǎi",
-    "fr": "la grand-mère",
-    "emoji": "👵"
+    "hanzi": "同",
+    "pinyin": "tóng",
+    "fr": "pareil, ensemble",
+    "emoji": "🟰"
    },
    {
-    "hanzi": "儿",
-    "pinyin": "ér",
-    "fr": "l'enfant, le fils",
-    "emoji": "🧒"
+    "hanzi": "别",
+    "pinyin": "bié",
+    "fr": "ne … pas (défense)",
+    "emoji": "🚫"
    },
    {
-    "hanzi": "子",
-    "pinyin": "zǐ",
-    "fr": "l'enfant",
-    "emoji": "🧒"
+    "hanzi": "再",
+    "pinyin": "zài",
+    "fr": "encore, à nouveau",
+    "emoji": "🔄"
    }
   ],
   "vocab": [

@@ -93,7 +93,11 @@ NOMS = {'👈': 'Backhand index pointing left', '👉': 'Backhand index pointing
         '🕛': 'Twelve oclock', '🕐': 'One oclock', '⏪': 'Fast reverse button', '🔙': 'Back arrow', '📥': 'Inbox tray', '📤': 'Outbox tray',
         '🛤️': 'Railway track', '🌫️': 'Fog', '⛩️': 'Shinto shrine', '🏘️': 'Houses', '🏞️': 'National park', '🛏️': 'Bed', '🌇': 'Sunset', '🤫': 'Shushing face', '🤷': 'Person shrugging', '🕊️': 'Dove',
         '🥁': 'Drum', '🙏': 'Folded hands', '😍': 'Smiling face with heart-eyes', '🧵': 'Thread', '🔒': 'Locked', '👋': 'Waving hand', '🙅': 'Person gesturing no', '🔊': 'Speaker high volume',
-        '💤': 'Zzz', '🌕': 'Full moon', '👥': 'Busts in silhouette'}
+        '💤': 'Zzz', '🌕': 'Full moon', '👥': 'Busts in silhouette', '🕵️': 'Detective', '🧑‍🤝‍🧑': 'People holding hands', '🙋': 'Person raising hand',
+        '🗨️': 'Left speech bubble', '📛': 'Name badge', '🫴': 'Palm up hand', '🤲': 'Palms up together', '🧍': 'Person standing', '🤸': 'Person cartwheeling',
+        '💃': 'Woman dancing', '🛶': 'Canoe', '🧱': 'Brick', '🪁': 'Kite', '🍽️': 'Fork and knife with plate', '♨️': 'Hot springs', '🫘': 'Beans', '🟰': 'Heavy equals sign', '0️⃣': 'Keycap 0', '🌗': 'Last quarter moon', '🛎️': 'Bellhop bell', '🛋️': 'Couch and lamp', '🧭': 'Compass', '🚩': 'Triangular flag', '📣': 'Megaphone', '📢': 'Loudspeaker', '🏓': 'Ping pong',
+        '🎁': 'Wrapped gift', '👫': 'Woman and man holding hands', '🆕': 'New button', '🥇': '1st place medal', '👇': 'Backhand index pointing down',
+        '↩️': 'Right arrow curving left', '🗓️': 'Spiral calendar', '↔️': 'Left-right arrow', '🟥': 'Red square', '🛒': 'Shopping cart', '💯': 'Hundred points'}
 
 def noms_fluent(g):
     cps = [ord(c) for c in g if ord(c) != 0xfe0f]
