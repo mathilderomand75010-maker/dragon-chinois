@@ -165,7 +165,7 @@ def main():
         global_html = html
         assert re.search(motif, global_html, flags=re.M), motif
         return re.sub(motif, lambda m: nouveau, global_html, count=1, flags=re.M)
-    app = [{'titre': l['titre'], 'mots': l['mots'],
+    app = [{'titre': l['titre'], 'hsk': l.get('hsk', 1), 'mots': l['mots'],
             'poeme': {'titre': l['poeme']['titre'], 'auteur': l['poeme']['auteur'],
                       'lignes': [{k: v[k] for k in ('hanzi', 'pinyin', 'fr', 'emoji')} for v in l['poeme']['lignes']]}} for l in lecons]
     morceaux = {v['hanzi']: [[h, py] for h, py, fr in v['morceaux']] for l in lecons for v in l['poeme']['lignes']}
