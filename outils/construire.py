@@ -183,7 +183,7 @@ def main():
     html = remplace(r'^const SONS = .*$', 'const SONS = new Set(' + json.dumps(sons) + ');')
     html = remplace(r'^const IMAGES = .*$', 'const IMAGES = new Set(' + json.dumps(images) + ');')
     open(p, 'w', encoding='utf-8').write(html)
-    fichiers = ['./', 'index.html', 'manifest.json', 'icone-192.png', 'icone-512.png', 'traits/hanzi-writer.min.js', 'traits/donnees.js'] + \
+    fichiers = ['./', 'index.html', 'manifest.json', 'icone-192.png', 'icone-512.png', 'traits/hanzi-writer.min.js', 'traits/donnees.js', 'impression/html2canvas.min.js', 'impression/jspdf.umd.min.js'] + \
                [f'sons/{s}.mp3' for s in sons] + [f'images/{i}.webp' for i in images]
     h = hashlib.sha1()
     for f in fichiers[1:]:

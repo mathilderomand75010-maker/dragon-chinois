@@ -224,6 +224,58 @@ nav button.active{opacity:1;background:var(--bg)}
 .bandeau-maj.visible{display:block}
 .bandeau-maj button{display:block;margin:10px auto 6px;font-size:1.15rem;font-weight:700;padding:12px 22px;border-radius:30px;border:none;background:#fff;color:#3F6E99;cursor:pointer}
 .bandeau-maj small{font-weight:400;opacity:.9}
+.impression{display:none;position:fixed;inset:0;z-index:60;background:#e9e6df;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 0 30px}
+.impression.visible{display:block}
+.imp-barre{position:sticky;top:0;display:flex;justify-content:space-between;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:#e9e6df;z-index:2}
+.imp-barre .imp-go{background:var(--sauge);color:#fff;border-color:var(--sauge);font-weight:700}
+.fiche{background:#fff;width:210mm;height:297mm;overflow:hidden;margin:10px auto;padding:13mm 14mm;box-sizing:border-box;color:#2C2A29;font-family:-apple-system,"Segoe UI",Roboto,"PingFang SC","Noto Sans SC",sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.15);transform-origin:top left}
+.fiche-tete{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--terra);padding-bottom:6px}
+.fiche-tete h1{font-size:20pt;margin:0;color:var(--terra)}
+.fiche-tete .sous{font-size:11pt;color:#6B8E78;margin-top:2px}
+.fiche-tete .nom{font-size:11pt;color:#555;text-align:right;line-height:2}
+.fiche-tete .panda{width:16mm;height:16mm}
+.ex-titre{display:flex;align-items:center;gap:8px;font-size:14pt;font-weight:700;margin:7mm 0 1mm;color:#2C2A29}
+.ex-titre .num{background:var(--sauge);color:#fff;border-radius:50%;width:9mm;height:9mm;display:inline-flex;align-items:center;justify-content:center;font-size:12pt}
+.ex-consigne{font-size:10.5pt;color:#777;margin:0 0 3mm}
+.relier{display:grid;grid-template-columns:1fr 1fr;column-gap:40mm;row-gap:3mm;padding:0 6mm}
+.relier .item{display:flex;align-items:center;gap:5mm;height:30mm}
+.relier .g{justify-content:flex-end}
+.relier .item img{width:24mm;height:24mm}
+.relier .item .hz{font-size:40pt;font-family:"Kaiti SC","STKaiti","KaiTi",serif;min-width:20mm;text-align:center}
+.relier .pt{width:4mm;height:4mm;border-radius:50%;background:#2C2A29;flex:none}
+.ecrire{display:grid;gap:3mm}
+.ecrire .ligne{display:flex;align-items:center;gap:2mm}
+.ecrire .modele{width:24mm;text-align:center;line-height:1.1}
+.ecrire .modele .hz{font-size:24pt;color:var(--terra)}
+.ecrire .modele .py{font-size:10pt;color:#6B8E78;font-weight:600}
+.ecrire .modele .fr{font-size:8pt;color:#888}
+.tzg{width:19mm;height:19mm;border:1.5px solid #D98C74;box-sizing:border-box;flex:none;display:flex;align-items:center;justify-content:center;font-size:42pt;line-height:1;font-family:"Kaiti SC","STKaiti","KaiTi",serif;color:#D5D0C8;background:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAE5klEQVR42u3d0VEjMQyAYUc9UA4VUC8VUA5FwMMNcyGTLNmNsyvZ3/90w5AJa/u3JMvJtdZa+/x4/2pIwefH+5f5yDMX8TMZJgX4LUdrrcXL69vp8oeACP6PaK01kgC/1/7L69vp5fXtFOc/IAnI8duFOP8lkmBWftb+uQN32YRjc2AcSyzZBBAEAAAAnevrePYbANnkWLOG49lvAGSLHGsOoVYJok+CmeTYlGKRBLPIsUkQkmAWOTYLQpLnTqrxzCHHQ4KQBJlZdbdqT1shgoxE9LQVIAhAEKBmQV5KELk09pLjWWstqv7hQK+j3EMEcQSM6nK01tpplAcBOUoW6SIJKm+4u5xikQSykTsfUKcYvSTxgAAAAEC/Os1I5MBdLKhTqwhi50S2K0phYJBxg8zS50gjiGYissmRLsUiieiRrUOerkgniaKcICRB4rojvSAkma/e8FGIAcMvAAAAIFUep0hXm4wnR8U5CwOOvTayiidVJQVxBEwOgkwqySifBxnlCxZKfx5EJCEHQUhCDoKQZBRcHSmye6lBIIIsRBKAIABBAIJAvQcTOs5YznKYEDPJQZK+G80MhyJTCKJPQg6CkIQcBCEJOaDITC4JTDiAzNHNSKhBAIIABIG6jCAWygzPTBKCWCgLG4I+B0EWma2ZSA6CkIQcBCEJOZ6BgZlwIZED3RfUaB1up1WwoAAAAABA7VQKfZBki7DnaZn7VQRJI0e2RajXQZAUZOu4X0YgchCEJDeiBjkIQhIpFUFIcv97kwNlCvceNQREkKEjCQgCAACGrm8gxRq+gCcJQYaXY8sC1+cgyPBs7ZOQgyAkIQdBsE4SchyPQU9SsP8IcE0YcoggIsmFGO5WAVfkcBdLBIEUqk4Ncs9utTSBXu/1I79eBAGQu/44rzsu/22E1CCK8ytpAEkIQo6FHHm2/+kqbZFuCPLJsfV3IYJMJYdIQhBy3AFJMKUkW16r0w48STAAAICJUyhpVB6cYqkTQJD95Tj6G95BkNSRY++ut7tbBCnDEVdCNBMJUiJ6HHlfiiQEUZSThCDqDpIQZLB6I9tVdJIAxdI/AAAAqQoU6evkGEkSwhOk+0Ia5UsTXEshCDkWcARMkLJy7PV5EJIQROQgCUHIQRKCHLBgZvoWQ5KgVAQ7apGSQwTBnZEEBAEIAhBEvg30L4RJYkMRQRYmWlG6bsxmlCTIgb+YuU8S5ABJJheEHCSBInPXsXTIAdhwkHV3NhJqEIAgAEHkxSBIDTlIYqMiyMKE6HPYqAhCjrSM1kwMcoAkAwpCDpLswYkcMFeDDzzyz5UbAoANDQAAAHJX4CGighwzSTLjaU/m540Kg+b8fHw5skoSGQeMHPOQveMe2eQ4HzhykIQgUiokliSyDRA5SJK9cEeiGmzmwl0EAf6IJAQBAKBcfgmkSrF8NQ+qbbBxxIM5ykWVDTbIgSoc0ScJcoAkBwlCDlSXJMiRL892iJFHknj2A5ADI9UkEEFKjlnZIh3YM5IQBNiRLoJICUCQP+QgCUasTaLXH+C0ChnleFSSIAdGL9wfkeREDsySZm1Zq0EOiCSdBCEHZk63djsZAI5Kt9xUAGzwAADgep5sJHIQ8jRghSDuVkEBf0MQfQ7MLselJFdTLHJgNm41E+Pyh+QASf77EOoN4LYkoe4AbkvyDfzpXREHkGZjAAAAAElFTkSuQmCC") center/100% 100%}
+.fiche-pied{margin-top:6mm;text-align:center;font-size:9pt;color:#aaa}
+.tzg.petite{width:16mm;height:16mm;font-size:34pt}
+.ecrire .ligne{gap:1.5mm}
+.ecrire{gap:2.2mm}
+.entoure{display:grid;grid-template-columns:1fr;gap:6mm;margin-top:6mm}
+.entoure .q{display:flex;align-items:center;gap:5mm;border:1.5px dashed #E6DFD3;border-radius:5mm;padding:4mm}
+.entoure img{width:26mm;height:26mm}
+.entoure .opts{display:flex;gap:16mm;margin-left:10mm}
+.entoure .hz{font-size:36pt;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.relier .pyg{font-size:26pt;color:#6B8E78;font-weight:600;min-width:28mm}
+.trous{display:grid;gap:5mm;margin-top:6mm;text-align:center}
+.trous .vt{font-size:30pt;display:flex;justify-content:center;align-items:center;gap:1mm;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.trous .tzg{display:inline-flex}
+.cadre{border:2px dashed #D98C74;border-radius:6mm;height:100mm;margin-top:2mm}
+.relier{margin-top:6mm}
+@page{size:A4;margin:0}
+@media print{
+  body{background:#fff !important;padding:0 !important;margin:0 !important;max-width:none !important}
+  body>*:not(#impression){display:none !important}
+  .impression{position:static;display:block !important;background:#fff;padding:0;overflow:visible}
+  .imp-barre{display:none !important}
+  .fiche{margin:0;box-shadow:none;page-break-after:always;break-after:page;transform:none !important}
+  .fiche,.tzg,.ex-titre .num{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.imp-verrou{max-width:420px;margin:14px auto;background:#fff;border-radius:18px;padding:16px;text-align:center;opacity:.8}
+@media print{.imp-verrou{display:none !important}}
 /* Version gratuite : cadenas */
 .mot.verrou,.tuile.verrou{opacity:.45;filter:grayscale(1)}
 .mot.verrou .hanzi{color:#999}
@@ -261,14 +313,14 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
   <br><button id="maj-appli" class="petit-btn">🔄 Mettre à jour l'appli</button>
   <br><button class="petit-btn" style="margin-top:14px" onclick="ouvrirParents()">👪 Pour les parents</button>
   <br><button class="petit-btn" style="margin-top:14px" id="btn-complet" onclick="basculerComplet()"></button>
-  <p class="note" id="version-appli">Version du 12/12, 17h00</p>
+  <p class="note" id="version-appli">Version du 12/12, 17h50</p>
   <div hidden><button id="test-voix"></button><select id="choix-voix"></select><button id="test-voix-fr"></button><select id="choix-voix-fr"></select></div>
 </div>
 
 <div id="alerte-voix" class="alerte">⚠️ Aucune voix chinoise trouvée sur cet appareil. Installez une voix chinoise (Mandarin) dans les réglages du téléphone (voir ⚙️).</div>
 
 <section id="mots" class="section visible">
-  <div class="barre"><button class="gros-btn" onclick="tousLesMots()">▶️<small>Tous les mots</small></button></div>
+  <div class="barre"><button class="gros-btn" onclick="tousLesMots()">▶️<small>Tous les mots</small></button><button class="gros-btn" onclick="ouvrirImpression()">🖨️<small>À imprimer</small></button></div>
   <div class="grille" id="grille-mots"></div>
   <h3 class="sous-titre">📚 Vocabulaire à retenir</h3>
   <div class="barre"><button class="gros-btn" onclick="toutLeVocab()">▶️<small>Tout le vocabulaire</small></button></div>
@@ -386,6 +438,12 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
   </div>
 </div>
 
+<div id="impression" class="impression">
+  <div class="imp-barre"><button class="petit-btn" onclick="fermerImpression()">✕ Fermer</button><button class="petit-btn imp-go" id="imp-go" onclick="imprimerFiches()">🖨️ Imprimer</button></div>
+  <div id="imp-fiches"></div>
+  <div id="imp-verrou" class="imp-verrou" onclick="cadenas('Les 5 fiches à imprimer de chaque leçon')">🔒 <b>3 autres fiches</b> dans la version complète</div>
+</div>
+
 <div id="cadenas" class="cadenas" role="dialog" aria-label="Version complète">
   <div class="cadenas-boite">
     <div class="cadenas-dragon">🐲🔒</div>
@@ -397,6 +455,7 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
       <li>Les niveaux 2 et 3 des jeux</li>
       <li>Les révisions</li>
       <li>Les niveaux HSK 7, 8 et 9</li>
+      <li>Les 5 fiches à imprimer de chaque leçon</li>
       <li>La partie pour les parents</li>
     </ul>
     <p class="note">Bientôt disponible. Demande à un adulte.</p>
@@ -420,6 +479,7 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
   <button data-s="poeme">📜</button>
   <button data-s="jeux">🎲</button>
   <button data-s="album">📒</button>
+  <button data-imp="1" aria-label="Fiches à imprimer">🖨️</button>
 </nav>
 
 <script>
@@ -1419,6 +1479,100 @@ function rendreAlbum() {
   document.getElementById('grille-album').innerHTML = Array.from({ length: n }, (_, i) => etat.album[i] ? `<div class="case pleine">${dessin(etat.album[i])}</div>` : '<div class="case"></div>').join('');
 }
 
+// ---------- Fiches à imprimer (5 pages courtes par leçon) ----------
+function ficheTete(k, n, titre, consigne) {
+  return `<div class="fiche-tete"><div><h1>${L().titre || L().nom}</h1><div class="sous">Dragon Chinois · page ${k} sur ${n}</div></div>
+    <div class="nom">${dessin('🐲').replace('class="dessin"', 'class="panda"')}<br>Prénom : ____________<br>Date : ____________</div></div>
+    <div class="ex-titre"><span class="num">${k}</span>${titre}</div><p class="ex-consigne">${consigne}</p>`;
+}
+const imgFiche = m => dessin(m.emoji || '❔').replace('class="dessin"', '');
+const piedFiche = '<div class="fiche-pied">🐲 加油！ Bravo, tu as bien travaillé !</div>';
+function fichesLecon() {
+  const tous = MOTS().filter(m => [...m.hanzi].length === 1);
+  const mots = L().revision ? melanger(tous).slice(0, 10) : tous.slice(0, 10);
+  const cinq = differents(melanger(mots), 5), pages = [];
+  // 1. Relier dessin ↔ caractère
+  const d1 = melanger(cinq);
+  pages.push((k, n) => `${ficheTete(k, n, 'Relie le dessin à son caractère', 'Trace un trait entre chaque dessin et le bon caractère.')}
+    <div class="relier">${cinq.map((m, i) => `<div class="item g">${imgFiche(m)}<span class="pt"></span></div><div class="item"><span class="pt"></span><span class="hz">${d1[i].hanzi}</span></div>`).join('')}</div>`);
+  // 2. Écrire (repasser puis seul)
+  pages.push((k, n) => `${ficheTete(k, n, "J'écris les caractères", 'Repasse sur les caractères gris, puis écris-les tout seul.')}
+    <div class="ecrire">${mots.map(m => `<div class="ligne"><div class="modele"><div class="hz">${m.hanzi}</div><div class="py">${m.pinyin || ''}</div><div class="fr">${m.fr || ''}</div></div>${[0, 1, 2, 3, 4, 5].map(j => `<div class="tzg petite">${j < 2 ? m.hanzi : ''}</div>`).join('')}</div>`).join('')}</div>`);
+  // 3. Entourer le bon caractère
+  const six = differents(melanger(mots), 5);
+  pages.push((k, n) => `${ficheTete(k, n, 'Entoure le bon caractère', 'Regarde le dessin, puis entoure le caractère qui va avec.')}
+    <div class="entoure">${six.map(m => `<div class="q">${imgFiche(m)}<div class="opts">${melanger([m, ...differents(melanger(mots.filter(x => x !== m)), 2, [m])]).map(x => `<span class="hz">${x.hanzi}</span>`).join('')}</div></div>`).join('')}</div>`);
+  // 4. Relier caractère ↔ pinyin
+  const py = differents(melanger(mots), 5), d4 = melanger(py);
+  pages.push((k, n) => `${ficheTete(k, n, 'Relie le caractère à son pinyin', 'Dis le mot à voix haute, puis relie-le à son pinyin.')}
+    <div class="relier">${py.map((m, i) => `<div class="item g"><span class="hz">${m.hanzi}</span><span class="pt"></span></div><div class="item"><span class="pt"></span><span class="pyg">${d4[i].pinyin}</span></div>`).join('')}</div>`);
+  // 5. La comptine à trous + dessin
+  const po = L().poeme;
+  if (po) {
+    const lignes = po.lignes.slice(0, 6);
+    const trous = lignes.map(l => { const ix = [...l.hanzi].map((c, j) => estHanzi(c) ? j : -1).filter(j => j >= 0); return hasard(ix); });
+    pages.push((k, n) => `${ficheTete(k, n, 'Le poème : écris le caractère qui manque', 'Récite le poème et écris le caractère caché dans la case.')}
+      <div class="trous">${lignes.map((l, x) => `<div class="vt">${[...l.hanzi].map((c, j) => j === trous[x] ? '<span class="tzg petite"></span>' : `<span>${c}</span>`).join('')}</div>`).join('')}</div>
+      <div class="ex-titre" style="margin-top:6mm">🖍️ Dessine le poème</div><div class="cadre"></div>`);
+  }
+  // Version gratuite : seulement les 2 premières fiches. Les autres ne sont même pas fabriquées (rien à imprimer).
+  return complet() ? pages : pages.slice(0, 2);
+}
+function ouvrirImpression() {
+  stopTout();
+  const pages = fichesLecon();
+  document.getElementById('imp-fiches').innerHTML = pages.map((f, k) => `<div class="fiche">${f(k + 1, pages.length)}${piedFiche}</div>`).join('');
+  document.getElementById('imp-verrou').style.display = complet() ? 'none' : '';
+  const im = document.getElementById('impression'); im.classList.add('visible'); im.scrollTop = 0;
+  ajusterFiches(); preparerPdf();
+}
+// Sur un téléphone, la fiche A4 est réduite pour tenir dans l'écran (l'impression reste en A4)
+function ajusterFiches() {
+  const larg = document.getElementById('impression').clientWidth - 16, a4 = 794;
+  document.querySelectorAll('.fiche').forEach(f => {
+    const e = Math.min(1, larg / a4);
+    f.style.transform = e < 1 ? `scale(${e})` : ''; f.style.marginBottom = e < 1 ? `${-(1 - e) * f.offsetHeight + 10}px` : '';
+    f.style.marginLeft = e < 1 ? '8px' : '';
+  });
+}
+// Impression : sur iPhone/iPad (surtout l'appli ajoutée à l'écran d'accueil), window.print() ne fait rien.
+// On fabrique donc un PDF dès l'ouverture, puis « Imprimer » ouvre le menu Partager d'Apple, où il y a « Imprimer ».
+const estIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+let pdfFiches = null, pdfEnCours = null;
+function chargerScript(src) { return new Promise((ok, ko) => { if (document.querySelector(`script[src="${src}"]`)) return ok(); const sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = ko; document.head.appendChild(sc); }); }
+async function fabriquerPdf() {
+  await chargerScript('impression/html2canvas.min.js'); await chargerScript('impression/jspdf.umd.min.js');
+  const doc = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
+  const fiches = [...document.querySelectorAll('#imp-fiches .fiche')];
+  for (let k = 0; k < fiches.length; k++) {
+    const canvas = await html2canvas(fiches[k], { scale: 2, backgroundColor: '#ffffff', useCORS: true,
+      onclone: d => d.querySelectorAll('.fiche').forEach(f => { f.style.transform = 'none'; f.style.margin = '0'; f.style.boxShadow = 'none'; }) });
+    if (k) doc.addPage();
+    doc.addImage(canvas.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, 210, 297);
+  }
+  const nom = 'Dragon-Chinois-lecon-' + (etat.lecon + 1) + '-' + (L().nom || 'fiches').replace(/[^\wÀ-ÿ]+/g, '-') + '.pdf';
+  return new File([doc.output('blob')], nom, { type: 'application/pdf' });
+}
+function preparerPdf() {
+  pdfFiches = null; const btn = document.getElementById('imp-go');
+  if (!estIOS) return;
+  btn.textContent = '⏳ Préparation…'; btn.disabled = true;
+  const moi = pdfEnCours = fabriquerPdf().then(f => { if (pdfEnCours === moi) pdfFiches = f; })
+    .catch(() => {}).finally(() => { if (pdfEnCours === moi) { btn.textContent = '🖨️ Imprimer'; btn.disabled = false; } });
+}
+async function imprimerFiches() {
+  if (!estIOS) { window.print(); return; }
+  if (!pdfFiches) { window.print(); return; }
+  try {
+    if (navigator.canShare && navigator.canShare({ files: [pdfFiches] })) { await navigator.share({ files: [pdfFiches], title: pdfFiches.name }); return; }
+  } catch (e) { if (e && e.name === 'AbortError') return; }
+  // secours : on ouvre le PDF, puis bouton Partager ⬆️ > Imprimer
+  const url = URL.createObjectURL(pdfFiches); const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.download = pdfFiches.name; document.body.appendChild(a); a.click(); a.remove();
+}
+function fermerImpression() { document.getElementById('impression').classList.remove('visible'); }
+window.addEventListener('beforeprint', () => document.querySelectorAll('.fiche').forEach(f => { f.dataset.t = f.style.transform; f.style.transform = ''; }));
+window.addEventListener('afterprint', ajusterFiches);
+
 // ---------- Démarrage ----------
 function rendreLecons() {
   const s = document.getElementById('choix-lecon');
@@ -1428,7 +1582,7 @@ function rendreLecons() {
 }
 document.getElementById('lecon-prec').onclick = () => changerLecon(etat.lecon - 1);
 document.getElementById('lecon-suiv').onclick = () => changerLecon(etat.lecon + 1);
-document.querySelectorAll('nav button').forEach(b => b.onclick = () => aller(b.dataset.s));
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => b.dataset.imp ? ouvrirImpression() : aller(b.dataset.s));
 const btnLent = document.getElementById('btn-lent'), btnRapide = document.getElementById('btn-rapide');
 const btnNormal = document.getElementById('btn-normal');
 btnNormal.onclick = () => { etat.lent = false; etat.rapide = false; majVitesse(); };
@@ -1459,7 +1613,7 @@ document.getElementById('maj-appli').onclick = async () => {
 };
 // Nouvelle version en ligne ? On compare avec version.txt sur internet (sans internet : rien ne s'affiche).
 // ⚠️ À chaque envoi : mettre la même date ici, dans #version-appli et dans version.txt
-const VERSION_APPLI = '12/12, 17h00';
+const VERSION_APPLI = '12/12, 17h50';
 function verifierVersion() {
   if (!navigator.onLine) return;
   fetch('version.txt?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : null).then(t => {
