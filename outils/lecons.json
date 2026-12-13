@@ -5018,5 +5018,2538 @@
    ]
   },
   "hsk": 2
+ },
+ {
+  "titre": "一家人 · La famille",
+  "mots": [
+   {
+    "hanzi": "父",
+    "pinyin": "fù",
+    "fr": "le père (父亲)",
+    "emoji": "👨"
+   },
+   {
+    "hanzi": "母",
+    "pinyin": "mǔ",
+    "fr": "la mère (母亲)",
+    "emoji": "👩"
+   },
+   {
+    "hanzi": "夫",
+    "pinyin": "fū",
+    "fr": "le mari (丈夫)",
+    "emoji": "🤵"
+   },
+   {
+    "hanzi": "姑",
+    "pinyin": "gū",
+    "fr": "la tante (姑姑)",
+    "emoji": "👩‍🦰"
+   },
+   {
+    "hanzi": "娘",
+    "pinyin": "niáng",
+    "fr": "la jeune fille (姑娘)",
+    "emoji": "👧"
+   },
+   {
+    "hanzi": "婚",
+    "pinyin": "hūn",
+    "fr": "le mariage (结婚 : se marier)",
+    "emoji": "💍"
+   },
+   {
+    "hanzi": "亲",
+    "pinyin": "qīn",
+    "fr": "les parents, la famille ; proche",
+    "emoji": "👵"
+   },
+   {
+    "hanzi": "乡",
+    "pinyin": "xiāng",
+    "fr": "le village natal (家乡)",
+    "emoji": "🏡"
+   },
+   {
+    "hanzi": "幸",
+    "pinyin": "xìng",
+    "fr": "la chance (幸福 : heureux)",
+    "emoji": "🍀",
+    "abstrait": true
+   },
+   {
+    "hanzi": "福",
+    "pinyin": "fú",
+    "fr": "le bonheur",
+    "emoji": "🧧"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "柴扉",
+    "pinyin": "chái fēi",
+    "fr": "la porte en bois",
+    "emoji": "🚪"
+   },
+   {
+    "hanzi": "春草",
+    "pinyin": "chūn cǎo",
+    "fr": "l'herbe du printemps",
+    "emoji": "🌱"
+   },
+   {
+    "hanzi": "日暮",
+    "pinyin": "rì mù",
+    "fr": "le crépuscule",
+    "emoji": "🌇"
+   }
+  ],
+  "poeme": {
+   "titre": "送别 · L'adieu",
+   "auteur": "王维 Wang Wei (701-761), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "山中相送罢，",
+     "pinyin": "Shān zhōng xiāng sòng bà,",
+     "fr": "Dans la montagne, je t'ai dit au revoir ;",
+     "emoji": "⛰️👋",
+     "morceaux": [
+      [
+       "山中",
+       "shān zhōng",
+       "dans la montagne"
+      ],
+      [
+       "相送罢",
+       "xiāng sòng bà",
+       "l'adieu est fini"
+      ]
+     ]
+    },
+    {
+     "hanzi": "日暮掩柴扉。",
+     "pinyin": "rì mù yǎn chái fēi.",
+     "fr": "le soir tombe, je ferme ma porte en bois.",
+     "emoji": "🌇🚪",
+     "morceaux": [
+      [
+       "日暮",
+       "rì mù",
+       "le soir tombe"
+      ],
+      [
+       "掩柴扉",
+       "yǎn chái fēi",
+       "je ferme la porte en bois"
+      ]
+     ]
+    },
+    {
+     "hanzi": "春草明年绿，",
+     "pinyin": "Chūn cǎo míng nián lǜ,",
+     "fr": "L'herbe du printemps sera verte l'an prochain,",
+     "emoji": "🌱",
+     "morceaux": [
+      [
+       "春草",
+       "chūn cǎo",
+       "l'herbe du printemps"
+      ],
+      [
+       "明年绿",
+       "míng nián lǜ",
+       "sera verte l'an prochain"
+      ]
+     ]
+    },
+    {
+     "hanzi": "王孙归不归？",
+     "pinyin": "wáng sūn guī bu guī?",
+     "fr": "mais toi, mon ami, reviendras-tu ?",
+     "emoji": "🤔",
+     "morceaux": [
+      [
+       "王孙",
+       "wáng sūn",
+       "toi, mon noble ami"
+      ],
+      [
+       "归不归",
+       "guī bu guī",
+       "reviendras-tu ?"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "多和少 · Plus ou moins",
+  "mots": [
+   {
+    "hanzi": "每",
+    "pinyin": "měi",
+    "fr": "chaque",
+    "emoji": "🗓️",
+    "abstrait": true
+   },
+   {
+    "hanzi": "另",
+    "pinyin": "lìng",
+    "fr": "autre (另外)",
+    "emoji": "🔀",
+    "abstrait": true
+   },
+   {
+    "hanzi": "齐",
+    "pinyin": "qí",
+    "fr": "bien rangé, ensemble (整齐)",
+    "emoji": "📚"
+   },
+   {
+    "hanzi": "缺",
+    "pinyin": "quē",
+    "fr": "manquer",
+    "emoji": "🕳️"
+   },
+   {
+    "hanzi": "仅",
+    "pinyin": "jǐn",
+    "fr": "seulement (不仅)",
+    "emoji": "☝️",
+    "abstrait": true
+   },
+   {
+    "hanzi": "尽",
+    "pinyin": "jǐn",
+    "fr": "le plus possible (尽量)",
+    "emoji": "💯",
+    "abstrait": true
+   },
+   {
+    "hanzi": "极",
+    "pinyin": "jí",
+    "fr": "extrêmement (……极了)",
+    "emoji": "🔝",
+    "abstrait": true
+   },
+   {
+    "hanzi": "某",
+    "pinyin": "mǒu",
+    "fr": "un certain…",
+    "emoji": "❔",
+    "abstrait": true
+   },
+   {
+    "hanzi": "较",
+    "pinyin": "jiào",
+    "fr": "assez, plutôt (比较)",
+    "emoji": "⚖️",
+    "abstrait": true
+   },
+   {
+    "hanzi": "概",
+    "pinyin": "gài",
+    "fr": "environ (大概)",
+    "emoji": "🌫️",
+    "abstrait": true
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "鸟",
+    "pinyin": "niǎo",
+    "fr": "l'oiseau",
+    "emoji": "🐦"
+   },
+   {
+    "hanzi": "孤云",
+    "pinyin": "gū yún",
+    "fr": "le nuage solitaire",
+    "emoji": "☁️"
+   },
+   {
+    "hanzi": "敬亭山",
+    "pinyin": "jìng tíng shān",
+    "fr": "le mont Jingting",
+    "emoji": "⛰️"
+   }
+  ],
+  "poeme": {
+   "titre": "独坐敬亭山 · Seul assis face au mont Jingting",
+   "auteur": "李白 Li Bai (701-762), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "众鸟高飞尽，",
+     "pinyin": "Zhòng niǎo gāo fēi jìn,",
+     "fr": "Tous les oiseaux se sont envolés très haut,",
+     "emoji": "🐦⬆️",
+     "morceaux": [
+      [
+       "众鸟",
+       "zhòng niǎo",
+       "tous les oiseaux"
+      ],
+      [
+       "高飞尽",
+       "gāo fēi jìn",
+       "se sont envolés très haut"
+      ]
+     ]
+    },
+    {
+     "hanzi": "孤云独去闲。",
+     "pinyin": "gū yún dú qù xián.",
+     "fr": "un nuage solitaire s'en va tranquillement.",
+     "emoji": "☁️",
+     "morceaux": [
+      [
+       "孤云",
+       "gū yún",
+       "un nuage solitaire"
+      ],
+      [
+       "独去闲",
+       "dú qù xián",
+       "s'en va tout seul, tranquille"
+      ]
+     ]
+    },
+    {
+     "hanzi": "相看两不厌，",
+     "pinyin": "Xiāng kàn liǎng bú yàn,",
+     "fr": "Nous nous regardons sans jamais nous lasser,",
+     "emoji": "👀⛰️",
+     "morceaux": [
+      [
+       "相看",
+       "xiāng kàn",
+       "nous nous regardons"
+      ],
+      [
+       "两不厌",
+       "liǎng bú yàn",
+       "sans nous lasser l'un de l'autre"
+      ]
+     ]
+    },
+    {
+     "hanzi": "只有敬亭山。",
+     "pinyin": "zhǐ yǒu Jìng tíng shān.",
+     "fr": "moi et le mont Jingting, rien que nous deux.",
+     "emoji": "⛰️",
+     "morceaux": [
+      [
+       "只有",
+       "zhǐ yǒu",
+       "il n'y a que"
+      ],
+      [
+       "敬亭山",
+       "Jìng tíng shān",
+       "le mont Jingting"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "城市和农村 · La ville et la campagne",
+  "mots": [
+   {
+    "hanzi": "城",
+    "pinyin": "chéng",
+    "fr": "la ville, la muraille",
+    "emoji": "🏯"
+   },
+   {
+    "hanzi": "桥",
+    "pinyin": "qiáo",
+    "fr": "le pont",
+    "emoji": "🌉"
+   },
+   {
+    "hanzi": "村",
+    "pinyin": "cūn",
+    "fr": "le village",
+    "emoji": "🏘️"
+   },
+   {
+    "hanzi": "农",
+    "pinyin": "nóng",
+    "fr": "l'agriculture (农民 : le paysan)",
+    "emoji": "👨‍🌾"
+   },
+   {
+    "hanzi": "厂",
+    "pinyin": "chǎng",
+    "fr": "l'usine (工厂)",
+    "emoji": "🏭"
+   },
+   {
+    "hanzi": "屋",
+    "pinyin": "wū",
+    "fr": "la maison, la pièce",
+    "emoji": "🛖"
+   },
+   {
+    "hanzi": "警",
+    "pinyin": "jǐng",
+    "fr": "la police (警察)",
+    "emoji": "👮"
+   },
+   {
+    "hanzi": "区",
+    "pinyin": "qū",
+    "fr": "le quartier, la zone",
+    "emoji": "🗺️"
+   },
+   {
+    "hanzi": "台",
+    "pinyin": "tái",
+    "fr": "la plateforme (电视台 : la chaîne télé)",
+    "emoji": "📡"
+   },
+   {
+    "hanzi": "社",
+    "pinyin": "shè",
+    "fr": "la société (社会)",
+    "emoji": "🏛️",
+    "abstrait": true
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "鲈鱼",
+    "pinyin": "lú yú",
+    "fr": "la perche (un poisson)",
+    "emoji": "🐟"
+   },
+   {
+    "hanzi": "舟",
+    "pinyin": "zhōu",
+    "fr": "la barque",
+    "emoji": "🛶"
+   },
+   {
+    "hanzi": "风波",
+    "pinyin": "fēng bō",
+    "fr": "le vent et les vagues",
+    "emoji": "🌊"
+   }
+  ],
+  "poeme": {
+   "titre": "江上渔者 · Le pêcheur sur le fleuve",
+   "auteur": "范仲淹 Fan Zhongyan (989-1052), dynastie Song",
+   "lignes": [
+    {
+     "hanzi": "江上往来人，",
+     "pinyin": "Jiāng shàng wǎng lái rén,",
+     "fr": "Les gens qui vont et viennent au bord du fleuve",
+     "emoji": "🚶‍♂️🚶",
+     "morceaux": [
+      [
+       "江上",
+       "jiāng shàng",
+       "sur le fleuve"
+      ],
+      [
+       "往来人",
+       "wǎng lái rén",
+       "les gens qui vont et viennent"
+      ]
+     ]
+    },
+    {
+     "hanzi": "但爱鲈鱼美。",
+     "pinyin": "dàn ài lú yú měi.",
+     "fr": "n'aiment que le bon goût de la perche.",
+     "emoji": "🐟😋",
+     "morceaux": [
+      [
+       "但爱",
+       "dàn ài",
+       "n'aiment que"
+      ],
+      [
+       "鲈鱼美",
+       "lú yú měi",
+       "la perche délicieuse"
+      ]
+     ]
+    },
+    {
+     "hanzi": "君看一叶舟，",
+     "pinyin": "Jūn kàn yí yè zhōu,",
+     "fr": "Mais regarde cette barque, petite comme une feuille,",
+     "emoji": "🛶",
+     "morceaux": [
+      [
+       "君看",
+       "jūn kàn",
+       "regarde donc"
+      ],
+      [
+       "一叶舟",
+       "yí yè zhōu",
+       "une barque comme une feuille"
+      ]
+     ]
+    },
+    {
+     "hanzi": "出没风波里。",
+     "pinyin": "chū mò fēng bō lǐ.",
+     "fr": "qui paraît et disparaît dans le vent et les vagues.",
+     "emoji": "🌊",
+     "morceaux": [
+      [
+       "出没",
+       "chū mò",
+       "paraît et disparaît"
+      ],
+      [
+       "风波里",
+       "fēng bō lǐ",
+       "dans le vent et les vagues"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "开始和结束 · Le début et la fin",
+  "mots": [
+   {
+    "hanzi": "初",
+    "pinyin": "chū",
+    "fr": "le début (初一 : le 1er jour)",
+    "emoji": "🌱"
+   },
+   {
+    "hanzi": "始",
+    "pinyin": "shǐ",
+    "fr": "commencer (开始)",
+    "emoji": "🏁"
+   },
+   {
+    "hanzi": "终",
+    "pinyin": "zhōng",
+    "fr": "la fin (终于 : enfin)",
+    "emoji": "🔚",
+    "abstrait": true
+   },
+   {
+    "hanzi": "束",
+    "pinyin": "shù",
+    "fr": "le bouquet ; (结束 : finir)",
+    "emoji": "💐"
+   },
+   {
+    "hanzi": "继",
+    "pinyin": "jì",
+    "fr": "continuer (继续)",
+    "emoji": "⏯️",
+    "abstrait": true
+   },
+   {
+    "hanzi": "续",
+    "pinyin": "xù",
+    "fr": "continuer (继续)",
+    "emoji": "➡️",
+    "abstrait": true
+   },
+   {
+    "hanzi": "仍",
+    "pinyin": "réng",
+    "fr": "encore, toujours (仍然)",
+    "emoji": "🔁",
+    "abstrait": true
+   },
+   {
+    "hanzi": "曾",
+    "pinyin": "céng",
+    "fr": "déjà, autrefois (曾经)",
+    "emoji": "📜",
+    "abstrait": true
+   },
+   {
+    "hanzi": "将",
+    "pinyin": "jiāng",
+    "fr": "bientôt (将来 : l'avenir)",
+    "emoji": "🔮",
+    "abstrait": true
+   },
+   {
+    "hanzi": "至",
+    "pinyin": "zhì",
+    "fr": "jusqu'à (至少 : au moins)",
+    "emoji": "🎯",
+    "abstrait": true
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "桂花",
+    "pinyin": "guì huā",
+    "fr": "la fleur d'osmanthe",
+    "emoji": "🌼"
+   },
+   {
+    "hanzi": "涧",
+    "pinyin": "jiàn",
+    "fr": "le ruisseau de montagne",
+    "emoji": "🏞️"
+   },
+   {
+    "hanzi": "山鸟",
+    "pinyin": "shān niǎo",
+    "fr": "l'oiseau des montagnes",
+    "emoji": "🐦"
+   }
+  ],
+  "poeme": {
+   "titre": "鸟鸣涧 · L'oiseau chante dans le ravin",
+   "auteur": "王维 Wang Wei (701-761), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "人闲桂花落，",
+     "pinyin": "Rén xián guì huā luò,",
+     "fr": "Tout est paisible, les fleurs d'osmanthe tombent ;",
+     "emoji": "🌼",
+     "morceaux": [
+      [
+       "人闲",
+       "rén xián",
+       "tout est paisible"
+      ],
+      [
+       "桂花落",
+       "guì huā luò",
+       "les fleurs d'osmanthe tombent"
+      ]
+     ]
+    },
+    {
+     "hanzi": "夜静春山空。",
+     "pinyin": "yè jìng chūn shān kōng.",
+     "fr": "la nuit est calme, la montagne du printemps est vide.",
+     "emoji": "🌃⛰️",
+     "morceaux": [
+      [
+       "夜静",
+       "yè jìng",
+       "la nuit est calme"
+      ],
+      [
+       "春山空",
+       "chūn shān kōng",
+       "la montagne de printemps est vide"
+      ]
+     ]
+    },
+    {
+     "hanzi": "月出惊山鸟，",
+     "pinyin": "Yuè chū jīng shān niǎo,",
+     "fr": "La lune se lève et surprend les oiseaux,",
+     "emoji": "🌕🐦",
+     "morceaux": [
+      [
+       "月出",
+       "yuè chū",
+       "la lune se lève"
+      ],
+      [
+       "惊山鸟",
+       "jīng shān niǎo",
+       "surprend les oiseaux"
+      ]
+     ]
+    },
+    {
+     "hanzi": "时鸣春涧中。",
+     "pinyin": "shí míng chūn jiàn zhōng.",
+     "fr": "qui chantent de temps en temps dans le ravin.",
+     "emoji": "🎶🏞️",
+     "morceaux": [
+      [
+       "时鸣",
+       "shí míng",
+       "chantent de temps en temps"
+      ],
+      [
+       "春涧中",
+       "chūn jiàn zhōng",
+       "dans le ravin au printemps"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "小心身体 · Attention à la santé",
+  "mots": [
+   {
+    "hanzi": "血",
+    "pinyin": "xuè",
+    "fr": "le sang",
+    "emoji": "🩸"
+   },
+   {
+    "hanzi": "伤",
+    "pinyin": "shāng",
+    "fr": "la blessure",
+    "emoji": "🩹"
+   },
+   {
+    "hanzi": "痛",
+    "pinyin": "tòng",
+    "fr": "la douleur",
+    "emoji": "😣"
+   },
+   {
+    "hanzi": "胖",
+    "pinyin": "pàng",
+    "fr": "gros",
+    "emoji": "🐷"
+   },
+   {
+    "hanzi": "救",
+    "pinyin": "jiù",
+    "fr": "sauver",
+    "emoji": "🚑"
+   },
+   {
+    "hanzi": "冒",
+    "pinyin": "mào",
+    "fr": "(感冒 : le rhume)",
+    "emoji": "🤧"
+   },
+   {
+    "hanzi": "危",
+    "pinyin": "wēi",
+    "fr": "le danger (危险)",
+    "emoji": "⚠️"
+   },
+   {
+    "hanzi": "险",
+    "pinyin": "xiǎn",
+    "fr": "dangereux (危险)",
+    "emoji": "☠️",
+    "abstrait": true
+   },
+   {
+    "hanzi": "保",
+    "pinyin": "bǎo",
+    "fr": "protéger (保护)",
+    "emoji": "🦺"
+   },
+   {
+    "hanzi": "防",
+    "pinyin": "fáng",
+    "fr": "prévenir, se protéger",
+    "emoji": "🧯"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "渔灯",
+    "pinyin": "yú dēng",
+    "fr": "la lampe du pêcheur",
+    "emoji": "🏮"
+   },
+   {
+    "hanzi": "萤",
+    "pinyin": "yíng",
+    "fr": "la luciole",
+    "emoji": "✨"
+   },
+   {
+    "hanzi": "浪",
+    "pinyin": "làng",
+    "fr": "la vague",
+    "emoji": "🌊"
+   }
+  ],
+  "poeme": {
+   "titre": "舟夜书所见 · Écrit la nuit sur un bateau",
+   "auteur": "查慎行 Zha Shenxing (1650-1727), dynastie Qing",
+   "lignes": [
+    {
+     "hanzi": "月黑见渔灯，",
+     "pinyin": "Yuè hēi jiàn yú dēng,",
+     "fr": "La nuit est sans lune, je vois la lampe d'un pêcheur :",
+     "emoji": "🌑🏮",
+     "morceaux": [
+      [
+       "月黑",
+       "yuè hēi",
+       "la nuit sans lune"
+      ],
+      [
+       "见渔灯",
+       "jiàn yú dēng",
+       "je vois la lampe d'un pêcheur"
+      ]
+     ]
+    },
+    {
+     "hanzi": "孤光一点萤。",
+     "pinyin": "gū guāng yì diǎn yíng.",
+     "fr": "une seule lumière, petite comme une luciole.",
+     "emoji": "✨",
+     "morceaux": [
+      [
+       "孤光",
+       "gū guāng",
+       "une lumière seule"
+      ],
+      [
+       "一点萤",
+       "yì diǎn yíng",
+       "comme une petite luciole"
+      ]
+     ]
+    },
+    {
+     "hanzi": "微微风簇浪，",
+     "pinyin": "Wēi wēi fēng cù làng,",
+     "fr": "Un vent léger soulève les vagues,",
+     "emoji": "🌬️🌊",
+     "morceaux": [
+      [
+       "微微风",
+       "wēi wēi fēng",
+       "un vent léger"
+      ],
+      [
+       "簇浪",
+       "cù làng",
+       "soulève les vagues"
+      ]
+     ]
+    },
+    {
+     "hanzi": "散作满河星。",
+     "pinyin": "sàn zuò mǎn hé xīng.",
+     "fr": "et la lumière s'éparpille en étoiles sur toute la rivière.",
+     "emoji": "🌟🏞️",
+     "morceaux": [
+      [
+       "散作",
+       "sàn zuò",
+       "s'éparpille en"
+      ],
+      [
+       "满河星",
+       "mǎn hé xīng",
+       "étoiles sur toute la rivière"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "上班 · Au travail",
+  "mots": [
+   {
+    "hanzi": "员",
+    "pinyin": "yuán",
+    "fr": "le membre, l'employé (服务员)",
+    "emoji": "🧑‍💼"
+   },
+   {
+    "hanzi": "专",
+    "pinyin": "zhuān",
+    "fr": "spécial, spécialiste (专家)",
+    "emoji": "🎓"
+   },
+   {
+    "hanzi": "导",
+    "pinyin": "dǎo",
+    "fr": "guider (导游 : le guide)",
+    "emoji": "🧭"
+   },
+   {
+    "hanzi": "领",
+    "pinyin": "lǐng",
+    "fr": "diriger, recevoir",
+    "emoji": "👔"
+   },
+   {
+    "hanzi": "管",
+    "pinyin": "guǎn",
+    "fr": "s'occuper de, gérer",
+    "emoji": "📋"
+   },
+   {
+    "hanzi": "任",
+    "pinyin": "rèn",
+    "fr": "la mission (任务)",
+    "emoji": "📌",
+    "abstrait": true
+   },
+   {
+    "hanzi": "负",
+    "pinyin": "fù",
+    "fr": "porter (负责 : être responsable)",
+    "emoji": "🎒",
+    "abstrait": true
+   },
+   {
+    "hanzi": "责",
+    "pinyin": "zé",
+    "fr": "le devoir (负责)",
+    "emoji": "⚖️",
+    "abstrait": true
+   },
+   {
+    "hanzi": "资",
+    "pinyin": "zī",
+    "fr": "l'argent (工资 : le salaire)",
+    "emoji": "💵"
+   },
+   {
+    "hanzi": "职",
+    "pinyin": "zhí",
+    "fr": "le poste (职业 : le métier)",
+    "emoji": "💼"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "柳",
+    "pinyin": "liǔ",
+    "fr": "le saule",
+    "emoji": "🌳"
+   },
+   {
+    "hanzi": "剪刀",
+    "pinyin": "jiǎn dāo",
+    "fr": "les ciseaux",
+    "emoji": "✂️"
+   },
+   {
+    "hanzi": "丝绦",
+    "pinyin": "sī tāo",
+    "fr": "le ruban de soie",
+    "emoji": "🎀"
+   }
+  ],
+  "poeme": {
+   "titre": "咏柳 · Chanson du saule",
+   "auteur": "贺知章 He Zhizhang (659-744), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "碧玉妆成一树高，",
+     "pinyin": "Bì yù zhuāng chéng yí shù gāo,",
+     "fr": "Comme paré de jade vert, un grand saule se dresse ;",
+     "emoji": "🌳💚",
+     "morceaux": [
+      [
+       "碧玉",
+       "bì yù",
+       "le jade vert"
+      ],
+      [
+       "妆成",
+       "zhuāng chéng",
+       "paré, habillé"
+      ],
+      [
+       "一树高",
+       "yí shù gāo",
+       "un grand arbre"
+      ]
+     ]
+    },
+    {
+     "hanzi": "万条垂下绿丝绦。",
+     "pinyin": "wàn tiáo chuí xià lǜ sī tāo.",
+     "fr": "dix mille branches pendent comme des rubans de soie verte.",
+     "emoji": "🎀",
+     "morceaux": [
+      [
+       "万条",
+       "wàn tiáo",
+       "dix mille branches"
+      ],
+      [
+       "垂下",
+       "chuí xià",
+       "pendent"
+      ],
+      [
+       "绿丝绦",
+       "lǜ sī tāo",
+       "des rubans de soie verte"
+      ]
+     ]
+    },
+    {
+     "hanzi": "不知细叶谁裁出，",
+     "pinyin": "Bù zhī xì yè shéi cái chū,",
+     "fr": "Qui donc a découpé ces fines feuilles ?",
+     "emoji": "🍃",
+     "morceaux": [
+      [
+       "不知",
+       "bù zhī",
+       "je ne sais pas"
+      ],
+      [
+       "细叶",
+       "xì yè",
+       "les fines feuilles"
+      ],
+      [
+       "谁裁出",
+       "shéi cái chū",
+       "qui les a découpées"
+      ]
+     ]
+    },
+    {
+     "hanzi": "二月春风似剪刀。",
+     "pinyin": "èr yuè chūn fēng sì jiǎn dāo.",
+     "fr": "Le vent du printemps, comme une paire de ciseaux !",
+     "emoji": "🌬️✂️",
+     "morceaux": [
+      [
+       "二月春风",
+       "èr yuè chūn fēng",
+       "le vent du printemps"
+      ],
+      [
+       "似剪刀",
+       "sì jiǎn dāo",
+       "est comme des ciseaux"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "想一想 · Réfléchir",
+  "mots": [
+   {
+    "hanzi": "解",
+    "pinyin": "jiě",
+    "fr": "dénouer, expliquer (解决 : résoudre)",
+    "emoji": "🔓"
+   },
+   {
+    "hanzi": "决",
+    "pinyin": "jué",
+    "fr": "décider (决定)",
+    "emoji": "✅"
+   },
+   {
+    "hanzi": "判",
+    "pinyin": "pàn",
+    "fr": "juger",
+    "emoji": "👨‍⚖️"
+   },
+   {
+    "hanzi": "断",
+    "pinyin": "duàn",
+    "fr": "couper, casser",
+    "emoji": "✂️"
+   },
+   {
+    "hanzi": "谈",
+    "pinyin": "tán",
+    "fr": "discuter",
+    "emoji": "💬"
+   },
+   {
+    "hanzi": "评",
+    "pinyin": "píng",
+    "fr": "évaluer (批评 : critiquer)",
+    "emoji": "⭐"
+   },
+   {
+    "hanzi": "议",
+    "pinyin": "yì",
+    "fr": "débattre (建议 : conseiller)",
+    "emoji": "🗣️",
+    "abstrait": true
+   },
+   {
+    "hanzi": "建",
+    "pinyin": "jiàn",
+    "fr": "construire (建议 : proposer)",
+    "emoji": "🏗️"
+   },
+   {
+    "hanzi": "念",
+    "pinyin": "niàn",
+    "fr": "penser à ; lire à voix haute",
+    "emoji": "💭",
+    "abstrait": true
+   },
+   {
+    "hanzi": "显",
+    "pinyin": "xiǎn",
+    "fr": "montrer (明显 : évident)",
+    "emoji": "🔎",
+    "abstrait": true
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "乡音",
+    "pinyin": "xiāng yīn",
+    "fr": "l'accent du pays",
+    "emoji": "🗣️"
+   },
+   {
+    "hanzi": "儿童",
+    "pinyin": "ér tóng",
+    "fr": "les enfants",
+    "emoji": "🧒"
+   },
+   {
+    "hanzi": "客",
+    "pinyin": "kè",
+    "fr": "l'invité, l'étranger",
+    "emoji": "🧳"
+   }
+  ],
+  "poeme": {
+   "titre": "回乡偶书 · Retour au pays natal",
+   "auteur": "贺知章 He Zhizhang (659-744), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "少小离家老大回，",
+     "pinyin": "Shào xiǎo lí jiā lǎo dà huí,",
+     "fr": "Parti jeune de chez moi, je reviens vieux ;",
+     "emoji": "🧒➡️👴",
+     "morceaux": [
+      [
+       "少小离家",
+       "shào xiǎo lí jiā",
+       "parti jeune de la maison"
+      ],
+      [
+       "老大回",
+       "lǎo dà huí",
+       "je reviens vieux"
+      ]
+     ]
+    },
+    {
+     "hanzi": "乡音无改鬓毛衰。",
+     "pinyin": "xiāng yīn wú gǎi bìn máo cuī.",
+     "fr": "mon accent n'a pas changé, mais mes cheveux ont blanchi.",
+     "emoji": "🗣️👴",
+     "morceaux": [
+      [
+       "乡音无改",
+       "xiāng yīn wú gǎi",
+       "l'accent n'a pas changé"
+      ],
+      [
+       "鬓毛衰",
+       "bìn máo cuī",
+       "les cheveux ont blanchi"
+      ]
+     ]
+    },
+    {
+     "hanzi": "儿童相见不相识，",
+     "pinyin": "Ér tóng xiāng jiàn bù xiāng shí,",
+     "fr": "Les enfants me voient, mais ne me reconnaissent pas ;",
+     "emoji": "🧒",
+     "morceaux": [
+      [
+       "儿童",
+       "ér tóng",
+       "les enfants"
+      ],
+      [
+       "相见",
+       "xiāng jiàn",
+       "me voient"
+      ],
+      [
+       "不相识",
+       "bù xiāng shí",
+       "ne me connaissent pas"
+      ]
+     ]
+    },
+    {
+     "hanzi": "笑问客从何处来。",
+     "pinyin": "xiào wèn kè cóng hé chù lái.",
+     "fr": "ils demandent en riant : « D'où viens-tu, étranger ? »",
+     "emoji": "😄❓",
+     "morceaux": [
+      [
+       "笑问",
+       "xiào wèn",
+       "ils demandent en riant"
+      ],
+      [
+       "客",
+       "kè",
+       "étranger"
+      ],
+      [
+       "从何处来",
+       "cóng hé chù lái",
+       "d'où viens-tu ?"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "穿衣服 · S'habiller",
+  "mots": [
+   {
+    "hanzi": "衫",
+    "pinyin": "shān",
+    "fr": "la chemise (衬衫)",
+    "emoji": "👔"
+   },
+   {
+    "hanzi": "衬",
+    "pinyin": "chèn",
+    "fr": "(衬衫 : la chemise)",
+    "emoji": "👕"
+   },
+   {
+    "hanzi": "裤",
+    "pinyin": "kù",
+    "fr": "le pantalon (裤子)",
+    "emoji": "👖"
+   },
+   {
+    "hanzi": "裙",
+    "pinyin": "qún",
+    "fr": "la jupe (裙子)",
+    "emoji": "👗"
+   },
+   {
+    "hanzi": "皮",
+    "pinyin": "pí",
+    "fr": "la peau, le cuir",
+    "emoji": "👞"
+   },
+   {
+    "hanzi": "布",
+    "pinyin": "bù",
+    "fr": "le tissu",
+    "emoji": "🧶"
+   },
+   {
+    "hanzi": "线",
+    "pinyin": "xiàn",
+    "fr": "le fil, la ligne",
+    "emoji": "🧵"
+   },
+   {
+    "hanzi": "双",
+    "pinyin": "shuāng",
+    "fr": "la paire",
+    "emoji": "🧦"
+   },
+   {
+    "hanzi": "挂",
+    "pinyin": "guà",
+    "fr": "accrocher",
+    "emoji": "🪝"
+   },
+   {
+    "hanzi": "箱",
+    "pinyin": "xiāng",
+    "fr": "la valise, la boîte",
+    "emoji": "🧳"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "黄鹂",
+    "pinyin": "huáng lí",
+    "fr": "le loriot (oiseau jaune)",
+    "emoji": "🐤"
+   },
+   {
+    "hanzi": "白鹭",
+    "pinyin": "bái lù",
+    "fr": "l'aigrette (oiseau blanc)",
+    "emoji": "🕊️"
+   },
+   {
+    "hanzi": "船",
+    "pinyin": "chuán",
+    "fr": "le bateau",
+    "emoji": "⛵"
+   }
+  ],
+  "poeme": {
+   "titre": "绝句 · Quatrain (Deux loriots)",
+   "auteur": "杜甫 Du Fu (712-770), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "两个黄鹂鸣翠柳，",
+     "pinyin": "Liǎng gè huáng lí míng cuì liǔ,",
+     "fr": "Deux loriots jaunes chantent dans le saule vert ;",
+     "emoji": "🐤🌳",
+     "morceaux": [
+      [
+       "两个黄鹂",
+       "liǎng gè huáng lí",
+       "deux loriots jaunes"
+      ],
+      [
+       "鸣翠柳",
+       "míng cuì liǔ",
+       "chantent dans le saule vert"
+      ]
+     ]
+    },
+    {
+     "hanzi": "一行白鹭上青天。",
+     "pinyin": "yì háng bái lù shàng qīng tiān.",
+     "fr": "une file d'aigrettes blanches monte dans le ciel bleu.",
+     "emoji": "🕊️💙",
+     "morceaux": [
+      [
+       "一行白鹭",
+       "yì háng bái lù",
+       "une file d'aigrettes blanches"
+      ],
+      [
+       "上青天",
+       "shàng qīng tiān",
+       "monte dans le ciel bleu"
+      ]
+     ]
+    },
+    {
+     "hanzi": "窗含西岭千秋雪，",
+     "pinyin": "Chuāng hán xī lǐng qiān qiū xuě,",
+     "fr": "Ma fenêtre encadre la neige éternelle des monts de l'Ouest ;",
+     "emoji": "🪟🏔️",
+     "morceaux": [
+      [
+       "窗含",
+       "chuāng hán",
+       "ma fenêtre contient"
+      ],
+      [
+       "西岭",
+       "xī lǐng",
+       "les monts de l'Ouest"
+      ],
+      [
+       "千秋雪",
+       "qiān qiū xuě",
+       "la neige de mille automnes"
+      ]
+     ]
+    },
+    {
+     "hanzi": "门泊东吴万里船。",
+     "pinyin": "mén bó dōng wú wàn lǐ chuán.",
+     "fr": "devant ma porte, des bateaux venus de dix mille lieues.",
+     "emoji": "🚪⛵",
+     "morceaux": [
+      [
+       "门泊",
+       "mén bó",
+       "devant la porte sont amarrés"
+      ],
+      [
+       "东吴",
+       "dōng wú",
+       "venus de l'Est (Wu)"
+      ],
+      [
+       "万里船",
+       "wàn lǐ chuán",
+       "des bateaux de dix mille lieues"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "我的心情 · Mes émotions",
+  "mots": [
+   {
+    "hanzi": "苦",
+    "pinyin": "kǔ",
+    "fr": "amer, dur",
+    "emoji": "🍋"
+   },
+   {
+    "hanzi": "吵",
+    "pinyin": "chǎo",
+    "fr": "bruyant ; se disputer",
+    "emoji": "📢"
+   },
+   {
+    "hanzi": "乱",
+    "pinyin": "luàn",
+    "fr": "en désordre",
+    "emoji": "🌪️"
+   },
+   {
+    "hanzi": "怪",
+    "pinyin": "guài",
+    "fr": "bizarre (奇怪)",
+    "emoji": "👽"
+   },
+   {
+    "hanzi": "奇",
+    "pinyin": "qí",
+    "fr": "étrange, étonnant (好奇 : curieux)",
+    "emoji": "🤩"
+   },
+   {
+    "hanzi": "烦",
+    "pinyin": "fán",
+    "fr": "agacé (麻烦 : embêtant)",
+    "emoji": "😤"
+   },
+   {
+    "hanzi": "恐",
+    "pinyin": "kǒng",
+    "fr": "la peur (恐怕 : je crains que)",
+    "emoji": "😱"
+   },
+   {
+    "hanzi": "敢",
+    "pinyin": "gǎn",
+    "fr": "oser",
+    "emoji": "🦁"
+   },
+   {
+    "hanzi": "希",
+    "pinyin": "xī",
+    "fr": "espérer (希望)",
+    "emoji": "🙏",
+    "abstrait": true
+   },
+   {
+    "hanzi": "望",
+    "pinyin": "wàng",
+    "fr": "regarder au loin ; espérer",
+    "emoji": "🔭"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "泉眼",
+    "pinyin": "quán yǎn",
+    "fr": "la source",
+    "emoji": "⛲"
+   },
+   {
+    "hanzi": "荷",
+    "pinyin": "hé",
+    "fr": "le lotus",
+    "emoji": "🪷"
+   },
+   {
+    "hanzi": "蜻蜓",
+    "pinyin": "qīng tíng",
+    "fr": "la libellule",
+    "emoji": "🪽"
+   }
+  ],
+  "poeme": {
+   "titre": "小池 · Le petit étang",
+   "auteur": "杨万里 Yang Wanli (1127-1206), dynastie Song",
+   "lignes": [
+    {
+     "hanzi": "泉眼无声惜细流，",
+     "pinyin": "Quán yǎn wú shēng xī xì liú,",
+     "fr": "La source, sans bruit, garde précieusement son mince filet d'eau ;",
+     "emoji": "⛲💧",
+     "morceaux": [
+      [
+       "泉眼无声",
+       "quán yǎn wú shēng",
+       "la source, sans bruit"
+      ],
+      [
+       "惜细流",
+       "xī xì liú",
+       "garde son mince filet d'eau"
+      ]
+     ]
+    },
+    {
+     "hanzi": "树阴照水爱晴柔。",
+     "pinyin": "shù yīn zhào shuǐ ài qíng róu.",
+     "fr": "l'ombre des arbres sur l'eau aime la douceur du beau temps.",
+     "emoji": "🌳☀️",
+     "morceaux": [
+      [
+       "树阴照水",
+       "shù yīn zhào shuǐ",
+       "l'ombre des arbres sur l'eau"
+      ],
+      [
+       "爱晴柔",
+       "ài qíng róu",
+       "aime la douceur du soleil"
+      ]
+     ]
+    },
+    {
+     "hanzi": "小荷才露尖尖角，",
+     "pinyin": "Xiǎo hé cái lù jiān jiān jiǎo,",
+     "fr": "Un petit lotus montre à peine sa pointe,",
+     "emoji": "🪷",
+     "morceaux": [
+      [
+       "小荷",
+       "xiǎo hé",
+       "un petit lotus"
+      ],
+      [
+       "才露",
+       "cái lù",
+       "montre à peine"
+      ],
+      [
+       "尖尖角",
+       "jiān jiān jiǎo",
+       "sa petite pointe"
+      ]
+     ]
+    },
+    {
+     "hanzi": "早有蜻蜓立上头。",
+     "pinyin": "zǎo yǒu qīng tíng lì shàng tou.",
+     "fr": "et déjà une libellule s'est posée dessus.",
+     "emoji": "🪽",
+     "morceaux": [
+      [
+       "早有",
+       "zǎo yǒu",
+       "déjà, il y a"
+      ],
+      [
+       "蜻蜓",
+       "qīng tíng",
+       "une libellule"
+      ],
+      [
+       "立上头",
+       "lì shàng tou",
+       "posée dessus"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "动手 · Les gestes",
+  "mots": [
+   {
+    "hanzi": "拍",
+    "pinyin": "pāi",
+    "fr": "taper, frapper doucement",
+    "emoji": "👏"
+   },
+   {
+    "hanzi": "抓",
+    "pinyin": "zhuā",
+    "fr": "attraper",
+    "emoji": "🦀"
+   },
+   {
+    "hanzi": "握",
+    "pinyin": "wò",
+    "fr": "serrer (握手 : la poignée de main)",
+    "emoji": "🤝"
+   },
+   {
+    "hanzi": "指",
+    "pinyin": "zhǐ",
+    "fr": "le doigt ; montrer du doigt",
+    "emoji": "👉"
+   },
+   {
+    "hanzi": "按",
+    "pinyin": "àn",
+    "fr": "appuyer",
+    "emoji": "🔘"
+   },
+   {
+    "hanzi": "搬",
+    "pinyin": "bān",
+    "fr": "déménager, transporter",
+    "emoji": "🚚"
+   },
+   {
+    "hanzi": "追",
+    "pinyin": "zhuī",
+    "fr": "poursuivre",
+    "emoji": "🏃"
+   },
+   {
+    "hanzi": "退",
+    "pinyin": "tuì",
+    "fr": "reculer",
+    "emoji": "🔙"
+   },
+   {
+    "hanzi": "转",
+    "pinyin": "zhuǎn",
+    "fr": "tourner",
+    "emoji": "🔄"
+   },
+   {
+    "hanzi": "把",
+    "pinyin": "bǎ",
+    "fr": "prendre ; (把 + objet)",
+    "emoji": "🫳",
+    "abstrait": true
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "天门",
+    "pinyin": "tiān mén",
+    "fr": "la Porte du Ciel (deux montagnes)",
+    "emoji": "⛰️"
+   },
+   {
+    "hanzi": "帆",
+    "pinyin": "fān",
+    "fr": "la voile",
+    "emoji": "⛵"
+   },
+   {
+    "hanzi": "青山",
+    "pinyin": "qīng shān",
+    "fr": "les montagnes vertes",
+    "emoji": "🏔️"
+   }
+  ],
+  "poeme": {
+   "titre": "望天门山 · Devant les monts de la Porte du Ciel",
+   "auteur": "李白 Li Bai (701-762), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "天门中断楚江开，",
+     "pinyin": "Tiān mén zhōng duàn Chǔ jiāng kāi,",
+     "fr": "La Porte du Ciel est coupée en deux, le fleuve s'y ouvre un passage ;",
+     "emoji": "⛰️🌊",
+     "morceaux": [
+      [
+       "天门中断",
+       "tiān mén zhōng duàn",
+       "la Porte du Ciel coupée au milieu"
+      ],
+      [
+       "楚江开",
+       "Chǔ jiāng kāi",
+       "le fleuve s'ouvre un passage"
+      ]
+     ]
+    },
+    {
+     "hanzi": "碧水东流至此回。",
+     "pinyin": "bì shuǐ dōng liú zhì cǐ huí.",
+     "fr": "l'eau verte coule vers l'est et tourbillonne ici.",
+     "emoji": "💧🔄",
+     "morceaux": [
+      [
+       "碧水东流",
+       "bì shuǐ dōng liú",
+       "l'eau verte coule vers l'est"
+      ],
+      [
+       "至此回",
+       "zhì cǐ huí",
+       "ici, elle tourne"
+      ]
+     ]
+    },
+    {
+     "hanzi": "两岸青山相对出，",
+     "pinyin": "Liǎng àn qīng shān xiāng duì chū,",
+     "fr": "Sur les deux rives, les montagnes vertes surgissent face à face ;",
+     "emoji": "🏔️🏔️",
+     "morceaux": [
+      [
+       "两岸青山",
+       "liǎng àn qīng shān",
+       "les montagnes des deux rives"
+      ],
+      [
+       "相对出",
+       "xiāng duì chū",
+       "surgissent face à face"
+      ]
+     ]
+    },
+    {
+     "hanzi": "孤帆一片日边来。",
+     "pinyin": "gū fān yí piàn rì biān lái.",
+     "fr": "une voile solitaire arrive du côté du soleil.",
+     "emoji": "⛵☀️",
+     "morceaux": [
+      [
+       "孤帆一片",
+       "gū fān yí piàn",
+       "une voile solitaire"
+      ],
+      [
+       "日边来",
+       "rì biān lái",
+       "arrive du côté du soleil"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "看表演 · Le spectacle",
+  "mots": [
+   {
+    "hanzi": "龙",
+    "pinyin": "lóng",
+    "fr": "le dragon",
+    "emoji": "🐉"
+   },
+   {
+    "hanzi": "美",
+    "pinyin": "měi",
+    "fr": "beau",
+    "emoji": "🌹"
+   },
+   {
+    "hanzi": "丽",
+    "pinyin": "lì",
+    "fr": "beau, joli (美丽)",
+    "emoji": "🦚"
+   },
+   {
+    "hanzi": "舞",
+    "pinyin": "wǔ",
+    "fr": "la danse (跳舞 : danser)",
+    "emoji": "💃"
+   },
+   {
+    "hanzi": "演",
+    "pinyin": "yǎn",
+    "fr": "jouer un rôle (表演 : le spectacle)",
+    "emoji": "🎭"
+   },
+   {
+    "hanzi": "剧",
+    "pinyin": "jù",
+    "fr": "la pièce de théâtre (京剧 : l'opéra de Pékin)",
+    "emoji": "🎎"
+   },
+   {
+    "hanzi": "戏",
+    "pinyin": "xì",
+    "fr": "le théâtre ; jouer (游戏 : le jeu)",
+    "emoji": "🎪"
+   },
+   {
+    "hanzi": "艺",
+    "pinyin": "yì",
+    "fr": "l'art (艺术)",
+    "emoji": "🎨"
+   },
+   {
+    "hanzi": "彩",
+    "pinyin": "cǎi",
+    "fr": "les couleurs (精彩 : magnifique)",
+    "emoji": "🌈"
+   },
+   {
+    "hanzi": "播",
+    "pinyin": "bō",
+    "fr": "diffuser (广播 : la radio)",
+    "emoji": "📻"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "乌",
+    "pinyin": "wū",
+    "fr": "le corbeau",
+    "emoji": "🐦"
+   },
+   {
+    "hanzi": "霜",
+    "pinyin": "shuāng",
+    "fr": "le givre",
+    "emoji": "❄️"
+   },
+   {
+    "hanzi": "钟声",
+    "pinyin": "zhōng shēng",
+    "fr": "le son de la cloche",
+    "emoji": "🔔"
+   }
+  ],
+  "poeme": {
+   "titre": "枫桥夜泊 · Nuit au pont des Érables",
+   "auteur": "张继 Zhang Ji (VIIIe siècle), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "月落乌啼霜满天，",
+     "pinyin": "Yuè luò wū tí shuāng mǎn tiān,",
+     "fr": "La lune se couche, un corbeau crie, le givre remplit le ciel ;",
+     "emoji": "🌙🐦‍⬛❄️",
+     "morceaux": [
+      [
+       "月落",
+       "yuè luò",
+       "la lune se couche"
+      ],
+      [
+       "乌啼",
+       "wū tí",
+       "un corbeau crie"
+      ],
+      [
+       "霜满天",
+       "shuāng mǎn tiān",
+       "le givre remplit le ciel"
+      ]
+     ]
+    },
+    {
+     "hanzi": "江枫渔火对愁眠。",
+     "pinyin": "jiāng fēng yú huǒ duì chóu mián.",
+     "fr": "face aux érables du fleuve et aux feux des pêcheurs, je dors mal, triste.",
+     "emoji": "🍁🔥😔",
+     "morceaux": [
+      [
+       "江枫",
+       "jiāng fēng",
+       "les érables du fleuve"
+      ],
+      [
+       "渔火",
+       "yú huǒ",
+       "les feux des pêcheurs"
+      ],
+      [
+       "对愁眠",
+       "duì chóu mián",
+       "je dors, triste"
+      ]
+     ]
+    },
+    {
+     "hanzi": "姑苏城外寒山寺，",
+     "pinyin": "Gū sū chéng wài Hán shān sì,",
+     "fr": "Hors de la ville de Suzhou, le temple de la Montagne froide",
+     "emoji": "🏯",
+     "morceaux": [
+      [
+       "姑苏城外",
+       "Gū sū chéng wài",
+       "hors de la ville de Suzhou"
+      ],
+      [
+       "寒山寺",
+       "Hán shān sì",
+       "le temple de Hanshan"
+      ]
+     ]
+    },
+    {
+     "hanzi": "夜半钟声到客船。",
+     "pinyin": "yè bàn zhōng shēng dào kè chuán.",
+     "fr": "envoie à minuit le son de sa cloche jusqu'à mon bateau.",
+     "emoji": "🔔⛵",
+     "morceaux": [
+      [
+       "夜半",
+       "yè bàn",
+       "à minuit"
+      ],
+      [
+       "钟声",
+       "zhōng shēng",
+       "le son de la cloche"
+      ],
+      [
+       "到客船",
+       "dào kè chuán",
+       "arrive au bateau du voyageur"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "水果和饮料 · Fruits et boissons",
+  "mots": [
+   {
+    "hanzi": "苹",
+    "pinyin": "píng",
+    "fr": "(苹果 : la pomme)",
+    "emoji": "🍎"
+   },
+   {
+    "hanzi": "蕉",
+    "pinyin": "jiāo",
+    "fr": "(香蕉 : la banane)",
+    "emoji": "🍌"
+   },
+   {
+    "hanzi": "香",
+    "pinyin": "xiāng",
+    "fr": "parfumé, qui sent bon",
+    "emoji": "🌸"
+   },
+   {
+    "hanzi": "甜",
+    "pinyin": "tián",
+    "fr": "sucré",
+    "emoji": "🍯"
+   },
+   {
+    "hanzi": "糖",
+    "pinyin": "táng",
+    "fr": "le sucre, le bonbon",
+    "emoji": "🍬"
+   },
+   {
+    "hanzi": "汤",
+    "pinyin": "tāng",
+    "fr": "la soupe",
+    "emoji": "🍜"
+   },
+   {
+    "hanzi": "汁",
+    "pinyin": "zhī",
+    "fr": "le jus (果汁)",
+    "emoji": "🧃"
+   },
+   {
+    "hanzi": "咖",
+    "pinyin": "kā",
+    "fr": "(咖啡 : le café)",
+    "emoji": "☕"
+   },
+   {
+    "hanzi": "啡",
+    "pinyin": "fēi",
+    "fr": "(咖啡 : le café)",
+    "emoji": "🫘"
+   },
+   {
+    "hanzi": "啤",
+    "pinyin": "pí",
+    "fr": "(啤酒 : la bière)",
+    "emoji": "🍺"
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "兄弟",
+    "pinyin": "xiōng dì",
+    "fr": "les frères",
+    "emoji": "👦"
+   },
+   {
+    "hanzi": "茱萸",
+    "pinyin": "zhū yú",
+    "fr": "le cornouiller (plante)",
+    "emoji": "🌿"
+   },
+   {
+    "hanzi": "佳节",
+    "pinyin": "jiā jié",
+    "fr": "le jour de fête",
+    "emoji": "🎉"
+   }
+  ],
+  "poeme": {
+   "titre": "九月九日忆山东兄弟 · Le 9e jour du 9e mois, je pense à mes frères",
+   "auteur": "王维 Wang Wei (701-761), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "独在异乡为异客，",
+     "pinyin": "Dú zài yì xiāng wéi yì kè,",
+     "fr": "Seul en pays étranger, je suis un étranger ;",
+     "emoji": "🧳",
+     "morceaux": [
+      [
+       "独在异乡",
+       "dú zài yì xiāng",
+       "seul dans un pays étranger"
+      ],
+      [
+       "为异客",
+       "wéi yì kè",
+       "je suis un étranger"
+      ]
+     ]
+    },
+    {
+     "hanzi": "每逢佳节倍思亲。",
+     "pinyin": "měi féng jiā jié bèi sī qīn.",
+     "fr": "à chaque jour de fête, ma famille me manque deux fois plus.",
+     "emoji": "🎉💭",
+     "morceaux": [
+      [
+       "每逢佳节",
+       "měi féng jiā jié",
+       "à chaque jour de fête"
+      ],
+      [
+       "倍思亲",
+       "bèi sī qīn",
+       "je pense deux fois plus à ma famille"
+      ]
+     ]
+    },
+    {
+     "hanzi": "遥知兄弟登高处，",
+     "pinyin": "Yáo zhī xiōng dì dēng gāo chù,",
+     "fr": "De loin, je sais que mes frères montent sur les hauteurs,",
+     "emoji": "⛰️👬",
+     "morceaux": [
+      [
+       "遥知",
+       "yáo zhī",
+       "de loin, on sait"
+      ],
+      [
+       "兄弟",
+       "xiōng dì",
+       "mes frères"
+      ],
+      [
+       "登高处",
+       "dēng gāo chù",
+       "montent sur les hauteurs"
+      ]
+     ]
+    },
+    {
+     "hanzi": "遍插茱萸少一人。",
+     "pinyin": "biàn chā zhū yú shǎo yì rén.",
+     "fr": "chacun porte une branche de cornouiller, mais il en manque un : moi.",
+     "emoji": "🌿",
+     "morceaux": [
+      [
+       "遍插茱萸",
+       "biàn chā zhū yú",
+       "tous portent une branche de cornouiller"
+      ],
+      [
+       "少一人",
+       "shǎo yì rén",
+       "il manque une personne"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "大自然 · La nature",
+  "mots": [
+   {
+    "hanzi": "沙",
+    "pinyin": "shā",
+    "fr": "le sable",
+    "emoji": "🏜️"
+   },
+   {
+    "hanzi": "金",
+    "pinyin": "jīn",
+    "fr": "l'or",
+    "emoji": "🥇"
+   },
+   {
+    "hanzi": "烟",
+    "pinyin": "yān",
+    "fr": "la fumée",
+    "emoji": "💨"
+   },
+   {
+    "hanzi": "浪",
+    "pinyin": "làng",
+    "fr": "la vague",
+    "emoji": "🌊"
+   },
+   {
+    "hanzi": "深",
+    "pinyin": "shēn",
+    "fr": "profond",
+    "emoji": "🕳️"
+   },
+   {
+    "hanzi": "暖",
+    "pinyin": "nuǎn",
+    "fr": "doux, tiède (暖和)",
+    "emoji": "🔥"
+   },
+   {
+    "hanzi": "种",
+    "pinyin": "zhǒng",
+    "fr": "la graine ; zhòng : planter",
+    "emoji": "🌱"
+   },
+   {
+    "hanzi": "落",
+    "pinyin": "luò",
+    "fr": "tomber",
+    "emoji": "🍂"
+   },
+   {
+    "hanzi": "环",
+    "pinyin": "huán",
+    "fr": "l'anneau (环境 : l'environnement)",
+    "emoji": "💍"
+   },
+   {
+    "hanzi": "境",
+    "pinyin": "jìng",
+    "fr": "le lieu (环境)",
+    "emoji": "🌳",
+    "abstrait": true
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "草",
+    "pinyin": "cǎo",
+    "fr": "l'herbe",
+    "emoji": "🌾"
+   },
+   {
+    "hanzi": "野火",
+    "pinyin": "yě huǒ",
+    "fr": "le feu de brousse",
+    "emoji": "🔥"
+   },
+   {
+    "hanzi": "古道",
+    "pinyin": "gǔ dào",
+    "fr": "le vieux chemin",
+    "emoji": "🛤️"
+   }
+  ],
+  "poeme": {
+   "titre": "赋得古原草送别 · L'herbe de la plaine, poème d'adieu",
+   "auteur": "白居易 Bai Juyi (772-846), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "离离原上草，",
+     "pinyin": "Lí lí yuán shàng cǎo,",
+     "fr": "L'herbe pousse dru sur la plaine,",
+     "emoji": "🌾",
+     "morceaux": [
+      [
+       "离离",
+       "lí lí",
+       "dru, très serrée"
+      ],
+      [
+       "原上草",
+       "yuán shàng cǎo",
+       "l'herbe de la plaine"
+      ]
+     ]
+    },
+    {
+     "hanzi": "一岁一枯荣。",
+     "pinyin": "yí suì yì kū róng.",
+     "fr": "chaque année, elle sèche puis reverdit.",
+     "emoji": "🍂🌱",
+     "morceaux": [
+      [
+       "一岁",
+       "yí suì",
+       "chaque année"
+      ],
+      [
+       "一枯荣",
+       "yì kū róng",
+       "elle sèche puis reverdit"
+      ]
+     ]
+    },
+    {
+     "hanzi": "野火烧不尽，",
+     "pinyin": "Yě huǒ shāo bú jìn,",
+     "fr": "Le feu de brousse ne la brûle jamais toute :",
+     "emoji": "🔥",
+     "morceaux": [
+      [
+       "野火",
+       "yě huǒ",
+       "le feu de brousse"
+      ],
+      [
+       "烧不尽",
+       "shāo bú jìn",
+       "ne la brûle pas toute"
+      ]
+     ]
+    },
+    {
+     "hanzi": "春风吹又生。",
+     "pinyin": "chūn fēng chuī yòu shēng.",
+     "fr": "quand souffle le vent du printemps, elle repousse.",
+     "emoji": "🌬️🌱",
+     "morceaux": [
+      [
+       "春风吹",
+       "chūn fēng chuī",
+       "le vent du printemps souffle"
+      ],
+      [
+       "又生",
+       "yòu shēng",
+       "elle repousse"
+      ]
+     ]
+    },
+    {
+     "hanzi": "远芳侵古道，",
+     "pinyin": "Yuǎn fāng qīn gǔ dào,",
+     "fr": "Son parfum lointain envahit le vieux chemin,",
+     "emoji": "🛤️",
+     "morceaux": [
+      [
+       "远芳",
+       "yuǎn fāng",
+       "le parfum lointain"
+      ],
+      [
+       "侵古道",
+       "qīn gǔ dào",
+       "envahit le vieux chemin"
+      ]
+     ]
+    },
+    {
+     "hanzi": "晴翠接荒城。",
+     "pinyin": "qíng cuì jiē huāng chéng.",
+     "fr": "son vert brillant touche la ville abandonnée.",
+     "emoji": "🏚️",
+     "morceaux": [
+      [
+       "晴翠",
+       "qíng cuì",
+       "le vert sous le soleil"
+      ],
+      [
+       "接荒城",
+       "jiē huāng chéng",
+       "rejoint la ville en ruine"
+      ]
+     ]
+    },
+    {
+     "hanzi": "又送王孙去，",
+     "pinyin": "Yòu sòng wáng sūn qù,",
+     "fr": "Une fois encore, je dis adieu à un ami,",
+     "emoji": "👋",
+     "morceaux": [
+      [
+       "又送",
+       "yòu sòng",
+       "encore une fois je dis adieu"
+      ],
+      [
+       "王孙去",
+       "wáng sūn qù",
+       "à l'ami qui part"
+      ]
+     ]
+    },
+    {
+     "hanzi": "萋萋满别情。",
+     "pinyin": "qī qī mǎn bié qíng.",
+     "fr": "et l'herbe épaisse est pleine de la tristesse du départ.",
+     "emoji": "🌾😢",
+     "morceaux": [
+      [
+       "萋萋",
+       "qī qī",
+       "l'herbe épaisse"
+      ],
+      [
+       "满别情",
+       "mǎn bié qíng",
+       "pleine de tristesse du départ"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
+ },
+ {
+  "titre": "比赛 · La compétition",
+  "mots": [
+   {
+    "hanzi": "跳",
+    "pinyin": "tiào",
+    "fr": "sauter",
+    "emoji": "🦘"
+   },
+   {
+    "hanzi": "泳",
+    "pinyin": "yǒng",
+    "fr": "nager (游泳)",
+    "emoji": "🏊"
+   },
+   {
+    "hanzi": "足",
+    "pinyin": "zú",
+    "fr": "le pied (足球 : le football)",
+    "emoji": "⚽"
+   },
+   {
+    "hanzi": "赛",
+    "pinyin": "sài",
+    "fr": "la compétition (比赛)",
+    "emoji": "🏟️"
+   },
+   {
+    "hanzi": "赢",
+    "pinyin": "yíng",
+    "fr": "gagner",
+    "emoji": "🏆"
+   },
+   {
+    "hanzi": "输",
+    "pinyin": "shū",
+    "fr": "perdre",
+    "emoji": "😞"
+   },
+   {
+    "hanzi": "强",
+    "pinyin": "qiáng",
+    "fr": "fort",
+    "emoji": "💪"
+   },
+   {
+    "hanzi": "胜",
+    "pinyin": "shèng",
+    "fr": "la victoire (胜利)",
+    "emoji": "✌️"
+   },
+   {
+    "hanzi": "武",
+    "pinyin": "wǔ",
+    "fr": "martial (武术 : les arts martiaux)",
+    "emoji": "🥋"
+   },
+   {
+    "hanzi": "术",
+    "pinyin": "shù",
+    "fr": "la technique, l'art (技术)",
+    "emoji": "🛠️",
+    "abstrait": true
+   }
+  ],
+  "vocab": [
+   {
+    "hanzi": "雨",
+    "pinyin": "yǔ",
+    "fr": "la pluie",
+    "emoji": "🌧️"
+   },
+   {
+    "hanzi": "江船",
+    "pinyin": "jiāng chuán",
+    "fr": "le bateau sur le fleuve",
+    "emoji": "⛵"
+   },
+   {
+    "hanzi": "花",
+    "pinyin": "huā",
+    "fr": "la fleur",
+    "emoji": "🌺"
+   }
+  ],
+  "poeme": {
+   "titre": "春夜喜雨 · Joie de la pluie une nuit de printemps",
+   "auteur": "杜甫 Du Fu (712-770), dynastie Tang",
+   "lignes": [
+    {
+     "hanzi": "好雨知时节，",
+     "pinyin": "Hǎo yǔ zhī shí jié,",
+     "fr": "La bonne pluie connaît sa saison :",
+     "emoji": "🌧️",
+     "morceaux": [
+      [
+       "好雨",
+       "hǎo yǔ",
+       "la bonne pluie"
+      ],
+      [
+       "知时节",
+       "zhī shí jié",
+       "connaît sa saison"
+      ]
+     ]
+    },
+    {
+     "hanzi": "当春乃发生。",
+     "pinyin": "dāng chūn nǎi fā shēng.",
+     "fr": "c'est au printemps qu'elle arrive.",
+     "emoji": "🌸",
+     "morceaux": [
+      [
+       "当春",
+       "dāng chūn",
+       "au printemps"
+      ],
+      [
+       "乃发生",
+       "nǎi fā shēng",
+       "elle arrive"
+      ]
+     ]
+    },
+    {
+     "hanzi": "随风潜入夜，",
+     "pinyin": "Suí fēng qián rù yè,",
+     "fr": "Avec le vent, elle se glisse dans la nuit,",
+     "emoji": "🌬️🌃",
+     "morceaux": [
+      [
+       "随风",
+       "suí fēng",
+       "avec le vent"
+      ],
+      [
+       "潜入夜",
+       "qián rù yè",
+       "se glisse dans la nuit"
+      ]
+     ]
+    },
+    {
+     "hanzi": "润物细无声。",
+     "pinyin": "rùn wù xì wú shēng.",
+     "fr": "elle mouille toute chose, fine et sans bruit.",
+     "emoji": "💧🤫",
+     "morceaux": [
+      [
+       "润物",
+       "rùn wù",
+       "elle mouille toute chose"
+      ],
+      [
+       "细无声",
+       "xì wú shēng",
+       "fine et sans bruit"
+      ]
+     ]
+    },
+    {
+     "hanzi": "野径云俱黑，",
+     "pinyin": "Yě jìng yún jù hēi,",
+     "fr": "Sur les sentiers des champs, les nuages sont tout noirs ;",
+     "emoji": "☁️🌑",
+     "morceaux": [
+      [
+       "野径",
+       "yě jìng",
+       "les sentiers des champs"
+      ],
+      [
+       "云俱黑",
+       "yún jù hēi",
+       "les nuages tout noirs"
+      ]
+     ]
+    },
+    {
+     "hanzi": "江船火独明。",
+     "pinyin": "jiāng chuán huǒ dú míng.",
+     "fr": "seule brille la lumière d'un bateau sur le fleuve.",
+     "emoji": "⛵🔥",
+     "morceaux": [
+      [
+       "江船",
+       "jiāng chuán",
+       "le bateau sur le fleuve"
+      ],
+      [
+       "火独明",
+       "huǒ dú míng",
+       "seule sa lumière brille"
+      ]
+     ]
+    },
+    {
+     "hanzi": "晓看红湿处，",
+     "pinyin": "Xiǎo kàn hóng shī chù,",
+     "fr": "À l'aube, regarde ces taches rouges et mouillées :",
+     "emoji": "🌅🌺",
+     "morceaux": [
+      [
+       "晓看",
+       "xiǎo kàn",
+       "à l'aube, regarde"
+      ],
+      [
+       "红湿处",
+       "hóng shī chù",
+       "les endroits rouges et mouillés"
+      ]
+     ]
+    },
+    {
+     "hanzi": "花重锦官城。",
+     "pinyin": "huā zhòng Jǐn guān chéng.",
+     "fr": "les fleurs, lourdes de pluie, couvrent la ville de Chengdu.",
+     "emoji": "🌺🏯",
+     "morceaux": [
+      [
+       "花重",
+       "huā zhòng",
+       "les fleurs lourdes de pluie"
+      ],
+      [
+       "锦官城",
+       "Jǐn guān chéng",
+       "la ville de Chengdu"
+      ]
+     ]
+    }
+   ]
+  },
+  "hsk": 3
  }
 ]

@@ -114,7 +114,7 @@ NOMS = {'👈': 'Backhand index pointing left', '👉': 'Backhand index pointing
         '✔️': 'Check mark', '♻️': 'Recycling symbol', '♾️': 'Infinity', '🧩': 'Puzzle piece', '🔀': 'Shuffle tracks button', '⏭️': 'Next track button',
         '🔤': 'Input latin letters', '🔂': 'Repeat single button', '📶': 'Antenna bars', '📩': 'Envelope with arrow', '🧊': 'Ice', '🏀': 'Basketball',
         '🏋️': 'Person lifting weights', '💥': 'Collision', '🛑': 'Stop sign', '⏩': 'Fast-forward button', '👟': 'Running shoe', '😰': 'Anxious face with sweat',
-        '🥰': 'Smiling face with hearts', '🍶': 'Sake', '🏃‍♀️': 'Woman running', '🏊': 'Person swimming', '🫂': 'People hugging', '🪴': 'Potted plant'}
+        '🥰': 'Smiling face with hearts', '🍶': 'Sake', '🏃‍♀️': 'Woman running', '🏊': 'Person swimming', '🫂': 'People hugging', '🪴': 'Potted plant', '☝️': 'Index pointing up', '🔝': 'Top arrow', '🚶‍♂️': 'Man walking', '⏯️': 'Play or pause button', '⚠️': 'Warning', '🌑': 'New moon', '🧑‍💼': 'Office worker', '💵': 'Dollar banknote', '👨‍⚖️': 'Man judge', '🔎': 'Magnifying glass tilted right', '🧶': 'Yarn', '🌪️': 'Tornado', '👽': 'Alien', '🤩': 'Star-struck', '😤': 'Face with steam from nose', '👏': 'Clapping hands', '🏚️': 'Derelict house', '🤽': 'Person playing water polo'}
 
 def noms_fluent(g):
     cps = [ord(c) for c in g if ord(c) != 0xfe0f]

@@ -46,6 +46,27 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 | 13 身体 · Le corps | 秋夕 · Soir d'automne | 杜牧 Du Mu (803-852), dynastie Tang | 眼睛脚腿嘴背疼药健康 |
 | 14 水边 · Au bord de l'eau | 观书有感 · En lisant, une pensée | 朱熹 Zhu Xi (1130-1200), dynastie Song | 海河湖船游澡流清满漂 |
 
+# Dragon Chinois · HSK 3 : contenu et droits
+
+140 caractères (14 leçons × 10), tous dans la liste officielle du niveau 3 (300 caractères) de la norme HSK 3.0 (GF 0025-2021), vérifiés avec ivankra/hsk30 (MIT). Aucun n'est dans Petit Panda ni dans un autre niveau. Leçons rangées du plus simple au plus long à écrire ; poèmes du plus court au plus difficile. Textes anciens du domaine public (auteurs morts depuis plus de 200 ans), pinyin et traductions écrits pour l'appli.
+
+| Leçon | Poème | Auteur | Caractères |
+|---|---|---|---|
+| 1 一家人 · La famille | 送别 · L'adieu | 王维 Wang Wei (701-761), dynastie Tang | 父母夫姑娘婚亲乡幸福 |
+| 2 多和少 · Plus ou moins | 独坐敬亭山 · Seul assis face au mont Jingting | 李白 Li Bai (701-762), dynastie Tang | 每另齐缺仅尽极某较概 |
+| 3 城市和农村 · La ville et la campagne | 江上渔者 · Le pêcheur sur le fleuve | 范仲淹 Fan Zhongyan (989-1052), dynastie Song | 城桥村农厂屋警区台社 |
+| 4 开始和结束 · Le début et la fin | 鸟鸣涧 · L'oiseau chante dans le ravin | 王维 Wang Wei (701-761), dynastie Tang | 初始终束继续仍曾将至 |
+| 5 小心身体 · Attention à la santé | 舟夜书所见 · Écrit la nuit sur un bateau | 查慎行 Zha Shenxing (1650-1727), dynastie Qing | 血伤痛胖救冒危险保防 |
+| 6 上班 · Au travail | 咏柳 · Chanson du saule | 贺知章 He Zhizhang (659-744), dynastie Tang | 员专导领管任负责资职 |
+| 7 想一想 · Réfléchir | 回乡偶书 · Retour au pays natal | 贺知章 He Zhizhang (659-744), dynastie Tang | 解决判断谈评议建念显 |
+| 8 穿衣服 · S'habiller | 绝句 · Quatrain (Deux loriots) | 杜甫 Du Fu (712-770), dynastie Tang | 衫衬裤裙皮布线双挂箱 |
+| 9 我的心情 · Mes émotions | 小池 · Le petit étang | 杨万里 Yang Wanli (1127-1206), dynastie Song | 苦吵乱怪奇烦恐敢希望 |
+| 10 动手 · Les gestes | 望天门山 · Devant les monts de la Porte du Ciel | 李白 Li Bai (701-762), dynastie Tang | 拍抓握指按搬追退转把 |
+| 11 看表演 · Le spectacle | 枫桥夜泊 · Nuit au pont des Érables | 张继 Zhang Ji (VIIIe siècle), dynastie Tang | 龙美丽舞演剧戏艺彩播 |
+| 12 水果和饮料 · Fruits et boissons | 九月九日忆山东兄弟 · Le 9e jour du 9e mois, je pense à mes frères | 王维 Wang Wei (701-761), dynastie Tang | 苹蕉香甜糖汤汁咖啡啤 |
+| 13 大自然 · La nature | 赋得古原草送别 · L'herbe de la plaine, poème d'adieu | 白居易 Bai Juyi (772-846), dynastie Tang | 沙金烟浪深暖种落环境 |
+| 14 比赛 · La compétition | 春夜喜雨 · Joie de la pluie une nuit de printemps | 杜甫 Du Fu (712-770), dynastie Tang | 跳泳足赛赢输强胜武术 |
+
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).
