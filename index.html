@@ -334,7 +334,7 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
   <br><button id="maj-appli" class="petit-btn">🔄 Mettre à jour l'appli</button>
   <br><button class="petit-btn" style="margin-top:14px" onclick="ouvrirParents()">👪 Pour les parents</button>
   <br><button class="petit-btn" style="margin-top:14px" id="btn-complet" onclick="basculerComplet()"></button>
-  <p class="note" id="version-appli">Version du 13/12, 5h00</p>
+  <p class="note" id="version-appli">Version du 13/12, 5h10</p>
   <div hidden><button id="test-voix"></button><select id="choix-voix"></select><button id="test-voix-fr"></button><select id="choix-voix-fr"></select></div>
 </div>
 
@@ -357,6 +357,7 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
     <button class="gros-btn" onclick="regarderTraits()">👀<small>Regarder</small></button>
     <button class="gros-btn" onclick="aToiEcrire()">✍️<small>À toi</small></button>
     <button class="gros-btn" onclick="carSuivant()">➡️<small>Suivant</small></button>
+    <button class="gros-btn" onclick="ouvrirImpression()">🖨️<small>Imprimer / PDF</small></button>
   </div>
 </section>
 
@@ -460,7 +461,7 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
 </div>
 
 <div id="impression" class="impression">
-  <div class="imp-barre"><button class="petit-btn" onclick="fermerImpression()">✕ Fermer</button><button class="petit-btn imp-go" id="imp-go" onclick="imprimerFiches()">🖨️ Imprimer</button></div>
+  <div class="imp-barre"><button class="petit-btn" onclick="fermerImpression()">✕ Fermer</button><span style="display:flex;gap:8px"><button class="petit-btn" id="imp-pdf" onclick="telechargerPdf()">📄 PDF</button><button class="petit-btn imp-go" id="imp-go" onclick="imprimerFiches()">🖨️ Imprimer</button></span></div>
   <div id="imp-fiches"></div>
   <div id="imp-verrou" class="imp-verrou" onclick="cadenas('Les 15 fiches à imprimer de chaque leçon')">🔒 <b>10 autres fiches</b> dans la version complète</div>
 </div>
@@ -1634,6 +1635,16 @@ async function imprimerFiches() {
   // secours : on ouvre le PDF, puis bouton Partager ⬆️ > Imprimer
   const url = URL.createObjectURL(pdfFiches); const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.download = pdfFiches.name; document.body.appendChild(a); a.click(); a.remove();
 }
+// 📄 PDF : sur tous les appareils, enregistre les fiches en PDF (pour les garder ou les imprimer plus tard)
+async function telechargerPdf() {
+  const btn = document.getElementById('imp-pdf'); btn.textContent = '⏳'; btn.disabled = true;
+  try {
+    const f = pdfFiches || await fabriquerPdf();
+    if (estIOS && navigator.canShare && navigator.canShare({ files: [f] })) { try { await navigator.share({ files: [f], title: f.name }); return; } catch (e) { if (e && e.name === 'AbortError') return; } }
+    const url = URL.createObjectURL(f), a = document.createElement('a'); a.href = url; a.download = f.name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  } catch (e) {} finally { btn.textContent = '📄 PDF'; btn.disabled = false; }
+}
 function fermerImpression() { document.getElementById('impression').classList.remove('visible'); }
 window.addEventListener('beforeprint', () => document.querySelectorAll('.fiche').forEach(f => { f.dataset.t = f.style.transform; f.style.transform = ''; }));
 window.addEventListener('afterprint', ajusterFiches);
@@ -1678,7 +1689,7 @@ document.getElementById('maj-appli').onclick = async () => {
 };
 // Nouvelle version en ligne ? On compare avec version.txt sur internet (sans internet : rien ne s'affiche).
 // ⚠️ À chaque envoi : mettre la même date ici, dans #version-appli et dans version.txt
-const VERSION_APPLI = '13/12, 5h00';
+const VERSION_APPLI = '13/12, 5h10';
 function verifierVersion() {
   if (!navigator.onLine) return;
   fetch('version.txt?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : null).then(t => {
