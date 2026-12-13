@@ -67,6 +67,27 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 | 13 大自然 · La nature | 赋得古原草送别 · L'herbe de la plaine, poème d'adieu | 白居易 Bai Juyi (772-846), dynastie Tang | 沙金烟浪深暖种落环境 |
 | 14 比赛 · La compétition | 春夜喜雨 · Joie de la pluie une nuit de printemps | 杜甫 Du Fu (712-770), dynastie Tang | 跳泳足赛赢输强胜武术 |
 
+# Dragon Chinois · HSK 4 : contenu et droits
+
+140 caractères (14 leçons × 10), tous dans la liste officielle du niveau 4 (300 caractères) de la norme HSK 3.0 (GF 0025-2021), vérifiés avec ivankra/hsk30 (MIT). Aucun n'est dans Petit Panda ni dans un autre niveau. Leçons rangées du plus simple au plus long à écrire ; poèmes du plus court au plus difficile. Textes anciens du domaine public (auteurs morts depuis plus de 200 ans), pinyin et traductions écrits pour l'appli.
+
+| Leçon | Poème | Auteur | Caractères |
+|---|---|---|---|
+| 1 既然……却…… · Les mots de liaison | 登乐游原 · Sur le plateau de Leyou | 李商隐 Li Shangyin (vers 813-858), dynastie Tang | 与之未即乎却则既甚竟 |
+| 2 亲戚 · Les proches | 竹里馆 · Le pavillon dans les bambous | 王维 Wang Wei (701-761), dynastie Tang | 阿姨叔婆孙兄妻丈妇郎 |
+| 3 买东西 2 · Acheter et vendre | 忆江南 · Souvenir du Sud du fleuve (poème chanté, 词) | 白居易 Bai Juyi (772-846), dynastie Tang | 购售货折码奖财穷免销 |
+| 4 森林和泉水 · Forêts et sources | 送元二使安西 · Adieu à Yuan Er, envoyé à Anxi | 王维 Wang Wei (701-761), dynastie Tang | 林森植棵泉江矿陆源宁 |
+| 5 好朋友 · Les amis | 黄鹤楼送孟浩然之广陵 · À la tour de la Grue jaune, adieu à Meng Haoran | 李白 Li Bai (701-762), dynastie Tang | 伴伙俩帅聚招赞扬替席 |
+| 6 在路上 · Sur la route | 出塞 · Au-delà de la frontière | 王昌龄 Wang Changling (698-757), dynastie Tang | 轮航梯途堵逛列距移址 |
+| 7 身体 2 · Le corps, suite | 凉州词 · Chant de Liangzhou | 王翰 Wang Han (687-726), dynastie Tang | 牙骨肚腰胸泪躺呼吸醒 |
+| 8 学习 2 · Lire, écrire, traduire | 题西林壁 · Écrit sur le mur du temple Xilin | 苏轼 Su Shi (1037-1101), dynastie Song | 卷抄编阅翻译测毕授培 |
+| 9 变化 · Les changements | 饮湖上初晴后雨 · Sur le lac, du soleil puis de la pluie | 苏轼 Su Shi (1037-1101), dynastie Song | 减降扩缩迟延稳渐逐趋 |
+| 10 天气 2 · Le climat | 惠崇春江晚景 · Le fleuve au printemps, d'après une peinture de Huichong | 苏轼 Su Shi (1037-1101), dynastie Song | 冰伞雷季寒暑晒湿潮阵 |
+| 11 做家务 · Le ménage | 游园不值 · Visite manquée au jardin | 叶绍翁 Ye Shaoweng (XIIIe siècle), dynastie Song | 刷扫擦垃圾盖摆贴寄塑 |
+| 12 心里的感觉 · Ce qu'on ressent | 天净沙·秋思 · Pensées d'automne (chanson, 曲) | 马致远 Ma Zhiyuan (vers 1250-1321), dynastie Yuan | 梦惊闹笨勇聊默怀疑诚 |
+| 13 衣服和大小 · Habits et tailles | 过故人庄 · Visite à la ferme d'un vieil ami | 孟浩然 Meng Haoran (689-740), dynastie Tang | 帽袜巾袋戴厚薄宽细粗 |
+| 14 酸甜苦辣 · Les saveurs | 长歌行 · Long chant | anonyme, chanson populaire (乐府) de la dynastie Han (206 av. J.-C. - 220) | 瓜豆腐盐酸辣咸鲜浓粮 |
+
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).
