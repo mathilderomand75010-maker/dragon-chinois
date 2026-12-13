@@ -25,6 +25,27 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 | 13 一起玩 · On joue ! | 村居 · La vie au village | 高鼎 Gao Ding (1828-1880), dynastie Qing | 玩球打放爱喜欢想要休 |
 | 14 你好吗 · Comment ça va ? | 游子吟 · Chant du fils qui part | 孟郊 Meng Jiao (751-814), dynastie Tang | 冷热饿渴累快慢忙真很 |
 
+# Dragon Chinois · HSK 2 : contenu et droits
+
+140 caractères (14 leçons × 10), tous dans la liste officielle du niveau 2 (300 caractères) de la norme HSK 3.0 (GF 0025-2021), vérifiés avec ivankra/hsk30 (MIT). Aucun n'est dans Petit Panda ni dans un autre niveau. Leçons rangées du plus simple au plus long à écrire ; poèmes du plus court au plus difficile. Textes anciens du domaine public (auteurs morts depuis plus de 200 ans), pinyin et traductions écrits pour l'appli.
+
+| Leçon | Poème | Auteur | Caractères |
+|---|---|---|---|
+| 1 千和万 · Les grands nombres | 江雪 · La neige sur le fleuve | 柳宗元 Liu Zongyuan (773-819), dynastie Tang | 千万片份件层句斤公亿 |
+| 2 多久 · Le temps qui passe | 相思 · Je pense à toi | 王维 Wang Wei (701-761), dynastie Tang | 钟节末周久已又才刚永 |
+| 3 因为所以 · Parce que, donc | 鹿柴 · Le clos aux cerfs | 王维 Wang Wei (701-761), dynastie Tang | 因为所以但虽然而且如 |
+| 4 做练习 · Bien étudier | 画鸡 · Le coq | 唐寅 Tang Yin (1470-1524), dynastie Ming | 词典题板练复讲级讨论 |
+| 5 写信 · Écrire une lettre | 赠汪伦 · Pour Wang Lun | 李白 Li Bai (701-762), dynastie Tang | 信纸报卡印短喂封姓闻 |
+| 6 春夏秋冬 · Les saisons | 望庐山瀑布 · La cascade du mont Lu | 李白 Li Bai (701-762), dynastie Tang | 冬夏秋晴阴吹夜凉晨温 |
+| 7 去旅行 · En voyage | 早发白帝城 · Départ matinal de Baidi | 李白 Li Bai (701-762), dynastie Tang | 旅照护带接迎换离留轻 |
+| 8 动一动 · Le sport | 宿新市徐公店 · Une nuit à l'auberge de Xinshi | 杨万里 Yang Wanli (1127-1206), dynastie Song | 篮爬推拉举队碰运排掉 |
+| 9 在城里 · En ville | 山行 · Promenade en montagne | 杜牧 Du Mu (803-852), dynastie Tang | 街园铁座骑停市超租辆 |
+| 10 饭馆 · Au restaurant | 清明 · La fête de Qingming | 杜牧 Du Mu (803-852), dynastie Tang | 饺筷碗瓶餐饱味食卖酒 |
+| 11 在家里 · À la maison | 夜书所见 · Ce que j'ai vu la nuit | 叶绍翁 Ye Shaoweng (XIIIe siècle), dynastie Song | 狗猫灯椅鞋墙套装脏庭 |
+| 12 心情 · Les sentiments | 元日 · Le jour de l'An | 王安石 Wang Anshi (1021-1086), dynastie Song | 怕急静安情感舒愿意相 |
+| 13 身体 · Le corps | 秋夕 · Soir d'automne | 杜牧 Du Mu (803-852), dynastie Tang | 眼睛脚腿嘴背疼药健康 |
+| 14 水边 · Au bord de l'eau | 观书有感 · En lisant, une pensée | 朱熹 Zhu Xi (1130-1200), dynastie Song | 海河湖船游澡流清满漂 |
+
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).

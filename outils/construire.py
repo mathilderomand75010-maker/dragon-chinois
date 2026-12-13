@@ -110,7 +110,11 @@ NOMS = {'👈': 'Backhand index pointing left', '👉': 'Backhand index pointing
         '🗨️': 'Left speech bubble', '📛': 'Name badge', '🫴': 'Palm up hand', '🤲': 'Palms up together', '🧍': 'Person standing', '🤸': 'Person cartwheeling',
         '💃': 'Woman dancing', '🛶': 'Canoe', '🧱': 'Brick', '🪁': 'Kite', '🍽️': 'Fork and knife with plate', '♨️': 'Hot springs', '🫘': 'Beans', '🟰': 'Heavy equals sign', '0️⃣': 'Keycap 0', '🌗': 'Last quarter moon', '🛎️': 'Bellhop bell', '🛋️': 'Couch and lamp', '🧭': 'Compass', '🚩': 'Triangular flag', '📣': 'Megaphone', '📢': 'Loudspeaker', '🏓': 'Ping pong',
         '🎁': 'Wrapped gift', '👫': 'Woman and man holding hands', '🆕': 'New button', '🥇': '1st place medal', '👇': 'Backhand index pointing down',
-        '↩️': 'Right arrow curving left', '🗓️': 'Spiral calendar', '↔️': 'Left-right arrow', '🟥': 'Red square', '🛒': 'Shopping cart', '💯': 'Hundred points'}
+        '↩️': 'Right arrow curving left', '🗓️': 'Spiral calendar', '↔️': 'Left-right arrow', '🟥': 'Red square', '🛒': 'Shopping cart', '💯': 'Hundred points', '⚖️': 'Balance scale', '🏔️': 'Snow-capped mountain', '🎣': 'Fishing pole', '🧧': 'Red envelope', '🔚': 'End arrow', '⌛': 'Hourglass done',
+        '✔️': 'Check mark', '♻️': 'Recycling symbol', '♾️': 'Infinity', '🧩': 'Puzzle piece', '🔀': 'Shuffle tracks button', '⏭️': 'Next track button',
+        '🔤': 'Input latin letters', '🔂': 'Repeat single button', '📶': 'Antenna bars', '📩': 'Envelope with arrow', '🧊': 'Ice', '🏀': 'Basketball',
+        '🏋️': 'Person lifting weights', '💥': 'Collision', '🛑': 'Stop sign', '⏩': 'Fast-forward button', '👟': 'Running shoe', '😰': 'Anxious face with sweat',
+        '🥰': 'Smiling face with hearts', '🍶': 'Sake', '🏃‍♀️': 'Woman running', '🏊': 'Person swimming', '🫂': 'People hugging', '🪴': 'Potted plant'}
 
 def noms_fluent(g):
     cps = [ord(c) for c in g if ord(c) != 0xfe0f]
