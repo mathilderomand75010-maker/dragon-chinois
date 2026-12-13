@@ -109,6 +109,27 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 | 13 厨房 · La cuisine | 西江月·夜行黄沙道中 · Marche de nuit sur la route de Huangsha (词) | 辛弃疾 Xin Qiji (1140-1207), dynastie Song | 锅饼糕梨桃烤盒厨蔬柿 |
 | 14 人和人 · Les relations | 论语 · Les Entretiens (extraits) | 孔子 Confucius (551-479 av. J.-C.), et ses disciples | 陪劝骂骗拜邀赠贺敬尊 |
 
+# Dragon Chinois · HSK 6 : contenu et droits
+
+140 caractères (14 leçons × 10), tous dans la liste officielle du niveau 6 (300 caractères) de la norme HSK 3.0 (GF 0025-2021), vérifiés avec ivankra/hsk30 (MIT). Aucun n'est dans Petit Panda ni dans un autre niveau. Leçons rangées du plus simple au plus long à écrire ; poèmes du plus court au plus difficile. Textes anciens du domaine public (auteurs morts depuis plus de 200 ans), pinyin et traductions écrits pour l'appli.
+
+| Leçon | Poème | Auteur | Caractères |
+|---|---|---|---|
+| 1 若、恰、凡 · Nuances | 送杜少府之任蜀州 · Adieu à Du, qui part pour le Shu | 王勃 Wang Bo (vers 650-676), dynastie Tang | 凡予允若恰偏略诸贯衡 |
+| 2 地理 · La géographie | 次北固山下 · Halte au pied du mont Beigu | 王湾 Wang Wan (vers 693-751), dynastie Tang | 岛井谷坡洋峰湾港野沿 |
+| 3 生病 · La maladie | 归园田居·其三 · Retour aux champs (3) | 陶渊明 Tao Yuanming (vers 365-427), dynastie Jin | 肺肝肿晕炎菌胞症疾患 |
+| 4 法律 · La loi | 使至塞上 · Mission à la frontière | 王维 Wang Wei (701-761), dynastie Tang | 犯罪盗捕凶欺赌债审威 |
+| 5 历史 · L'histoire | 观沧海 · Contemplation de la mer | 曹操 Cao Cao (155-220), fin des Han | 皇帝宫剑旗塔寺墓祖宗 |
+| 6 科技 · Sciences et techniques | 钱塘湖春行 · Promenade de printemps au lac Qiantang | 白居易 Bai Juyi (772-846), dynastie Tang | 箭舰铜铅屏氧液宇械讯 |
+| 7 社会 · La société | 黄鹤楼 · La tour de la Grue jaune | 崔颢 Cui Hao (704-754), dynastie Tang | 镇庄宅岗聘捐援伍盟党 |
+| 8 文学艺术 · Lettres et arts | 长相思 · Longue nostalgie (poème chanté, 词) | 纳兰性德 Nalan Xingde (1655-1685), dynastie Qing | 墨绘奏蹈稿刊旋灵悟哲 |
+| 9 情绪 · Les états d'âme | 相见欢 · Joie des retrouvailles (poème chanté, 词) | 李煜 Li Yu (937-978), Tang du Sud | 怒愤傲骄忧愉盼憾歉惨 |
+| 10 经济 · L'économie | 登高 · En montant sur la hauteur | 杜甫 Du Fu (712-770), dynastie Tang | 税薪账股赚贫跌储额券 |
+| 11 灾难 2 · Désastres | 虞美人 · La belle Yu (poème chanté, 词) | 李煜 Li Yu (937-978), Tang du Sud | 爆炸洪暴裂毁灭塞陷残 |
+| 12 动作 3 · Mouvements du corps | 水调歌头 · Air de la mélodie de l'eau (poème chanté, 词) | 苏轼 Su Shi (1037-1101), dynastie Song | 踢踩蹲跪挖捡拖掏吞扭 |
+| 13 品格 · Les qualités et les défauts | 陋室铭 · Éloge de mon humble maison | 刘禹锡 Liu Yuxi (772-842), dynastie Tang | 懒狠酷顽洁谦忠恩杰慧 |
+| 14 厨房 2 · Cuisiner | 爱莲说 · De l'amour du lotus | 周敦颐 Zhou Dunyi (1017-1073), dynastie Song | 煮炒粥馒麦茄番薯酱醋 |
+
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).
