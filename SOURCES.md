@@ -172,6 +172,27 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 | 13 手和嘴 · Gestes de la main et de la bouche | 劝学 · Exhortation à l'étude (extraits) | 荀子 Xunzi (vers 313-238 av. J.-C.) | 啃嚼掰扛拎搂揪搓捶踹 |
 | 14 山川 · Reliefs et frontières | 生于忧患，死于安乐 · On vit des difficultés, on meurt du confort | 孟子 Mencius (vers 372-289 av. J.-C.) | 岭陵巅窟礁澜沧辽疆垄 |
 
+# Dragon Chinois · HSK 9 : contenu et droits
+
+140 caractères (14 leçons × 10), tous dans la liste officielle HSK 7-9 (1 200 caractères), découpée en trois niveaux du plus courant au plus rare de la norme HSK 3.0 (GF 0025-2021), vérifiés avec ivankra/hsk30 (MIT). Aucun n'est dans Petit Panda ni dans un autre niveau. Leçons rangées du plus simple au plus long à écrire ; poèmes du plus court au plus difficile. Textes anciens du domaine public (auteurs morts depuis plus de 200 ans), pinyin et traductions écrits pour l'appli.
+
+| Leçon | Poème | Auteur | Caractères |
+|---|---|---|---|
+| 1 文言虚词 · Petits mots du chinois classique | 道德经·上善若水 · Le bien suprême est comme l'eau (chapitre 8) | 老子 Laozi, Daodejing (vers le IVe siècle av. J.-C.) | 矣曰岂兹遂倘逾勿夷祀 |
+| 2 法律 · Loi et justice | 长恨歌 · Le chant des regrets éternels (extraits) | 白居易 Bai Juyi (772-846), dynastie Tang | 宪刑囚讼赃贼侦辖赎侠 |
+| 3 亲戚 · La belle-famille et la maison | 大学 · La Grande Étude (début) | 曾子 Zengzi (505-435 av. J.-C.), tradition confucéenne | 嫂媳婿娶姻婴姆侨奴仆 |
+| 4 日用品 · Objets d'autrefois et d'aujourd'hui | 中庸 · L'Invariable Milieu (début) | 子思 Zisi (vers 483-402 av. J.-C.), petit-fils de Confucius | 烛枕匙盏皂靴袍砖瓦筝 |
+| 5 建筑 · Bâtiments et lieux | 礼记·大同 · La Grande Harmonie | Le Livre des rites 礼记 (compilé vers le Ier siècle av. J.-C.) | 亭厦墅窑巷厢寨屯坪屿 |
+| 6 宗教与艺术 · Religion et arts | 庄子·濠梁之辩 · La joie des poissons (extrait) | 庄子 Zhuangzi (vers 369-286 av. J.-C.) | 僧巫菩祈虔咏颂韵谣弈 |
+| 7 抽象 · Jugements et qualités | 出师表 · Mémoire avant le départ en campagne (extraits) | 诸葛亮 Zhuge Liang (181-234), époque des Trois Royaumes | 颓逸淆紊谬蔑妄枉卓拙 |
+| 8 手的动作 · Gestes précis de la main | 庄子·逍遥游 · Libre randonnée (début) | 庄子 Zhuangzi (vers 369-286 av. J.-C.) | 捏拧揉撕抹捂拽掐挪揍 |
+| 9 心情 2 · Sentiments nuancés | 兰亭集序 · Préface au recueil du pavillon des Orchidées (début) | 王羲之 Wang Xizhi (303-361), dynastie Jin | 寞凄惋怯羡怡嬉馁惕恤 |
+| 10 动物 5 · Oiseaux, bêtes et poissons | 前赤壁赋 · Première ode à la Falaise rouge (extraits) | 苏轼 Su Shi (1037-1101), dynastie Song | 犬雀鹰雁鸦禽蛙虾鲨狮 |
+| 11 天空 · Le ciel et le temps qui passe | 阿房宫赋 · Ode au palais Epang (extraits) | 杜牧 Du Mu (803-852), dynastie Tang | 雾霞曙暮昼宙旭熙渺茫 |
+| 12 水 · Les eaux | 滕王阁序 · Préface au pavillon du prince Teng (extraits) | 王勃 Wang Bo (vers 650-676), dynastie Tang | 溪潭瀑涛滔漾溯渊沼汛 |
+| 13 植物与美食 · Plantes et saveurs | 过秦论 · Les fautes des Qin (extraits) | 贾谊 Jia Yi (200-168 av. J.-C.), dynastie Han | 枣蒜椰粽馅蘑萍藤玫牡 |
+| 14 身体 6 · Corps et santé | 离骚 · Tristesse de la séparation (extraits) | 屈原 Qu Yuan (vers 340-278 av. J.-C.), royaume de Chu | 肾膝膛腺髓肢脂痰嗽瘟 |
+
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).
