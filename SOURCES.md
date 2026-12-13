@@ -130,6 +130,27 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 | 13 品格 · Les qualités et les défauts | 陋室铭 · Éloge de mon humble maison | 刘禹锡 Liu Yuxi (772-842), dynastie Tang | 懒狠酷顽洁谦忠恩杰慧 |
 | 14 厨房 2 · Cuisiner | 爱莲说 · De l'amour du lotus | 周敦颐 Zhou Dunyi (1017-1073), dynastie Song | 煮炒粥馒麦茄番薯酱醋 |
 
+# Dragon Chinois · HSK 7 : contenu et droits
+
+140 caractères (14 leçons × 10), tous dans la liste officielle HSK 7-9 (1 200 caractères), découpée en trois niveaux du plus courant au plus rare de la norme HSK 3.0 (GF 0025-2021), vérifiés avec ivankra/hsk30 (MIT). Aucun n'est dans Petit Panda ni dans un autre niveau. Leçons rangées du plus simple au plus long à écrire ; poèmes du plus court au plus difficile. Textes anciens du domaine public (auteurs morts depuis plus de 200 ans), pinyin et traductions écrits pour l'appli.
+
+| Leçon | Poème | Auteur | Caractères |
+|---|---|---|---|
+| 1 罪与罚 · Crimes et châtiments | 关雎 · Les oiseaux pêcheurs | 诗经 Livre des Odes, chant anonyme (XIe-VIe siècle av. J.-C.) | 仇劫诈窃叛俘耻辱贿惩 |
+| 2 文言虚词 · Mots du chinois classique | 蒹葭 · Les roseaux | 诗经 Livre des Odes, chant anonyme (XIe-VIe siècle av. J.-C.) | 莫乃皆兼恒屡罕趁迄譬 |
+| 3 身体 4 · Le corps en détail | 饮酒·其五 · En buvant du vin (5) | 陶渊明 Tao Yuanming (vers 365-427), dynastie Jin | 眉颈喉腹脉筋腔胎孕尿 |
+| 4 细致的动作 · Gestes précis | 月下独酌 · Boire seul sous la lune | 李白 Li Bai (701-762), dynastie Tang | 抖剥绑撒捞掀搅挠筛删 |
+| 5 江河湖海 · Fleuves et rivages | 春江花月夜 · Fleuve, fleurs et lune une nuit de printemps (début) | 张若虚 Zhang Ruoxu (vers 660-720), dynastie Tang | 川泊滨滩峡堤坝旱稻霜 |
+| 6 说话 2 · Parler | 无题 · Sans titre (Se voir est difficile) | 李商隐 Li Shangyin (vers 813-858), dynastie Tang | 夸嘱咐诵谎嘲唤誓恕驳 |
+| 7 美德 · Les vertus | 锦瑟 · Le luth décoré | 李商隐 Li Shangyin (vers 813-858), dynastie Tang | 孝慈仁恭俭谨慎恳毅廉 |
+| 8 变化 2 · Transformations | 念奴娇·赤壁怀古 · Souvenir du passé à la Falaise rouge (词) | 苏轼 Su Shi (1037-1101), dynastie Song | 晃沸凝焚腾涌渗塌坠衰 |
+| 9 行政 · L'administration | 雨霖铃 · Clochettes sous la pluie (poème chanté, 词) | 柳永 Liu Yong (vers 984-1053), dynastie Song | 函颁署募贩缴酬雇兑董 |
+| 10 情绪 2 · Humeurs sombres | 声声慢 · Lente mélodie (poème chanté, 词) | 李清照 Li Qingzhao (1084-vers 1155), dynastie Song | 哀惧倦愧恼羞闷躁痴寂 |
+| 11 动物 3 · Le monde animal | 马说 · Des chevaux | 韩愈 Han Yu (768-824), dynastie Tang | 狼鹅鹤蜂蜜蚊膀牧饲猎 |
+| 12 祭祀 · Croyances et rites | 江城子·记梦 · Rêve d'une nuit (poème chanté, 词) | 苏轼 Su Shi (1037-1101), dynastie Song | 庙仙魔祭殿碑坟葬悼儒 |
+| 13 针线活 · Couture et artisanat | 破阵子 · Chant de bataille (poème chanté, 词) | 辛弃疾 Xin Qiji (1140-1207), dynastie Song | 梳纱绣缝帐罩绵陶雕镶 |
+| 14 器物 · Objets du quotidien | 桃花源记 · La source aux fleurs de pêcher (début) | 陶渊明 Tao Yuanming (vers 365-427), dynastie Jin | 钉钩棍桶罐筒毯瓷蜡槽 |
+
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).
