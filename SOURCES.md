@@ -88,6 +88,27 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 | 13 衣服和大小 · Habits et tailles | 过故人庄 · Visite à la ferme d'un vieil ami | 孟浩然 Meng Haoran (689-740), dynastie Tang | 帽袜巾袋戴厚薄宽细粗 |
 | 14 酸甜苦辣 · Les saveurs | 长歌行 · Long chant | anonyme, chanson populaire (乐府) de la dynastie Han (206 av. J.-C. - 220) | 瓜豆腐盐酸辣咸鲜浓粮 |
 
+# Dragon Chinois · HSK 5 : contenu et droits
+
+140 caractères (14 leçons × 10), tous dans la liste officielle du niveau 5 (300 caractères) de la norme HSK 3.0 (GF 0025-2021), vérifiés avec ivankra/hsk30 (MIT). Aucun n'est dans Petit Panda ni dans un autre niveau. Leçons rangées du plus simple au plus long à écrire ; poèmes du plus court au plus difficile. Textes anciens du domaine public (auteurs morts depuis plus de 200 ans), pinyin et traductions écrits pour l'appli.
+
+| Leçon | Poème | Auteur | Caractères |
+|---|---|---|---|
+| 1 时间 3 · Moments et durées | 春日 · Jour de printemps | 朱熹 Zhu Xi (1130-1200), dynastie Song | 秒夕旦寿忆暂稍偶尔届 |
+| 2 外表 · L'apparence | 晓出净慈寺送林子方 · À l'aube, devant le temple Jingci, adieu à Lin Zifang | 杨万里 Yang Wanli (1127-1206), dynastie Song | 紫灰珠丑扮饰披软艳貌 |
+| 3 分析 · Analyser | 泊船瓜洲 · Bateau amarré à Guazhou | 王安石 Wang Anshi (1021-1086), dynastie Song | 键矛盾核估析逻辑彼尤 |
+| 4 家具 · Les meubles | 夜雨寄北 · Envoyé vers le nord, une nuit de pluie | 李商隐 Li Shangyin (vers 813-858), dynastie Tang | 柜帘盆锁铃叉厅卧壁宿 |
+| 5 身体 3 · Santé et corps | 芙蓉楼送辛渐 · Au pavillon Furong, adieu à Xin Jian | 王昌龄 Wang Changling (698-757), dynastie Tang | 鼻肩胃汗咳瘦肤肌肠敏 |
+| 6 音乐和运动 · Musique et sport | 示儿 · À mon fils | 陆游 Lu You (1125-1210), dynastie Song | 鼓琴弹钢棒冠军射击竞 |
+| 7 灾害 · Catastrophes et pollution | 乌衣巷 · La ruelle des Habits noirs | 刘禹锡 Liu Yuxi (772-842), dynastie Tang | 震灾毒冻碎烂漏污染损 |
+| 8 动物 2 · Les animaux | 如梦令 · Comme un rêve (poème chanté, 词) | 李清照 Li Qingzhao (1084-vers 1155), dynastie Song | 虎兔蛇鼠熊猴鸭羽咬逃 |
+| 9 伤心 · La tristesse | 春望 · Vue de printemps | 杜甫 Du Fu (712-770), dynastie Tang | 悲愁恨悔慌怨厌怜惜恋 |
+| 10 钱 · L'argent | 山居秋暝 · Soir d'automne dans la montagne | 王维 Wang Wei (701-761), dynastie Tang | 款贷赔挣签涨贸押偿惠 |
+| 11 性格 · Le caractère | 望岳 · En regardant le mont Tai | 杜甫 Du Fu (712-770), dynastie Tang | 聪傻呆勤狂豪幽耐虚肃 |
+| 12 动手 2 · Gestes forts | 清平乐·村居 · La vie au village (poème chanté, 词) | 辛弃疾 Xin Qiji (1140-1207), dynastie Song | 扔抬摔撞敲摘插拆挤抢 |
+| 13 厨房 · La cuisine | 西江月·夜行黄沙道中 · Marche de nuit sur la route de Huangsha (词) | 辛弃疾 Xin Qiji (1140-1207), dynastie Song | 锅饼糕梨桃烤盒厨蔬柿 |
+| 14 人和人 · Les relations | 论语 · Les Entretiens (extraits) | 孔子 Confucius (551-479 av. J.-C.), et ses disciples | 陪劝骂骗拜邀赠贺敬尊 |
+
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).
