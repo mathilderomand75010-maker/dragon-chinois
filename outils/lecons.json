@@ -30,13 +30,15 @@
     "hanzi": "边",
     "pinyin": "biān",
     "fr": "le côté, le bord",
-    "emoji": "🔲"
+    "emoji": "🔲",
+    "abstrait": true
    },
    {
     "hanzi": "旁",
     "pinyin": "páng",
     "fr": "à côté",
-    "emoji": "↔️"
+    "emoji": "↔️",
+    "abstrait": true
    },
    {
     "hanzi": "外",
@@ -48,13 +50,15 @@
     "hanzi": "间",
     "pinyin": "jiān",
     "fr": "entre ; la pièce",
-    "emoji": "🚪"
+    "emoji": "🚪",
+    "abstrait": true
    },
    {
     "hanzi": "方",
     "pinyin": "fāng",
     "fr": "le carré ; la direction",
-    "emoji": "🟥"
+    "emoji": "🟥",
+    "abstrait": true
    },
    {
     "hanzi": "京",
@@ -183,7 +187,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "数一数 · Compter plus loin",
@@ -210,7 +215,8 @@
     "hanzi": "几",
     "pinyin": "jǐ",
     "fr": "combien ?",
-    "emoji": "🧮"
+    "emoji": "🧮",
+    "abstrait": true
    },
    {
     "hanzi": "岁",
@@ -234,19 +240,22 @@
     "hanzi": "号",
     "pinyin": "hào",
     "fr": "le numéro, la date",
-    "emoji": "🔢"
+    "emoji": "🔢",
+    "abstrait": true
    },
    {
     "hanzi": "第",
     "pinyin": "dì",
     "fr": "premier, deuxième…",
-    "emoji": "🥇"
+    "emoji": "🥇",
+    "abstrait": true
    },
    {
     "hanzi": "次",
     "pinyin": "cì",
     "fr": "la fois",
-    "emoji": "🔁"
+    "emoji": "🔁",
+    "abstrait": true
    }
   ],
   "vocab": [
@@ -358,7 +367,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "动起来 · Bouger comme l'oie",
@@ -522,7 +532,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "他是谁 · Qui est-ce ?",
@@ -543,49 +554,57 @@
     "hanzi": "们",
     "pinyin": "men",
     "fr": "(pluriel) nous, vous, eux",
-    "emoji": "👥"
+    "emoji": "👥",
+    "abstrait": true
    },
    {
     "hanzi": "谁",
     "pinyin": "shéi",
     "fr": "qui ?",
-    "emoji": "🕵️"
+    "emoji": "🕵️",
+    "abstrait": true
    },
    {
     "hanzi": "这",
     "pinyin": "zhè",
     "fr": "ceci, ici",
-    "emoji": "👇"
+    "emoji": "👇",
+    "abstrait": true
    },
    {
     "hanzi": "那",
     "pinyin": "nà",
     "fr": "cela, là-bas",
-    "emoji": "👉"
+    "emoji": "👉",
+    "abstrait": true
    },
    {
     "hanzi": "都",
     "pinyin": "dōu",
     "fr": "tous, tout",
-    "emoji": "🙌"
+    "emoji": "🙌",
+    "abstrait": true
    },
    {
     "hanzi": "哪",
     "pinyin": "nǎ",
     "fr": "lequel ? où ?",
-    "emoji": "🤔"
+    "emoji": "🤔",
+    "abstrait": true
    },
    {
     "hanzi": "些",
     "pinyin": "xiē",
     "fr": "quelques",
-    "emoji": "🫘"
+    "emoji": "🫘",
+    "abstrait": true
    },
    {
     "hanzi": "也",
     "pinyin": "yě",
     "fr": "aussi",
-    "emoji": "➕"
+    "emoji": "➕",
+    "abstrait": true
    }
   ],
   "vocab": [
@@ -691,7 +710,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "去哪儿 · Où va-t-on ?",
@@ -742,13 +762,15 @@
     "hanzi": "到",
     "pinyin": "dào",
     "fr": "arriver",
-    "emoji": "🏁"
+    "emoji": "🏁",
+    "abstrait": true
    },
    {
     "hanzi": "从",
     "pinyin": "cóng",
     "fr": "depuis, à partir de",
-    "emoji": "🚩"
+    "emoji": "🚩",
+    "abstrait": true
    },
    {
     "hanzi": "汽",
@@ -860,7 +882,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "你叫什么 · Comment tu t'appelles ?",
@@ -881,7 +904,8 @@
     "hanzi": "名",
     "pinyin": "míng",
     "fr": "le nom",
-    "emoji": "📛"
+    "emoji": "📛",
+    "abstrait": true
    },
    {
     "hanzi": "话",
@@ -893,37 +917,43 @@
     "hanzi": "知",
     "pinyin": "zhī",
     "fr": "savoir",
-    "emoji": "💡"
+    "emoji": "💡",
+    "abstrait": true
    },
    {
     "hanzi": "道",
     "pinyin": "dào",
     "fr": "le chemin (知道 : savoir)",
-    "emoji": "🛤️"
+    "emoji": "🛤️",
+    "abstrait": true
    },
    {
     "hanzi": "认",
     "pinyin": "rèn",
     "fr": "reconnaître",
-    "emoji": "👀"
+    "emoji": "👀",
+    "abstrait": true
    },
    {
     "hanzi": "识",
     "pinyin": "shí",
     "fr": "connaître (认识)",
-    "emoji": "🧠"
+    "emoji": "🧠",
+    "abstrait": true
    },
    {
     "hanzi": "告",
     "pinyin": "gào",
     "fr": "annoncer (告诉 : dire)",
-    "emoji": "📢"
+    "emoji": "📢",
+    "abstrait": true
    },
    {
     "hanzi": "诉",
     "pinyin": "sù",
     "fr": "raconter (告诉)",
-    "emoji": "🗣️"
+    "emoji": "🗣️",
+    "abstrait": true
    }
   ],
   "vocab": [
@@ -1029,7 +1059,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "上课 · En classe",
@@ -1204,7 +1235,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "买东西 · Faire les courses",
@@ -1373,7 +1405,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "晚上 · Le soir",
@@ -1406,19 +1439,22 @@
     "hanzi": "前",
     "pinyin": "qián",
     "fr": "devant, avant",
-    "emoji": "⬆️"
+    "emoji": "⬆️",
+    "abstrait": true
    },
    {
     "hanzi": "后",
     "pinyin": "hòu",
     "fr": "derrière, après",
-    "emoji": "↩️"
+    "emoji": "↩️",
+    "abstrait": true
    },
    {
     "hanzi": "今",
     "pinyin": "jīn",
     "fr": "aujourd'hui",
-    "emoji": "📆"
+    "emoji": "📆",
+    "abstrait": true
    },
    {
     "hanzi": "年",
@@ -1430,13 +1466,15 @@
     "hanzi": "时",
     "pinyin": "shí",
     "fr": "le moment, l'heure",
-    "emoji": "⏰"
+    "emoji": "⏰",
+    "abstrait": true
    },
    {
     "hanzi": "候",
     "pinyin": "hòu",
     "fr": "le moment (时候)",
-    "emoji": "⏳"
+    "emoji": "⏳",
+    "abstrait": true
    }
   ],
   "vocab": [
@@ -1542,7 +1580,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "我的一天 · Ma journée",
@@ -1593,7 +1632,8 @@
     "hanzi": "现",
     "pinyin": "xiàn",
     "fr": "maintenant (现在)",
-    "emoji": "⌚"
+    "emoji": "⌚",
+    "abstrait": true
    },
    {
     "hanzi": "分",
@@ -1605,7 +1645,8 @@
     "hanzi": "期",
     "pinyin": "qī",
     "fr": "la période (星期 : la semaine)",
-    "emoji": "📅"
+    "emoji": "📅",
+    "abstrait": true
    }
   ],
   "vocab": [
@@ -1711,7 +1752,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "谢谢你 · Merci !",
@@ -1744,37 +1786,43 @@
     "hanzi": "跟",
     "pinyin": "gēn",
     "fr": "avec ; suivre",
-    "emoji": "🐾"
+    "emoji": "🐾",
+    "abstrait": true
    },
    {
     "hanzi": "您",
     "pinyin": "nín",
     "fr": "vous (poli)",
-    "emoji": "🎩"
+    "emoji": "🎩",
+    "abstrait": true
    },
    {
     "hanzi": "新",
     "pinyin": "xīn",
     "fr": "nouveau",
-    "emoji": "🆕"
+    "emoji": "🆕",
+    "abstrait": true
    },
    {
     "hanzi": "同",
     "pinyin": "tóng",
     "fr": "pareil, ensemble",
-    "emoji": "🟰"
+    "emoji": "🟰",
+    "abstrait": true
    },
    {
     "hanzi": "别",
     "pinyin": "bié",
     "fr": "ne … pas (défense)",
-    "emoji": "🚫"
+    "emoji": "🚫",
+    "abstrait": true
    },
    {
     "hanzi": "再",
     "pinyin": "zài",
     "fr": "encore, à nouveau",
-    "emoji": "🔄"
+    "emoji": "🔄",
+    "abstrait": true
    }
   ],
   "vocab": [
@@ -1880,7 +1928,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "吃饭 · À table !",
@@ -2049,7 +2098,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "一起玩 · On joue !",
@@ -2094,19 +2144,22 @@
     "hanzi": "欢",
     "pinyin": "huān",
     "fr": "joyeux (喜欢 : aimer bien)",
-    "emoji": "🎉"
+    "emoji": "🎉",
+    "abstrait": true
    },
    {
     "hanzi": "想",
     "pinyin": "xiǎng",
     "fr": "penser, avoir envie",
-    "emoji": "💭"
+    "emoji": "💭",
+    "abstrait": true
    },
    {
     "hanzi": "要",
     "pinyin": "yào",
     "fr": "vouloir",
-    "emoji": "🫴"
+    "emoji": "🫴",
+    "abstrait": true
    },
    {
     "hanzi": "休",
@@ -2238,7 +2291,8 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  },
  {
   "titre": "你好吗 · Comment ça va ?",
@@ -2295,13 +2349,15 @@
     "hanzi": "真",
     "pinyin": "zhēn",
     "fr": "vraiment",
-    "emoji": "✅"
+    "emoji": "✅",
+    "abstrait": true
    },
    {
     "hanzi": "很",
     "pinyin": "hěn",
     "fr": "très",
-    "emoji": "💪"
+    "emoji": "💪",
+    "abstrait": true
    }
   ],
   "vocab": [
@@ -2449,6 +2505,7 @@
      ]
     }
    ]
-  }
+  },
+  "hsk": 1
  }
 ]

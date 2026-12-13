@@ -77,9 +77,22 @@ def fabriquer_sons(liste):
                 sys.exit(f'Échec Azure pour {lang}: {t!r}')
             print(f'  son {k + 1}/{len(manquants)} {lang}: {t}')
     garder = {cle_son(t, lang) + '.mp3' for lang, t in liste}
+    panda = {cle_son(t, lang) + '.mp3' for lang, t in contenu_panda()}
     for f in os.listdir(dossier):
-        if f not in garder: os.remove(os.path.join(dossier, f))
-    return sorted(f[:-4] for f in os.listdir(dossier))
+        if f in panda and f not in garder: os.remove(os.path.join(dossier, f))
+    return sorted(f[:-4] for f in os.listdir(dossier) if f[:3] in ('fr_', 'zh_'))
+
+def contenu_panda():
+    # Les textes des leçons de Petit Panda (outils/panda_reference.html) : leurs sons ne servent pas à Dragon Chinois
+    h = open(os.path.join(ICI, 'outils', 'panda_reference.html'), encoding='utf-8').read()
+    t = set()
+    bloc = re.search(r'^const LECONS = \[\n(.*?)^\];$', h, re.S | re.M).group(1)
+    for hz in re.findall(r'hanzi:"([^"]+)"', bloc): t.add(('zh', hz)); t.add(('zh', PONCT.sub(' ', hz)))
+    for fr in re.findall(r'fr:"([^"]+)"', bloc): t.add(('fr', fr))
+    for v in json.loads(re.search(r'^const VOCAB = (\[\n.*?^\]);$', h, re.S | re.M).group(1).replace(',\n]', '\n]')):
+        for m in v: t.add(('zh', m['hanzi'])); t.add(('fr', m['fr']))
+    for k, v in js_const(h, 'TRAD_MORCEAUX').items(): t.add(('zh', k)); t.add(('fr', v))
+    return t
 
 # ---------- dessins ----------
 def graphemes(chaines):
@@ -132,10 +145,8 @@ def recuperer_dessins(chaines):
             if os.path.exists(dest): break
         else:
             print('  pas de dessin pour', g, code)
-    garder = {c + '.webp' for c in ok}
-    for f in os.listdir(dossier):
-        if f not in garder: os.remove(os.path.join(dossier, f))
-    return sorted(set(ok))
+    # on garde tous les dessins (l'interface en utilise beaucoup)
+    return sorted(f[:-5] for f in os.listdir(dossier) if f.endswith('.webp'))
 
 # ---------- tracés des caractères ----------
 def ecrire_traits(lecons):
@@ -183,7 +194,7 @@ def main():
     html = remplace(r'^const SONS = .*$', 'const SONS = new Set(' + json.dumps(sons) + ');')
     html = remplace(r'^const IMAGES = .*$', 'const IMAGES = new Set(' + json.dumps(images) + ');')
     open(p, 'w', encoding='utf-8').write(html)
-    fichiers = ['./', 'index.html', 'manifest.json', 'icone-192.png', 'icone-512.png', 'traits/hanzi-writer.min.js', 'traits/donnees.js', 'impression/html2canvas.min.js', 'impression/jspdf.umd.min.js'] + \
+    fichiers = ['./', 'index.html', 'manifest.json', 'icone-192.png', 'icone-512.png', 'traits/hanzi-writer.min.js', 'traits/donnees.js', 'impression/html2canvas.min.js', 'impression/jspdf.umd.min.js', 'langues/langues.js'] + [f'langues/{x}.js' for x in ('en', 'es', 'pt', 'ar', 'zh', 'ja')] + \
                [f'sons/{s}.mp3' for s in sons] + [f'images/{i}.webp' for i in images]
     h = hashlib.sha1()
     for f in fichiers[1:]:
