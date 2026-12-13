@@ -151,6 +151,27 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 | 13 针线活 · Couture et artisanat | 破阵子 · Chant de bataille (poème chanté, 词) | 辛弃疾 Xin Qiji (1140-1207), dynastie Song | 梳纱绣缝帐罩绵陶雕镶 |
 | 14 器物 · Objets du quotidien | 桃花源记 · La source aux fleurs de pêcher (début) | 陶渊明 Tao Yuanming (vers 365-427), dynastie Jin | 钉钩棍桶罐筒毯瓷蜡槽 |
 
+# Dragon Chinois · HSK 8 : contenu et droits
+
+140 caractères (14 leçons × 10), tous dans la liste officielle HSK 7-9 (1 200 caractères), découpée en trois niveaux du plus courant au plus rare de la norme HSK 3.0 (GF 0025-2021), vérifiés avec ivankra/hsk30 (MIT). Aucun n'est dans Petit Panda ni dans un autre niveau. Leçons rangées du plus simple au plus long à écrire ; poèmes du plus court au plus difficile. Textes anciens du domaine public (auteurs morts depuis plus de 200 ans), pinyin et traductions écrits pour l'appli.
+
+| Leçon | Poème | Auteur | Caractères |
+|---|---|---|---|
+| 1 古文用字 · Mots du style classique | 木兰诗 · La ballade de Mulan (extraits) | anonyme, chanson populaire des dynasties du Nord (Ve-VIe siècle) | 亦旨兆秉弘迭遏矩敛厄 |
+| 2 说话 3 · Paroles et cris | 将进酒 · Buvons ! (extraits) | 李白 Li Bai (701-762), dynastie Tang | 吼哼叮吩唠讥讽诫诽谤 |
+| 3 战争 · La guerre | 永遇乐·京口北固亭怀古 · Souvenirs au pavillon Beigu (词) | 辛弃疾 Xin Qiji (1140-1207), dynastie Song | 弓靶堡垒霸伐歼虏掠捍 |
+| 4 古代社会 · La société ancienne | 茅屋为秋风所破歌 · Ma chaumière détruite par le vent d'automne (extraits) | 杜甫 Du Fu (712-770), dynastie Tang | 君吏隶爵邦阁贾耕稼溉 |
+| 5 缺点 · Les défauts | 青玉案·元夕 · La fête des Lanternes (poème chanté, 词) | 辛弃疾 Xin Qiji (1140-1207), dynastie Song | 馋惰狡猾奸嫉惭沮窘骇 |
+| 6 声音和织物 · Sons et étoffes | 琵琶行 · Le chant du luth (extraits) | 白居易 Bai Juyi (772-846), dynastie Tang | 笛喇叭鼎锦绸纺妆喧噪 |
+| 7 动物 4 · Animaux fabuleux et réels | 蜀道难 · La route du Shu est difficile (début) | 李白 Li Bai (701-762), dynastie Tang | 鹿龟鸽豹鳄凤凰巢翅孵 |
+| 8 草木 · Arbres et plantes | 归去来兮辞 · Rentrons ! (extraits) | 陶渊明 Tao Yuanming (vers 365-427), dynastie Jin | 柳菊橘芽茎瓣柏槐株芝 |
+| 9 工具 · Outils | 师说 · Sur les maîtres (extraits) | 韩愈 Han Yu (768-824), dynastie Tang | 斧锤锯桨舵秤凳筐缸柄 |
+| 10 身体 5 · Le corps, encore | 鱼我所欲也 · Le poisson, je le désire (extraits) | 孟子 Mencius (vers 372-289 av. J.-C.) | 臂胳膊脖唇齿颊脊咙瘤 |
+| 11 厨房 3 · Saveurs et cuissons | 醉翁亭记 · Le pavillon du Vieillard ivre (début) | 欧阳修 Ouyang Xiu (1007-1072), dynastie Song | 姜葱椒菇橙煎炖煲卤酵 |
+| 12 光彩 · Couleurs et éclats | 岳阳楼记 · La tour de Yueyang (extraits) | 范仲淹 Fan Zhongyan (989-1052), dynastie Song | 虹焰碧翠苍斑灿煌缤澄 |
+| 13 手和嘴 · Gestes de la main et de la bouche | 劝学 · Exhortation à l'étude (extraits) | 荀子 Xunzi (vers 313-238 av. J.-C.) | 啃嚼掰扛拎搂揪搓捶踹 |
+| 14 山川 · Reliefs et frontières | 生于忧患，死于安乐 · On vit des difficultés, on meurt du confort | 孟子 Mencius (vers 372-289 av. J.-C.) | 岭陵巅窟礁澜沧辽疆垄 |
+
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).
