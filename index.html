@@ -263,6 +263,27 @@ nav button.active{opacity:1;background:var(--bg)}
 .trous{display:grid;gap:5mm;margin-top:6mm;text-align:center}
 .trous .vt{font-size:30pt;display:flex;justify-content:center;align-items:center;gap:1mm;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
 .trous .tzg{display:inline-flex}
+.relier .frg{font-size:15pt;color:#2C2A29;min-width:40mm}
+.grille-f{display:grid;grid-template-columns:repeat(4,1fr);gap:6mm;margin-top:8mm}
+.grille-f.trois{grid-template-columns:repeat(3,1fr)}
+.case-f{border:1.5px dashed #E6DFD3;border-radius:5mm;padding:4mm;display:flex;flex-direction:column;align-items:center;gap:3mm}
+.case-f .hz{font-size:40pt;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.case-f img{width:22mm;height:22mm}
+.case-f .pyf{font-size:16pt;color:#6B8E78;font-weight:600}
+.trait-f{width:30mm;border-bottom:1.5px solid #999;height:10mm}
+.rond-f{width:12mm;height:12mm;border:1.5px solid #D98C74;border-radius:50%;flex:none;display:inline-block}
+.vf{display:grid;gap:5mm;margin-top:6mm}
+.vf .q{display:flex;align-items:center;gap:12mm;border:1.5px dashed #E6DFD3;border-radius:5mm;padding:3mm 8mm}
+.vf img{width:22mm;height:22mm}.vf .hz{font-size:34pt;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.vf-c{font-size:22pt;color:#777;margin-left:6mm}
+.colorie{display:grid;grid-template-columns:repeat(5,1fr);gap:3mm;margin:8mm auto 0;width:150mm}
+.colorie .cc{border:1.5px solid #D98C74;height:26mm;display:flex;align-items:center;justify-content:center;font-size:34pt;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.vers-f{display:grid;grid-template-columns:1fr 1fr;column-gap:24mm;row-gap:7mm;margin-top:8mm;align-items:center}
+.vers-f>div{display:flex;align-items:center;gap:4mm;font-size:12pt}.vers-f .g{justify-content:flex-end;font-size:20pt}
+.vers-f .pt{width:4mm;height:4mm;border-radius:50%;background:#2C2A29;flex:none}
+.ordre-f{display:grid;gap:7mm;margin-top:10mm}.ordre-f .q{display:flex;align-items:center;gap:8mm;font-size:24pt}
+.recopie{display:grid;gap:2mm;margin-top:6mm}.recopie .vt{display:flex;gap:1.5mm;justify-content:center}
+.recopie .modele-v{text-align:center;font-size:10pt;color:#888;margin-bottom:4mm}
 .cadre{border:2px dashed #D98C74;border-radius:6mm;height:100mm;margin-top:2mm}
 .relier{margin-top:6mm}
 @page{size:A4;margin:0}
@@ -313,7 +334,7 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
   <br><button id="maj-appli" class="petit-btn">🔄 Mettre à jour l'appli</button>
   <br><button class="petit-btn" style="margin-top:14px" onclick="ouvrirParents()">👪 Pour les parents</button>
   <br><button class="petit-btn" style="margin-top:14px" id="btn-complet" onclick="basculerComplet()"></button>
-  <p class="note" id="version-appli">Version du 12/12, 17h50</p>
+  <p class="note" id="version-appli">Version du 13/12, 5h00</p>
   <div hidden><button id="test-voix"></button><select id="choix-voix"></select><button id="test-voix-fr"></button><select id="choix-voix-fr"></select></div>
 </div>
 
@@ -441,7 +462,7 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
 <div id="impression" class="impression">
   <div class="imp-barre"><button class="petit-btn" onclick="fermerImpression()">✕ Fermer</button><button class="petit-btn imp-go" id="imp-go" onclick="imprimerFiches()">🖨️ Imprimer</button></div>
   <div id="imp-fiches"></div>
-  <div id="imp-verrou" class="imp-verrou" onclick="cadenas('Les 5 fiches à imprimer de chaque leçon')">🔒 <b>3 autres fiches</b> dans la version complète</div>
+  <div id="imp-verrou" class="imp-verrou" onclick="cadenas('Les 15 fiches à imprimer de chaque leçon')">🔒 <b>10 autres fiches</b> dans la version complète</div>
 </div>
 
 <div id="cadenas" class="cadenas" role="dialog" aria-label="Version complète">
@@ -455,7 +476,7 @@ body.gratuit #niveaux-poeme button[data-n="1"] b::after,body.gratuit #niveaux-po
       <li>Les niveaux 2 et 3 des jeux</li>
       <li>Les révisions</li>
       <li>Les niveaux HSK 7, 8 et 9</li>
-      <li>Les 5 fiches à imprimer de chaque leçon</li>
+      <li>10 fiches à imprimer de plus par leçon</li>
       <li>La partie pour les parents</li>
     </ul>
     <p class="note">Bientôt disponible. Demande à un adulte.</p>
@@ -1513,10 +1534,54 @@ function fichesLecon() {
     const trous = lignes.map(l => { const ix = [...l.hanzi].map((c, j) => estHanzi(c) ? j : -1).filter(j => j >= 0); return hasard(ix); });
     pages.push((k, n) => `${ficheTete(k, n, 'Le poème : écris le caractère qui manque', 'Récite le poème et écris le caractère caché dans la case.')}
       <div class="trous">${lignes.map((l, x) => `<div class="vt">${[...l.hanzi].map((c, j) => j === trous[x] ? '<span class="tzg petite"></span>' : `<span>${c}</span>`).join('')}</div>`).join('')}</div>
-      <div class="ex-titre" style="margin-top:6mm">🖍️ Dessine le poème</div><div class="cadre"></div>`);
+      <div class="ex-titre" style="margin-top:6mm">🖍️ Dessine le poème</div><div class="cadre" style="height:${lignes.length > 4 ? 62 : 100}mm"></div>`);
   }
-  // Version gratuite : seulement les 2 premières fiches. Les autres ne sont même pas fabriquées (rien à imprimer).
-  return complet() ? pages : pages.slice(0, 2);
+  // ---- 10 fiches de plus (version complète) ----
+  const hz = m => `<span class="hz">${m.hanzi}</span>`;
+  // 6. Relier le caractère à son sens en français
+  const s6 = differents(melanger(mots), 5), d6 = melanger(s6);
+  pages.push((k, n) => `${ficheTete(k, n, 'Relie le caractère à son sens', 'Relie chaque caractère au mot français qui va avec.')}
+    <div class="relier">${s6.map((m, i) => `<div class="item g">${hz(m)}<span class="pt"></span></div><div class="item"><span class="pt"></span><span class="frg">${d6[i].fr}</span></div>`).join('')}</div>`);
+  // 7. Écrire le pinyin
+  const s7 = melanger(mots).slice(0, 8);
+  pages.push((k, n) => `${ficheTete(k, n, "J'écris le pinyin", 'Écris le pinyin sous chaque caractère, sans oublier les tons.')}
+    <div class="grille-f">${s7.map(m => `<div class="case-f">${hz(m)}<div class="trait-f"></div></div>`).join('')}</div>`);
+  // 8. Écrire le caractère à partir du dessin et du pinyin
+  const s8 = differents(melanger(mots), 6);
+  pages.push((k, n) => `${ficheTete(k, n, 'Retrouve et écris le caractère', 'Regarde le dessin et le pinyin, puis écris le caractère dans la case.')}
+    <div class="grille-f trois">${s8.map(m => `<div class="case-f">${imgFiche(m)}<div class="pyf">${m.pinyin}</div><div class="tzg"></div></div>`).join('')}</div>`);
+  // 9. Compter les traits
+  const s9 = melanger(mots).slice(0, 8);
+  pages.push((k, n) => `${ficheTete(k, n, 'Combien de traits ?', 'Compte les traits de chaque caractère et écris le nombre dans le rond.')}
+    <div class="grille-f">${s9.map(m => `<div class="case-f">${hz(m)}<div class="rond-f"></div></div>`).join('')}</div>`);
+  // 10. Vrai ou faux
+  const s10 = differents(melanger(mots), 6).map(m => Math.random() < 0.5 ? [m, m] : [m, hasard(mots.filter(x => x !== m && x.emoji !== m.emoji)) || m]);
+  pages.push((k, n) => `${ficheTete(k, n, 'Vrai ou faux ?', 'Le dessin et le caractère vont-ils ensemble ? Entoure ✔ ou ✘.')}
+    <div class="vf">${s10.map(([a, b]) => `<div class="q">${imgFiche(a)}<span class="hz">${b.hanzi}</span><span class="vf-c">✔</span><span class="vf-c">✘</span></div>`).join('')}</div>`);
+  // 11. Colorie le caractère
+  const cible = hasard(mots), autres = mots.filter(m => m !== cible);
+  const cases = melanger([...Array(7).fill(cible), ...Array.from({ length: 18 }, () => hasard(autres) || cible)]);
+  pages.push((k, n) => `${ficheTete(k, n, `Colorie tous les « ${cible.hanzi} »`, `Trouve et colorie toutes les cases où il y a ${cible.hanzi} (${cible.pinyin}, ${cible.fr}).`)}
+    <div class="colorie">${cases.map(m => `<div class="cc">${m.hanzi}</div>`).join('')}</div>`);
+  // 12. Le vocabulaire du poème
+  const voc = differents(melanger(VOC().filter(m => m.emoji)), 5), d12 = melanger(voc);
+  if (voc.length >= 3) pages.push((k, n) => `${ficheTete(k, n, 'Les mots du poème', 'Relie chaque dessin au mot du poème qui va avec.')}
+    <div class="relier">${voc.map((m, i) => `<div class="item g">${imgFiche(m)}<span class="pt"></span></div><div class="item"><span class="pt"></span><span class="hz">${d12[i].hanzi}</span></div>`).join('')}</div>`);
+  if (po) {
+    const lignes = po.lignes.slice(0, 6), dl = melanger(lignes.map((l, i) => i));
+    // 13. Relier chaque vers à sa traduction
+    pages.push((k, n) => `${ficheTete(k, n, 'Le poème : relie le vers à son sens', 'Relie chaque vers chinois à sa traduction en français.')}
+      <div class="vers-f">${lignes.map((l, i) => `<div class="g">${l.hanzi}<span class="pt"></span></div><div><span class="pt"></span>${lignes[dl[i]].fr}</div>`).join('')}</div>`);
+    // 14. Remettre les vers dans l'ordre
+    pages.push((k, n) => `${ficheTete(k, n, 'Le poème : remets les vers dans l\'ordre', 'Écris 1, 2, 3… dans le rond pour remettre le poème dans le bon ordre.')}
+      <div class="ordre-f">${dl.map(i => `<div class="q"><span class="rond-f"></span><span>${lignes[i].hanzi}</span></div>`).join('')}</div>`);
+    // 15. Recopier le poème
+    const vers = lignes.slice(0, 4);
+    pages.push((k, n) => `${ficheTete(k, n, 'Je recopie le poème', 'Repasse sur le premier vers, puis recopie les autres dans les cases.')}
+      <div class="recopie">${vers.map((l, x) => `<div class="vt">${[...l.hanzi].filter(estHanzi).map(c => `<span class="tzg petite">${x === 0 ? c : ''}</span>`).join('')}</div><div class="modele-v">${l.hanzi} · ${l.pinyin}</div>`).join('')}</div>`);
+  }
+  // Version gratuite : seulement les 5 premières fiches. Les autres ne sont même pas fabriquées (rien à imprimer).
+  return complet() ? pages : pages.slice(0, 5);
 }
 function ouvrirImpression() {
   stopTout();
@@ -1613,7 +1678,7 @@ document.getElementById('maj-appli').onclick = async () => {
 };
 // Nouvelle version en ligne ? On compare avec version.txt sur internet (sans internet : rien ne s'affiche).
 // ⚠️ À chaque envoi : mettre la même date ici, dans #version-appli et dans version.txt
-const VERSION_APPLI = '12/12, 17h50';
+const VERSION_APPLI = '13/12, 5h00';
 function verifierVersion() {
   if (!navigator.onLine) return;
   fetch('version.txt?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : null).then(t => {
