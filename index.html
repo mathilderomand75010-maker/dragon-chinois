@@ -300,14 +300,14 @@ nav button.active{opacity:1;background:var(--bg)}
 .tzg.petite{width:16mm;height:16mm;font-size:34pt}
 .ecrire .ligne{gap:1.5mm}
 .ecrire{gap:2.2mm}
-.entoure{display:grid;grid-template-columns:1fr;gap:6mm;margin-top:6mm}
+.entoure{display:grid;grid-template-columns:1fr;gap:4mm;margin-top:6mm}
 .entoure .q{display:flex;align-items:center;gap:5mm;border:1.5px dashed #E6DFD3;border-radius:5mm;padding:4mm}
 .entoure img{width:26mm;height:26mm}
 .entoure .opts{display:flex;gap:16mm;margin-left:10mm}
-.entoure .hz{font-size:36pt;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.entoure .hz{font-size:36pt;line-height:1;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
 .relier .pyg{font-size:26pt;color:#6B8E78;font-weight:600;min-width:28mm}
 .trous{display:grid;gap:5mm;margin-top:6mm;text-align:center}
-.trous .vt{font-size:30pt;display:flex;justify-content:center;align-items:center;gap:1mm;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
+.trous .vt{font-size:30pt;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1mm;font-family:"Kaiti SC","STKaiti","KaiTi",serif}
 .trous .tzg{display:inline-flex}
 .cadre{border:2px dashed #D98C74;border-radius:6mm;height:100mm;margin-top:2mm}
 .relier{margin-top:6mm}
@@ -331,11 +331,45 @@ nav button.active{opacity:1;background:var(--bg)}
 .sousdessin .sd{display:flex;flex-direction:column;align-items:center;gap:2mm}
 .sousdessin img{width:22mm;height:22mm}.sousdessin .py{font-size:11pt;color:#6B8E78}
 .dico{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
-.dico .dc{border:1.5px solid #E2A08B;border-radius:4mm;height:38mm;display:flex;flex-direction:column}
+.dico .dc{border:1.5px solid #E2A08B;border-radius:4mm;height:36mm;display:flex;flex-direction:column}
 .dico .tete{padding:1mm 3mm;border-bottom:1px dashed #E2A08B}
 .dico .hz{font-size:20pt;font-family:"Kaiti SC","STKaiti","KaiTi",serif;color:var(--terra)}.dico .py{color:#6B8E78}
 .dico .zone{flex:1}
 .cadre{height:90mm}
+.trous.serre{gap:2mm;margin-top:3mm}.trous.serre .vt{font-size:22pt}.trous.serre .tzg.petite{width:13mm;height:13mm}.trous.serre~.cadre{height:75mm}
+.trous.mini .vt{font-size:17pt;flex-wrap:nowrap}.trous.mini .tzg.petite{width:11mm;height:11mm}
+/* Corrigé des fiches */
+.corrige .hz{font-family:"Kaiti SC","STKaiti","KaiTi",serif;font-size:22pt;line-height:1}
+.corrige .py{color:#6B8E78}
+.co-rouge{color:#D0342C;font-weight:700;font-size:11pt;margin:3mm 0 0}
+.co-titre{display:flex;align-items:center;gap:2mm;font-size:11.5pt;font-weight:700;margin:5mm 0 2mm;line-height:1.2}
+.co-titre .num{background:var(--sauge);color:#fff;border-radius:50%;width:7mm;height:7mm;display:inline-flex;align-items:center;justify-content:center;font-size:10pt;flex:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.co-deux{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+.co-mots{display:grid;grid-template-columns:1fr 1fr;gap:1.5mm 8mm}
+.co-mot{display:flex;align-items:center;gap:3mm;height:12mm;border-bottom:1px solid #E6DFD3;font-size:16pt}
+.co-mot img{width:9mm;height:9mm}
+.co-sens{display:flex;flex-direction:column;font-size:10pt;line-height:1.25}.co-sens b{color:#6B8E78}
+.co-relier{display:flex;justify-content:center;gap:2mm}
+.co-relier svg{flex:none;display:block}
+.co-l{height:13mm;display:flex;align-items:center;justify-content:center;min-width:18mm;font-size:18pt}
+.co-l img{width:11mm;height:11mm}.corrige .co-l .pyg{font-size:16pt;color:#6B8E78;font-weight:600}
+.co-q{display:flex;align-items:center;gap:5mm;height:17mm;border-bottom:1px solid #E6DFD3;font-size:20pt}
+.co-q img{width:11mm;height:11mm}
+.co-q>.hz{color:var(--terra)}
+.co-opts{display:flex;gap:4mm}
+.co-o{box-sizing:border-box;border:.8mm solid transparent;border-radius:50%;width:15mm;height:15mm;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.co-o.juste{border-color:#D0342C}
+.co-pareils{display:flex;align-items:center;height:12mm}
+.corrige .co-pareils .hz{font-size:16pt;width:10mm;height:10mm}
+.co-pareils .hz:first-child{color:var(--terra);margin-right:3mm;border:none}
+.co-vers{padding:1mm 0;border-bottom:1px solid #E6DFD3;font-size:9.5pt;line-height:1.2}
+.corrige .co-vers .hz{font-size:15pt;line-height:1.2}
+.co-manque{color:#D0342C;border-bottom:.7mm solid #D0342C}
+.co-magique{display:grid;grid-template-columns:repeat(6,13mm);grid-auto-rows:13mm;width:max-content;border:1px solid #2C2A29}
+.corrige .co-magique .hz{border:1px solid #999;display:flex;align-items:center;justify-content:center;font-size:17pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.co-dessins{display:grid;grid-template-columns:repeat(5,1fr);gap:4mm 1mm;text-align:center;font-size:18pt}
+.co-dessins>div{display:flex;flex-direction:column;align-items:center;gap:1mm}
+.co-dessins img{width:11mm;height:11mm}.co-dessins .hz{color:#D0342C}.co-dessins .py{font-size:10pt}
 @page{size:A4;margin:0}
 @media print{
   body{background:#fff !important;padding:0 !important;margin:0 !important;max-width:none !important}
@@ -347,6 +381,8 @@ nav button.active{opacity:1;background:var(--bg)}
 }
 /* Espace parents, accueil simple (13/12) */
 .vitesses{display:flex;gap:8px;justify-content:center}
+.vitesses .btn-icone{height:56px;border-width:3px;font-size:1.9rem;line-height:1;padding:0}.vitesses .btn-icone:not(.btn-volume){width:56px}
+.vitesses .btn-icone.on{background:#FFE0A8;border-color:var(--terra);box-shadow:0 0 0 3px var(--terra)}
 #jour-lecon{display:none}
 .btn-revise{display:flex;align-items:center;gap:16px;width:100%;background:#FFF4E6;border:3px solid var(--terra);border-radius:28px;padding:20px 18px;margin:6px 0 10px;font:inherit;color:var(--texte);text-align:left;cursor:pointer}
 .btn-revise .ic{font-size:3.4rem}
@@ -409,7 +445,7 @@ body:not(.gratuit) .imp-verrou{display:none}
     <select id="choix-lecon" aria-label="Leçon"></select>
     <button class="btn-icone" id="lecon-suiv" title="Leçon suivante">▶️</button>
   </div>
-  <div class="vitesses"><button class="btn-icone" id="btn-lent" title="Voix lente" aria-label="Voix lente">🐢</button><button class="btn-icone" id="btn-normal" title="Voix normale" aria-label="Voix normale">🚶</button><button class="btn-icone" id="btn-rapide" title="Voix plus rapide" aria-label="Voix plus rapide">🐇</button></div>
+  <div class="vitesses"><button class="btn-icone" id="btn-lent" title="Voix lente" aria-label="Voix lente">🐢</button><button class="btn-icone" id="btn-normal" title="Voix normale" aria-label="Voix normale">🚶</button><button class="btn-icone" id="btn-rapide" title="Voix normale, silences courts" aria-label="Voix normale, silences courts">🐇</button></div>
 </header>
 
 
@@ -544,7 +580,7 @@ body:not(.gratuit) .imp-verrou{display:none}
   <br><br><b>Aide pour les enfants avec TDAH ou troubles dys</b>
   <div><button class="petit-btn" id="btn-mode-aide">🧩 Mode aide</button></div>
   <p class="note">Texte plus grand et plus espacé, parties plus courtes (5 questions), bulles plus lentes, plus de temps pour répéter, tracé des caractères plus tolérant, moins d'animations.</p>
-  <p class="note" id="version-appli">Version du 28/12, 12h30</p>
+  <p class="note" id="version-appli">Version du 28/12, 19h45</p>
   <div hidden><button id="test-voix"></button><select id="choix-voix"></select><button id="test-voix-fr"></button><select id="choix-voix-fr"></select></div>
       <br><div class="choix-consignes"><button class="petit-btn" id="btn-aide">👁️ Pinyin et traduction</button></div>
       <br><button class="petit-btn" onclick="ouvrirImpression()">🖨️ Fiches à imprimer</button>
@@ -701,6 +737,40 @@ function cleSon(texte, lang) {
 }
 const VERSION_SONS = 2; // à augmenter quand on refait des sons
 const lecteur = new Audio();
+// 🐇 : même vitesse que 🚶, mais presque sans silences. On enlève le blanc au début et à la fin du son
+// (environ 1 seconde) et on raccourcit les pauses à l'intérieur, sans toucher à la voix elle-même.
+async function sansSilence(octets) {
+  const Hors = window.OfflineAudioContext || window.webkitOfflineAudioContext;
+  const son = await new Promise((ok, ko) => { const p = new Hors(1, 1, 44100).decodeAudioData(octets, ok, ko); if (p) p.then(ok, ko); });
+  const x = son.getChannelData(0), pas = Math.round(son.sampleRate / 100), forces = [];
+  for (let k = 0; k < x.length; k += pas) { let m = 0; for (let j = k; j < Math.min(k + pas, x.length); j++) m = Math.max(m, Math.abs(x[j])); forces.push(m); }
+  const seuil = forces.reduce((a, b) => Math.max(a, b), 0) * 0.01, parle = forces.map((f, k) => f > seuil ? k : -1).filter(k => k >= 0);
+  if (!parle.length) throw new Error('son vide');
+  const garder = new Uint8Array(forces.length); // chaque bloc de 10 ms : la voix, 30 ms avant et 100 ms après
+  parle.forEach(k => garder.fill(1, Math.max(0, k - 3), k + 11));
+  const res = new Float32Array(x.length); let n = 0;
+  garder.forEach((g, k) => { if (g) { const b = x.subarray(k * pas, (k + 1) * pas); res.set(b, n); n += b.length; } });
+  return faireWav(res.subarray(0, n), son.sampleRate);
+}
+let urlSon = null;
+function chargerSon(src, pret) {
+  if (!etat.rapide) { pret(src); return; }
+  fetch(src).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(sansSilence).then(b => URL.createObjectURL(b))
+    .then(u => { if (pret(u)) { if (urlSon) URL.revokeObjectURL(urlSon); urlSon = u; } else URL.revokeObjectURL(u); }, () => pret(src));
+}
+// Un son au format WAV
+function faireWav(x, hz) {
+  const v = new DataView(new ArrayBuffer(44 + x.length * 2)), mot = (p, t) => [...t].forEach((c, k) => v.setUint8(p + k, c.charCodeAt(0)));
+  mot(0, 'RIFF'); v.setUint32(4, 36 + x.length * 2, true); mot(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, hz, true); v.setUint32(28, hz * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); mot(36, 'data'); v.setUint32(40, x.length * 2, true);
+  for (let k = 0; k < x.length; k++) v.setInt16(44 + k * 2, Math.max(-1, Math.min(1, x[k])) * 32767, true);
+  return new Blob([v], { type: 'audio/wav' });
+}
+// iPhone : un lecteur ne peut parler « tout seul » qu'après avoir joué une fois pendant un appui
+document.addEventListener('click', () => {
+  if (!lecteur.paused) return;
+  lecteur.src = URL.createObjectURL(faireWav(new Float32Array(400), 8000)); lecteur.play().catch(() => {});
+}, { capture: true, once: true });
 function jouerFichier(src, vitesse, fin, secours) {
   const mon = ++jeton; let fini = false, chien = null;
   const finir = () => { clearTimeout(chien); if (fini || mon !== jeton) return; fini = true; if (fin) fin(); };
@@ -709,12 +779,17 @@ function jouerFichier(src, vitesse, fin, secours) {
   lecteur.onloadedmetadata = () => { if (mon !== jeton || !isFinite(lecteur.duration)) return; clearTimeout(chien); chien = setTimeout(finir, lecteur.duration / vitesse * 1000 + 2500); };
   if (aSynthese) speechSynthesis.cancel();
   lecteur.pause();
-  lecteur.onended = finir;
-  lecteur.onerror = () => { if (mon === jeton && !fini) { fini = true; secours(); } };
-  lecteur.src = src;
-  lecteur.playbackRate = vitesse;
-  audioEnCours = lecteur;
-  lecteur.play().catch(() => { if (mon === jeton && !fini) { fini = true; secours(); } });
+  lecteur.onended = null; lecteur.onerror = null;
+  chargerSon(src, url => {
+    if (mon !== jeton || fini) return false; // un autre son a été demandé entre-temps
+    lecteur.onended = finir;
+    lecteur.onerror = () => { if (mon === jeton && !fini) { fini = true; secours(); } };
+    lecteur.src = url;
+    lecteur.playbackRate = vitesse;
+    audioEnCours = lecteur;
+    lecteur.play().catch(() => { if (mon === jeton && !fini) { fini = true; secours(); } });
+    return true;
+  });
 }
 function scoreVoix(v) {
   const n = v.name.toLowerCase(); let s = 0;
@@ -740,8 +815,9 @@ function chargerVoix() {
   sel.innerHTML = zh.length ? zh.map(v => `<option ${v === voixZh ? 'selected' : ''}>${v.name}</option>`).join('') : '<option>Aucune voix chinoise</option>';
   document.getElementById('alerte-voix').style.display = 'none';
 }
-// Vitesse des voix : 🐢 ralentit le chinois, 🐇 accélère tout
-function vitesse(lang) { return etat.lent && lang === 'zh' ? 0.75 : etat.rapide ? 1.25 : 1; }
+// Vitesse des voix : 🐢 ralentit le chinois ; 🐇 garde la vitesse normale mais raccourcit les silences (voir sansSilence)
+const pause = ms => etat.rapide ? ms / 2 : ms; // attente entre deux voix
+function vitesse(lang) { return etat.lent && lang === 'zh' ? 0.75 : 1; }
 // Consignes du jeu en chinois si choisi dans les réglages
 const CONSIGNES_ZH = {"Écoute, puis répète après moi en chinois.": "听一听，然后跟我说。", "Bravo !": "真棒！", "Écoute encore.": "再听一遍。", "Bravo, une paire !": "真棒，找到一对！", "Oups, ce n'est pas la même.": "哎呀，不一样。", "Retrouve les paires : le dessin et son caractère.": "找一找，把图画和汉字配成对。", "Écoute le poème. Quel caractère manque ?": "听一听。少了哪个字？", "Bravo ! Un nouvel autocollant pour ton album.": "真棒！你得到一张新贴纸。", "Oups ! Ça, c'est :": "哎呀，不对。这是：", "Écoute, et touche le bon dessin.": "听一听，点一点对的图画。", "Donne au dragon le bon caractère.": "把对的字给熊猫。", "Éclate la bonne bulle !": "戳破对的泡泡！", "Écoute, et donne au dragon le bon dessin.": "听一听，把对的图画给熊猫。", "Écoute, et touche le bon caractère.": "听一听，点一点对的字。", "Ton dragon a grandi !": "你的熊猫长大了！", "Tu as gagné un nouveau badge !": "你得到一个新奖章！", "Regarde bien l'ordre des traits.": "仔细看笔顺。", "À toi ! Trace les traits dans l'ordre.": "该你了！按笔顺写一写。"};
 // ---------- Langue des parents (voir langues/langues.js) ----------
@@ -813,7 +889,7 @@ function parlerSynthese(texte, lang, fin) {
   const u = new SpeechSynthesisUtterance(texte);
   u.lang = lang === 'zh' ? 'zh-CN' : lang === 'fr' ? 'fr-FR' : INFO_LP.code;
   const v = lang === 'zh' ? voixZh : lang === 'fr' ? voixFr : null; if (v) u.voice = v;
-  u.rate = (lang === 'zh' ? (etat.lent ? 0.55 : 0.85) : 0.95) * (etat.rapide ? 1.25 : 1);
+  u.rate = (lang === 'zh' ? (etat.lent ? 0.55 : 0.85) : 0.95);
   u.pitch = lang === 'zh' ? 1.1 : 1;
   u.onend = finir; u.onerror = finir;
   speechSynthesis.speak(u);
@@ -826,12 +902,12 @@ function jouer(item, fin) {
 // Toujours : chinois, puis français
 function jouerAvecFr(item, fin) {
   jouer(item, () => {
-    if (item.fr) setTimeout(() => parler(item.fr, 'fr', fin), 250);
+    if (item.fr) setTimeout(() => parler(item.fr, 'fr', fin), pause(250));
     else if (fin) fin();
   });
 }
 function jouerLigne(l, fin) { jouer({ hanzi: l.hanzi.replace(/[，。！？、：；“”「」《》,.!?:;"]/g, ' '), audio: l.audio }, fin); }
-function jouerLigneAvecFr(l, fin) { jouerLigne(l, () => setTimeout(() => parler(l.fr, 'fr', fin), 250)); }
+function jouerLigneAvecFr(l, fin) { jouerLigne(l, () => setTimeout(() => parler(l.fr, 'fr', fin), pause(250))); }
 // Vocabulaire « à retenir » des fiches PDF (même ordre que les leçons)
 const VOCAB = [[{"hanzi": "鱼", "pinyin": "yú", "fr": "le poisson", "emoji": "🐟"}, {"hanzi": "莲叶", "pinyin": "lián yè", "fr": "la feuille de lotus", "emoji": "🪷"}, {"hanzi": "江南", "pinyin": "jiāng nán", "fr": "le sud du fleuve", "emoji": "🏞️"}], [{"hanzi": "去", "pinyin": "qù", "fr": "aller, partir", "emoji": "🚶"}, {"hanzi": "里", "pinyin": "lǐ", "fr": "la lieue (distance)", "emoji": "📏"}, {"hanzi": "村", "pinyin": "cūn", "fr": "le village", "emoji": "🏘️"}, {"hanzi": "家", "pinyin": "jiā", "fr": "la maison", "emoji": "🏠"}, {"hanzi": "花", "pinyin": "huā", "fr": "la fleur", "emoji": "🌸"}], [{"hanzi": "鹅", "pinyin": "é", "fr": "l'oie", "emoji": "🦢"}, {"hanzi": "天", "pinyin": "tiān", "fr": "le ciel", "emoji": "☁️"}, {"hanzi": "水", "pinyin": "shuǐ", "fr": "l'eau", "emoji": "💧"}, {"hanzi": "白", "pinyin": "bái", "fr": "blanc", "emoji": "⚪"}], [{"hanzi": "明月", "pinyin": "míng yuè", "fr": "la lune brillante", "emoji": "🌕"}, {"hanzi": "地上", "pinyin": "dì shang", "fr": "par terre", "emoji": "⬇️"}, {"hanzi": "头", "pinyin": "tóu", "fr": "la tête", "emoji": "🙂"}, {"hanzi": "故乡", "pinyin": "gù xiāng", "fr": "le pays natal", "emoji": "🏡"}], [{"hanzi": "高", "pinyin": "gāo", "fr": "haut", "emoji": "🦒"}, {"hanzi": "手", "pinyin": "shǒu", "fr": "la main", "emoji": "✋"}, {"hanzi": "星", "pinyin": "xīng", "fr": "l'étoile", "emoji": "⭐"}, {"hanzi": "天上", "pinyin": "tiān shàng", "fr": "dans le ciel", "emoji": "☁️"}], [{"hanzi": "老师", "pinyin": "lǎo shī", "fr": "le professeur", "emoji": "🧑‍🏫"}, {"hanzi": "山中", "pinyin": "shān zhōng", "fr": "dans la montagne", "emoji": "⛰️"}, {"hanzi": "云", "pinyin": "yún", "fr": "le nuage", "emoji": "☁️"}, {"hanzi": "不知", "pinyin": "bù zhī", "fr": "ne pas savoir", "emoji": "🤷"}], [{"hanzi": "小时", "pinyin": "xiǎo shí", "fr": "petit, quand j'étais petit", "emoji": "🧒"}, {"hanzi": "月", "pinyin": "yuè", "fr": "la lune", "emoji": "🌙"}, {"hanzi": "白", "pinyin": "bái", "fr": "blanc", "emoji": "⚪"}, {"hanzi": "飞", "pinyin": "fēi", "fr": "voler", "emoji": "🕊️"}, {"hanzi": "云", "pinyin": "yún", "fr": "le nuage", "emoji": "☁️"}], [{"hanzi": "小娃", "pinyin": "xiǎo wá", "fr": "le petit enfant", "emoji": "🧒"}, {"hanzi": "白莲", "pinyin": "bái lián", "fr": "le lotus blanc", "emoji": "🪷"}, {"hanzi": "回", "pinyin": "huí", "fr": "revenir", "emoji": "🔙"}, {"hanzi": "开", "pinyin": "kāi", "fr": "s'ouvrir", "emoji": "🔓"}], [{"hanzi": "白日", "pinyin": "bái rì", "fr": "le soleil", "emoji": "☀️"}, {"hanzi": "山", "pinyin": "shān", "fr": "la montagne", "emoji": "⛰️"}, {"hanzi": "海", "pinyin": "hǎi", "fr": "la mer", "emoji": "🌊"}, {"hanzi": "千里", "pinyin": "qiān lǐ", "fr": "mille lieues, très loin", "emoji": "🔭"}], [{"hanzi": "风", "pinyin": "fēng", "fr": "le vent", "emoji": "🌬️"}, {"hanzi": "叶", "pinyin": "yè", "fr": "la feuille", "emoji": "🍂"}, {"hanzi": "花", "pinyin": "huā", "fr": "la fleur", "emoji": "🌸"}, {"hanzi": "竹", "pinyin": "zhú", "fr": "le bambou", "emoji": "🎋"}], [{"hanzi": "梅花", "pinyin": "méi huā", "fr": "la fleur de prunier", "emoji": "🌸"}, {"hanzi": "雪", "pinyin": "xuě", "fr": "la neige", "emoji": "❄️"}, {"hanzi": "香", "pinyin": "xiāng", "fr": "le parfum", "emoji": "👃"}, {"hanzi": "开", "pinyin": "kāi", "fr": "fleurir", "emoji": "🌼"}], [{"hanzi": "牛", "pinyin": "niú", "fr": "la vache, le bœuf", "emoji": "🐮"}, {"hanzi": "歌声", "pinyin": "gē shēng", "fr": "le chant", "emoji": "🎶"}, {"hanzi": "口", "pinyin": "kǒu", "fr": "la bouche", "emoji": "👄"}, {"hanzi": "喜欢", "pinyin": "xǐ huan", "fr": "aimer bien", "emoji": "😍"}], [{"hanzi": "儿童", "pinyin": "ér tóng", "fr": "les enfants", "emoji": "🧒"}, {"hanzi": "草", "pinyin": "cǎo", "fr": "l'herbe", "emoji": "🌱"}, {"hanzi": "东风", "pinyin": "dōng fēng", "fr": "le vent d'est", "emoji": "🌬️"}, {"hanzi": "纸鸢", "pinyin": "zhǐ yuān", "fr": "le cerf-volant", "emoji": "🪁"}], [{"hanzi": "母", "pinyin": "mǔ", "fr": "la mère", "emoji": "👩"}, {"hanzi": "手中", "pinyin": "shǒu zhōng", "fr": "dans la main", "emoji": "✋"}, {"hanzi": "衣", "pinyin": "yī", "fr": "le vêtement", "emoji": "👕"}, {"hanzi": "草", "pinyin": "cǎo", "fr": "l'herbe", "emoji": "🌱"}, {"hanzi": "心", "pinyin": "xīn", "fr": "le cœur", "emoji": "❤️"}], [{"hanzi": "雪", "pinyin": "xuě", "fr": "la neige", "emoji": "❄️"}, {"hanzi": "江", "pinyin": "jiāng", "fr": "le fleuve", "emoji": "🏞️"}, {"hanzi": "鸟", "pinyin": "niǎo", "fr": "l'oiseau", "emoji": "🐦"}, {"hanzi": "舟", "pinyin": "zhōu", "fr": "la barque", "emoji": "🛶"}], [{"hanzi": "红豆", "pinyin": "hóng dòu", "fr": "le haricot rouge", "emoji": "🫘"}, {"hanzi": "枝", "pinyin": "zhī", "fr": "la branche", "emoji": "🌿"}, {"hanzi": "春", "pinyin": "chūn", "fr": "le printemps", "emoji": "🌸"}], [{"hanzi": "鹿", "pinyin": "lù", "fr": "le cerf", "emoji": "🦌"}, {"hanzi": "林", "pinyin": "lín", "fr": "la forêt", "emoji": "🌲"}, {"hanzi": "苔", "pinyin": "tái", "fr": "la mousse", "emoji": "🌿"}], [{"hanzi": "冠", "pinyin": "guān", "fr": "la crête", "emoji": "👑"}, {"hanzi": "雪", "pinyin": "xuě", "fr": "la neige", "emoji": "❄️"}, {"hanzi": "户", "pinyin": "hù", "fr": "la maison, la porte", "emoji": "🏠"}], [{"hanzi": "舟", "pinyin": "zhōu", "fr": "la barque", "emoji": "🛶"}, {"hanzi": "桃花", "pinyin": "táo huā", "fr": "la fleur de pêcher", "emoji": "🌸"}, {"hanzi": "岸", "pinyin": "àn", "fr": "la rive", "emoji": "🏖️"}], [{"hanzi": "瀑布", "pinyin": "pù bù", "fr": "la cascade", "emoji": "💦"}, {"hanzi": "烟", "pinyin": "yān", "fr": "la fumée, la brume", "emoji": "🌫️"}, {"hanzi": "银河", "pinyin": "yín hé", "fr": "la Voie lactée", "emoji": "🌌"}], [{"hanzi": "猿", "pinyin": "yuán", "fr": "le singe", "emoji": "🐒"}, {"hanzi": "彩云", "pinyin": "cǎi yún", "fr": "le nuage coloré", "emoji": "🌈"}, {"hanzi": "舟", "pinyin": "zhōu", "fr": "la barque", "emoji": "🛶"}], [{"hanzi": "蝶", "pinyin": "dié", "fr": "le papillon", "emoji": "🦋"}, {"hanzi": "菜花", "pinyin": "cài huā", "fr": "la fleur de colza", "emoji": "🌼"}, {"hanzi": "篱", "pinyin": "lí", "fr": "la haie", "emoji": "🌿"}], [{"hanzi": "枫", "pinyin": "fēng", "fr": "l'érable", "emoji": "🍁"}, {"hanzi": "霜", "pinyin": "shuāng", "fr": "le givre", "emoji": "❄️"}, {"hanzi": "径", "pinyin": "jìng", "fr": "le sentier", "emoji": "🥾"}], [{"hanzi": "杏花", "pinyin": "xìng huā", "fr": "la fleur d'abricotier", "emoji": "🌸"}, {"hanzi": "牧童", "pinyin": "mù tóng", "fr": "le petit vacher", "emoji": "🧒"}, {"hanzi": "村", "pinyin": "cūn", "fr": "le village", "emoji": "🏘️"}], [{"hanzi": "促织", "pinyin": "cù zhī", "fr": "le grillon", "emoji": "🦗"}, {"hanzi": "梧叶", "pinyin": "wú yè", "fr": "la feuille d'arbre", "emoji": "🍂"}, {"hanzi": "篱落", "pinyin": "lí luò", "fr": "la haie", "emoji": "🌿"}], [{"hanzi": "爆竹", "pinyin": "bào zhú", "fr": "le pétard", "emoji": "🧨"}, {"hanzi": "春风", "pinyin": "chūn fēng", "fr": "le vent du printemps", "emoji": "🌬️"}, {"hanzi": "桃符", "pinyin": "táo fú", "fr": "le porte-bonheur", "emoji": "🧧"}], [{"hanzi": "烛", "pinyin": "zhú", "fr": "la bougie", "emoji": "🕯️"}, {"hanzi": "扇", "pinyin": "shàn", "fr": "l'éventail", "emoji": "🎐"}, {"hanzi": "星", "pinyin": "xīng", "fr": "l'étoile", "emoji": "🌟"}], [{"hanzi": "塘", "pinyin": "táng", "fr": "l'étang", "emoji": "🪷"}, {"hanzi": "鉴", "pinyin": "jiàn", "fr": "le miroir", "emoji": "🪞"}, {"hanzi": "源头", "pinyin": "yuán tóu", "fr": "la source", "emoji": "⛲"}], [{"hanzi": "柴扉", "pinyin": "chái fēi", "fr": "la porte en bois", "emoji": "🚪"}, {"hanzi": "春草", "pinyin": "chūn cǎo", "fr": "l'herbe du printemps", "emoji": "🌱"}, {"hanzi": "日暮", "pinyin": "rì mù", "fr": "le crépuscule", "emoji": "🌇"}], [{"hanzi": "鸟", "pinyin": "niǎo", "fr": "l'oiseau", "emoji": "🐦"}, {"hanzi": "孤云", "pinyin": "gū yún", "fr": "le nuage solitaire", "emoji": "☁️"}, {"hanzi": "敬亭山", "pinyin": "jìng tíng shān", "fr": "le mont Jingting", "emoji": "⛰️"}], [{"hanzi": "鲈鱼", "pinyin": "lú yú", "fr": "la perche (un poisson)", "emoji": "🐟"}, {"hanzi": "舟", "pinyin": "zhōu", "fr": "la barque", "emoji": "🛶"}, {"hanzi": "风波", "pinyin": "fēng bō", "fr": "le vent et les vagues", "emoji": "🌊"}], [{"hanzi": "桂花", "pinyin": "guì huā", "fr": "la fleur d'osmanthe", "emoji": "🌼"}, {"hanzi": "涧", "pinyin": "jiàn", "fr": "le ruisseau de montagne", "emoji": "🏞️"}, {"hanzi": "山鸟", "pinyin": "shān niǎo", "fr": "l'oiseau des montagnes", "emoji": "🐦"}], [{"hanzi": "渔灯", "pinyin": "yú dēng", "fr": "la lampe du pêcheur", "emoji": "🏮"}, {"hanzi": "萤", "pinyin": "yíng", "fr": "la luciole", "emoji": "✨"}, {"hanzi": "浪", "pinyin": "làng", "fr": "la vague", "emoji": "🌊"}], [{"hanzi": "柳", "pinyin": "liǔ", "fr": "le saule", "emoji": "🌳"}, {"hanzi": "剪刀", "pinyin": "jiǎn dāo", "fr": "les ciseaux", "emoji": "✂️"}, {"hanzi": "丝绦", "pinyin": "sī tāo", "fr": "le ruban de soie", "emoji": "🎀"}], [{"hanzi": "乡音", "pinyin": "xiāng yīn", "fr": "l'accent du pays", "emoji": "🗣️"}, {"hanzi": "儿童", "pinyin": "ér tóng", "fr": "les enfants", "emoji": "🧒"}, {"hanzi": "客", "pinyin": "kè", "fr": "l'invité, l'étranger", "emoji": "🧳"}], [{"hanzi": "黄鹂", "pinyin": "huáng lí", "fr": "le loriot (oiseau jaune)", "emoji": "🐤"}, {"hanzi": "白鹭", "pinyin": "bái lù", "fr": "l'aigrette (oiseau blanc)", "emoji": "🕊️"}, {"hanzi": "船", "pinyin": "chuán", "fr": "le bateau", "emoji": "⛵"}], [{"hanzi": "泉眼", "pinyin": "quán yǎn", "fr": "la source", "emoji": "⛲"}, {"hanzi": "荷", "pinyin": "hé", "fr": "le lotus", "emoji": "🪷"}, {"hanzi": "蜻蜓", "pinyin": "qīng tíng", "fr": "la libellule", "emoji": "🪽"}], [{"hanzi": "天门", "pinyin": "tiān mén", "fr": "la Porte du Ciel (deux montagnes)", "emoji": "⛰️"}, {"hanzi": "帆", "pinyin": "fān", "fr": "la voile", "emoji": "⛵"}, {"hanzi": "青山", "pinyin": "qīng shān", "fr": "les montagnes vertes", "emoji": "🏔️"}], [{"hanzi": "乌", "pinyin": "wū", "fr": "le corbeau", "emoji": "🐦"}, {"hanzi": "霜", "pinyin": "shuāng", "fr": "le givre", "emoji": "❄️"}, {"hanzi": "钟声", "pinyin": "zhōng shēng", "fr": "le son de la cloche", "emoji": "🔔"}], [{"hanzi": "兄弟", "pinyin": "xiōng dì", "fr": "les frères", "emoji": "👦"}, {"hanzi": "茱萸", "pinyin": "zhū yú", "fr": "le cornouiller (plante)", "emoji": "🌿"}, {"hanzi": "佳节", "pinyin": "jiā jié", "fr": "le jour de fête", "emoji": "🎉"}], [{"hanzi": "草", "pinyin": "cǎo", "fr": "l'herbe", "emoji": "🌾"}, {"hanzi": "野火", "pinyin": "yě huǒ", "fr": "le feu de brousse", "emoji": "🔥"}, {"hanzi": "古道", "pinyin": "gǔ dào", "fr": "le vieux chemin", "emoji": "🛤️"}], [{"hanzi": "雨", "pinyin": "yǔ", "fr": "la pluie", "emoji": "🌧️"}, {"hanzi": "江船", "pinyin": "jiāng chuán", "fr": "le bateau sur le fleuve", "emoji": "⛵"}, {"hanzi": "花", "pinyin": "huā", "fr": "la fleur", "emoji": "🌺"}], [{"hanzi": "夕阳", "pinyin": "xī yáng", "fr": "le soleil couchant", "emoji": "🌇"}, {"hanzi": "古原", "pinyin": "gǔ yuán", "fr": "l'ancien plateau", "emoji": "🏞️"}, {"hanzi": "黄昏", "pinyin": "huáng hūn", "fr": "le crépuscule", "emoji": "🌆"}], [{"hanzi": "竹", "pinyin": "zhú", "fr": "le bambou", "emoji": "🎋"}, {"hanzi": "琴", "pinyin": "qín", "fr": "la cithare", "emoji": "🎻"}, {"hanzi": "明月", "pinyin": "míng yuè", "fr": "la lune claire", "emoji": "🌕"}], [{"hanzi": "江花", "pinyin": "jiāng huā", "fr": "les fleurs au bord du fleuve", "emoji": "🌺"}, {"hanzi": "火", "pinyin": "huǒ", "fr": "le feu", "emoji": "🔥"}, {"hanzi": "江水", "pinyin": "jiāng shuǐ", "fr": "l'eau du fleuve", "emoji": "🌊"}], [{"hanzi": "柳", "pinyin": "liǔ", "fr": "le saule", "emoji": "🌳"}, {"hanzi": "酒", "pinyin": "jiǔ", "fr": "le vin", "emoji": "🍷"}, {"hanzi": "阳关", "pinyin": "yáng guān", "fr": "la passe de Yangguan", "emoji": "🏜️"}], [{"hanzi": "黄鹤楼", "pinyin": "huáng hè lóu", "fr": "la tour de la Grue jaune", "emoji": "🏯"}, {"hanzi": "帆", "pinyin": "fān", "fr": "la voile", "emoji": "⛵"}, {"hanzi": "长江", "pinyin": "cháng jiāng", "fr": "le fleuve Bleu", "emoji": "🏞️"}], [{"hanzi": "明月", "pinyin": "míng yuè", "fr": "la lune claire", "emoji": "🌕"}, {"hanzi": "关", "pinyin": "guān", "fr": "la passe, la frontière", "emoji": "🏯"}, {"hanzi": "胡马", "pinyin": "hú mǎ", "fr": "les chevaux ennemis", "emoji": "🐎"}], [{"hanzi": "葡萄", "pinyin": "pú tao", "fr": "le raisin", "emoji": "🍇"}, {"hanzi": "琵琶", "pinyin": "pí pa", "fr": "le luth pipa", "emoji": "🪕"}, {"hanzi": "沙场", "pinyin": "shā chǎng", "fr": "le champ de bataille", "emoji": "🏜️"}], [{"hanzi": "岭", "pinyin": "lǐng", "fr": "la crête", "emoji": "⛰️"}, {"hanzi": "峰", "pinyin": "fēng", "fr": "le sommet", "emoji": "🏔️"}, {"hanzi": "庐山", "pinyin": "lú shān", "fr": "le mont Lu", "emoji": "🏔️"}], [{"hanzi": "西湖", "pinyin": "xī hú", "fr": "le lac de l'Ouest", "emoji": "🏞️"}, {"hanzi": "西子", "pinyin": "xī zǐ", "fr": "Xishi, une belle dame", "emoji": "💃"}, {"hanzi": "雨", "pinyin": "yǔ", "fr": "la pluie", "emoji": "🌧️"}], [{"hanzi": "桃花", "pinyin": "táo huā", "fr": "la fleur de pêcher", "emoji": "🌸"}, {"hanzi": "鸭", "pinyin": "yā", "fr": "le canard", "emoji": "🦆"}, {"hanzi": "河豚", "pinyin": "hé tún", "fr": "le poisson-globe", "emoji": "🐡"}], [{"hanzi": "苍苔", "pinyin": "cāng tái", "fr": "la mousse verte", "emoji": "🌿"}, {"hanzi": "柴扉", "pinyin": "chái fēi", "fr": "la porte en bois", "emoji": "🚪"}, {"hanzi": "红杏", "pinyin": "hóng xìng", "fr": "l'abricotier en fleurs", "emoji": "🌸"}], [{"hanzi": "老树", "pinyin": "lǎo shù", "fr": "le vieil arbre", "emoji": "🌳"}, {"hanzi": "小桥", "pinyin": "xiǎo qiáo", "fr": "le petit pont", "emoji": "🌉"}, {"hanzi": "瘦马", "pinyin": "shòu mǎ", "fr": "le cheval maigre", "emoji": "🐎"}], [{"hanzi": "鸡", "pinyin": "jī", "fr": "la poule", "emoji": "🐔"}, {"hanzi": "菊花", "pinyin": "jú huā", "fr": "le chrysanthème", "emoji": "🌼"}, {"hanzi": "青山", "pinyin": "qīng shān", "fr": "les montagnes vertes", "emoji": "⛰️"}], [{"hanzi": "葵", "pinyin": "kuí", "fr": "le légume vert (la mauve)", "emoji": "🥬"}, {"hanzi": "露", "pinyin": "lù", "fr": "la rosée", "emoji": "💧"}, {"hanzi": "百川", "pinyin": "bǎi chuān", "fr": "les cent rivières", "emoji": "🏞️"}], [{"hanzi": "东风", "pinyin": "dōng fēng", "fr": "le vent d'est", "emoji": "🌬️"}, {"hanzi": "光景", "pinyin": "guāng jǐng", "fr": "le paysage", "emoji": "🏞️"}, {"hanzi": "万紫千红", "pinyin": "wàn zǐ qiān hóng", "fr": "mille couleurs de fleurs", "emoji": "💐"}], [{"hanzi": "西湖", "pinyin": "xī hú", "fr": "le lac de l'Ouest", "emoji": "🏞️"}, {"hanzi": "莲叶", "pinyin": "lián yè", "fr": "la feuille de lotus", "emoji": "🪷"}, {"hanzi": "荷花", "pinyin": "hé huā", "fr": "la fleur de lotus", "emoji": "🪷"}], [{"hanzi": "钟山", "pinyin": "zhōng shān", "fr": "le mont Zhong", "emoji": "⛰️"}, {"hanzi": "春风", "pinyin": "chūn fēng", "fr": "le vent du printemps", "emoji": "🌬️"}, {"hanzi": "明月", "pinyin": "míng yuè", "fr": "la lune claire", "emoji": "🌕"}], [{"hanzi": "夜雨", "pinyin": "yè yǔ", "fr": "la pluie de nuit", "emoji": "🌧️"}, {"hanzi": "烛", "pinyin": "zhú", "fr": "la bougie", "emoji": "🕯️"}, {"hanzi": "窗", "pinyin": "chuāng", "fr": "la fenêtre", "emoji": "🪟"}], [{"hanzi": "寒雨", "pinyin": "hán yǔ", "fr": "la pluie froide", "emoji": "🌧️"}, {"hanzi": "冰心", "pinyin": "bīng xīn", "fr": "le cœur pur comme la glace", "emoji": "🧊"}, {"hanzi": "玉壶", "pinyin": "yù hú", "fr": "la jarre de jade", "emoji": "🏺"}], [{"hanzi": "九州", "pinyin": "jiǔ zhōu", "fr": "tout le pays", "emoji": "🗺️"}, {"hanzi": "王师", "pinyin": "wáng shī", "fr": "l'armée du roi", "emoji": "🪖"}, {"hanzi": "儿", "pinyin": "ér", "fr": "le fils", "emoji": "👦"}], [{"hanzi": "野草", "pinyin": "yě cǎo", "fr": "l'herbe sauvage", "emoji": "🌾"}, {"hanzi": "夕阳", "pinyin": "xī yáng", "fr": "le soleil couchant", "emoji": "🌇"}, {"hanzi": "燕", "pinyin": "yàn", "fr": "l'hirondelle", "emoji": "🐦"}], [{"hanzi": "舟", "pinyin": "zhōu", "fr": "la barque", "emoji": "🛶"}, {"hanzi": "藕花", "pinyin": "ǒu huā", "fr": "la fleur de lotus", "emoji": "🪷"}, {"hanzi": "鸥鹭", "pinyin": "ōu lù", "fr": "les mouettes et les aigrettes", "emoji": "🕊️"}], [{"hanzi": "山河", "pinyin": "shān hé", "fr": "les montagnes et les fleuves", "emoji": "🏞️"}, {"hanzi": "家书", "pinyin": "jiā shū", "fr": "la lettre de famille", "emoji": "✉️"}, {"hanzi": "白头", "pinyin": "bái tóu", "fr": "les cheveux blancs", "emoji": "👴"}], [{"hanzi": "新雨", "pinyin": "xīn yǔ", "fr": "la pluie récente", "emoji": "🌧️"}, {"hanzi": "松", "pinyin": "sōng", "fr": "le pin", "emoji": "🌲"}, {"hanzi": "清泉", "pinyin": "qīng quán", "fr": "la source claire", "emoji": "⛲"}], [{"hanzi": "泰山", "pinyin": "tài shān", "fr": "le mont Tai", "emoji": "🏔️"}, {"hanzi": "云", "pinyin": "yún", "fr": "le nuage", "emoji": "☁️"}, {"hanzi": "归鸟", "pinyin": "guī niǎo", "fr": "les oiseaux qui rentrent", "emoji": "🐦"}], [{"hanzi": "茅檐", "pinyin": "máo yán", "fr": "le toit de chaume", "emoji": "🛖"}, {"hanzi": "鸡笼", "pinyin": "jī lóng", "fr": "la cage à poules", "emoji": "🐔"}, {"hanzi": "莲蓬", "pinyin": "lián péng", "fr": "la graine de lotus", "emoji": "🪷"}], [{"hanzi": "鹊", "pinyin": "què", "fr": "la pie", "emoji": "🐦"}, {"hanzi": "蝉", "pinyin": "chán", "fr": "la cigale", "emoji": "🦗"}, {"hanzi": "蛙", "pinyin": "wā", "fr": "la grenouille", "emoji": "🐸"}], [{"hanzi": "朋", "pinyin": "péng", "fr": "l'ami", "emoji": "🤗"}, {"hanzi": "师", "pinyin": "shī", "fr": "le maître", "emoji": "🧑‍🏫"}, {"hanzi": "君子", "pinyin": "jūn zǐ", "fr": "l'homme de bien", "emoji": "🎩"}], [{"hanzi": "知己", "pinyin": "zhī jǐ", "fr": "l'ami intime", "emoji": "🤝"}, {"hanzi": "天涯", "pinyin": "tiān yá", "fr": "le bout du monde", "emoji": "🌏"}, {"hanzi": "巾", "pinyin": "jīn", "fr": "le mouchoir", "emoji": "🤧"}], [{"hanzi": "青山", "pinyin": "qīng shān", "fr": "les montagnes vertes", "emoji": "⛰️"}, {"hanzi": "帆", "pinyin": "fān", "fr": "la voile", "emoji": "⛵"}, {"hanzi": "归雁", "pinyin": "guī yàn", "fr": "les oies sauvages qui rentrent", "emoji": "🪿"}], [{"hanzi": "豆", "pinyin": "dòu", "fr": "le haricot", "emoji": "🫘"}, {"hanzi": "锄", "pinyin": "chú", "fr": "la houe", "emoji": "⛏️"}, {"hanzi": "露", "pinyin": "lù", "fr": "la rosée", "emoji": "💧"}], [{"hanzi": "大漠", "pinyin": "dà mò", "fr": "le grand désert", "emoji": "🏜️"}, {"hanzi": "孤烟", "pinyin": "gū yān", "fr": "la fumée solitaire", "emoji": "💨"}, {"hanzi": "落日", "pinyin": "luò rì", "fr": "le soleil couchant", "emoji": "🌇"}], [{"hanzi": "沧海", "pinyin": "cāng hǎi", "fr": "la vaste mer", "emoji": "🌊"}, {"hanzi": "山岛", "pinyin": "shān dǎo", "fr": "les îles montagneuses", "emoji": "🏝️"}, {"hanzi": "星汉", "pinyin": "xīng hàn", "fr": "la Voie lactée", "emoji": "🌌"}], [{"hanzi": "早莺", "pinyin": "zǎo yīng", "fr": "le loriot matinal", "emoji": "🐦"}, {"hanzi": "新燕", "pinyin": "xīn yàn", "fr": "les hirondelles nouvelles", "emoji": "🐦"}, {"hanzi": "白沙堤", "pinyin": "bái shā dī", "fr": "la digue de sable blanc", "emoji": "🏖️"}], [{"hanzi": "黄鹤", "pinyin": "huáng hè", "fr": "la grue jaune", "emoji": "🕊️"}, {"hanzi": "芳草", "pinyin": "fāng cǎo", "fr": "l'herbe parfumée", "emoji": "🌿"}, {"hanzi": "烟波", "pinyin": "yān bō", "fr": "les vagues dans la brume", "emoji": "🌫️"}], [{"hanzi": "帐", "pinyin": "zhàng", "fr": "la tente", "emoji": "⛺"}, {"hanzi": "灯", "pinyin": "dēng", "fr": "la lampe", "emoji": "🏮"}, {"hanzi": "雪", "pinyin": "xuě", "fr": "la neige", "emoji": "❄️"}], [{"hanzi": "西楼", "pinyin": "xī lóu", "fr": "la tour de l'Ouest", "emoji": "🏯"}, {"hanzi": "钩", "pinyin": "gōu", "fr": "le crochet", "emoji": "🪝"}, {"hanzi": "梧桐", "pinyin": "wú tóng", "fr": "le sterculier (arbre)", "emoji": "🌳"}], [{"hanzi": "猿", "pinyin": "yuán", "fr": "le singe", "emoji": "🐒"}, {"hanzi": "落木", "pinyin": "luò mù", "fr": "les feuilles qui tombent", "emoji": "🍂"}, {"hanzi": "长江", "pinyin": "cháng jiāng", "fr": "le fleuve Bleu", "emoji": "🏞️"}], [{"hanzi": "春花", "pinyin": "chūn huā", "fr": "les fleurs du printemps", "emoji": "🌸"}, {"hanzi": "秋月", "pinyin": "qiū yuè", "fr": "la lune d'automne", "emoji": "🌕"}, {"hanzi": "一江春水", "pinyin": "yì jiāng chūn shuǐ", "fr": "un fleuve de printemps", "emoji": "🏞️"}], [{"hanzi": "明月", "pinyin": "míng yuè", "fr": "la lune claire", "emoji": "🌕"}, {"hanzi": "琼楼玉宇", "pinyin": "qióng lóu yù yǔ", "fr": "les palais de jade", "emoji": "🏯"}, {"hanzi": "婵娟", "pinyin": "chán juān", "fr": "la belle lune", "emoji": "🌕"}], [{"hanzi": "龙", "pinyin": "lóng", "fr": "le dragon", "emoji": "🐉"}, {"hanzi": "苔", "pinyin": "tái", "fr": "la mousse", "emoji": "🌿"}, {"hanzi": "琴", "pinyin": "qín", "fr": "la cithare", "emoji": "🪕"}], [{"hanzi": "莲", "pinyin": "lián", "fr": "le lotus", "emoji": "🪷"}, {"hanzi": "菊", "pinyin": "jú", "fr": "le chrysanthème", "emoji": "🌼"}, {"hanzi": "牡丹", "pinyin": "mǔ dān", "fr": "la pivoine", "emoji": "🌺"}], [{"hanzi": "雎鸠", "pinyin": "jū jiū", "fr": "l'oiseau pêcheur (balbuzard)", "emoji": "🦅"}, {"hanzi": "荇菜", "pinyin": "xìng cài", "fr": "la plante d'eau", "emoji": "🌿"}, {"hanzi": "琴瑟", "pinyin": "qín sè", "fr": "la cithare et le luth", "emoji": "🪕"}], [{"hanzi": "蒹葭", "pinyin": "jiān jiā", "fr": "les roseaux", "emoji": "🌾"}, {"hanzi": "白露", "pinyin": "bái lù", "fr": "la rosée blanche", "emoji": "💧"}, {"hanzi": "伊人", "pinyin": "yī rén", "fr": "cette personne", "emoji": "🧍‍♀️"}], [{"hanzi": "菊", "pinyin": "jú", "fr": "le chrysanthème", "emoji": "🌼"}, {"hanzi": "南山", "pinyin": "nán shān", "fr": "la montagne du Sud", "emoji": "⛰️"}, {"hanzi": "飞鸟", "pinyin": "fēi niǎo", "fr": "les oiseaux en vol", "emoji": "🐦"}], [{"hanzi": "壶", "pinyin": "hú", "fr": "la jarre", "emoji": "🏺"}, {"hanzi": "杯", "pinyin": "bēi", "fr": "la coupe", "emoji": "🍷"}, {"hanzi": "影", "pinyin": "yǐng", "fr": "l'ombre", "emoji": "👤"}], [{"hanzi": "潮水", "pinyin": "cháo shuǐ", "fr": "la marée", "emoji": "🌊"}, {"hanzi": "明月", "pinyin": "míng yuè", "fr": "la lune claire", "emoji": "🌕"}, {"hanzi": "白沙", "pinyin": "bái shā", "fr": "le sable blanc", "emoji": "🏖️"}], [{"hanzi": "春蚕", "pinyin": "chūn cán", "fr": "le ver à soie", "emoji": "🐛"}, {"hanzi": "蜡炬", "pinyin": "là jù", "fr": "la bougie", "emoji": "🕯️"}, {"hanzi": "青鸟", "pinyin": "qīng niǎo", "fr": "l'oiseau messager", "emoji": "🐦"}], [{"hanzi": "锦瑟", "pinyin": "jǐn sè", "fr": "le luth décoré", "emoji": "🪕"}, {"hanzi": "蝴蝶", "pinyin": "hú dié", "fr": "le papillon", "emoji": "🦋"}, {"hanzi": "珠", "pinyin": "zhū", "fr": "la perle", "emoji": "🦪"}], [{"hanzi": "大江", "pinyin": "dà jiāng", "fr": "le grand fleuve", "emoji": "🏞️"}, {"hanzi": "赤壁", "pinyin": "chì bì", "fr": "la Falaise rouge", "emoji": "🪨"}, {"hanzi": "豪杰", "pinyin": "háo jié", "fr": "les héros", "emoji": "🏇"}], [{"hanzi": "寒蝉", "pinyin": "hán chán", "fr": "la cigale d'automne", "emoji": "🦗"}, {"hanzi": "兰舟", "pinyin": "lán zhōu", "fr": "la barque", "emoji": "🛶"}, {"hanzi": "杨柳", "pinyin": "yáng liǔ", "fr": "le saule", "emoji": "🌳"}], [{"hanzi": "雁", "pinyin": "yàn", "fr": "l'oie sauvage", "emoji": "🪿"}, {"hanzi": "黄花", "pinyin": "huáng huā", "fr": "le chrysanthème jaune", "emoji": "🌼"}, {"hanzi": "梧桐", "pinyin": "wú tóng", "fr": "le sterculier (arbre)", "emoji": "🌳"}], [{"hanzi": "千里马", "pinyin": "qiān lǐ mǎ", "fr": "le cheval de mille lieues", "emoji": "🐎"}, {"hanzi": "伯乐", "pinyin": "bó lè", "fr": "Bole, le connaisseur de chevaux", "emoji": "🧓"}, {"hanzi": "槽", "pinyin": "cáo", "fr": "la mangeoire", "emoji": "🪵"}], [{"hanzi": "孤坟", "pinyin": "gū fén", "fr": "la tombe solitaire", "emoji": "🪦"}, {"hanzi": "轩窗", "pinyin": "xuān chuāng", "fr": "la petite fenêtre", "emoji": "🪟"}, {"hanzi": "松冈", "pinyin": "sōng gāng", "fr": "la colline aux pins", "emoji": "🌲"}], [{"hanzi": "剑", "pinyin": "jiàn", "fr": "l'épée", "emoji": "🗡️"}, {"hanzi": "弓", "pinyin": "gōng", "fr": "l'arc", "emoji": "🏹"}, {"hanzi": "沙场", "pinyin": "shā chǎng", "fr": "le champ de bataille", "emoji": "🏜️"}], [{"hanzi": "桃花林", "pinyin": "táo huā lín", "fr": "la forêt de pêchers", "emoji": "🌸"}, {"hanzi": "渔人", "pinyin": "yú rén", "fr": "le pêcheur", "emoji": "🎣"}, {"hanzi": "良田", "pinyin": "liáng tián", "fr": "les bons champs", "emoji": "🌾"}], [{"hanzi": "木兰", "pinyin": "mù lán", "fr": "Mulan", "emoji": "👩"}, {"hanzi": "鞍马", "pinyin": "ān mǎ", "fr": "le cheval sellé", "emoji": "🐎"}, {"hanzi": "兔", "pinyin": "tù", "fr": "le lièvre", "emoji": "🐇"}], [{"hanzi": "黄河", "pinyin": "huáng hé", "fr": "le fleuve Jaune", "emoji": "🏞️"}, {"hanzi": "金樽", "pinyin": "jīn zūn", "fr": "la coupe d'or", "emoji": "🏆"}, {"hanzi": "白发", "pinyin": "bái fà", "fr": "les cheveux blancs", "emoji": "👴"}], [{"hanzi": "江山", "pinyin": "jiāng shān", "fr": "le pays (fleuves et montagnes)", "emoji": "🏞️"}, {"hanzi": "金戈铁马", "pinyin": "jīn gē tiě mǎ", "fr": "lances d'or et chevaux de fer", "emoji": "🐎"}, {"hanzi": "烽火", "pinyin": "fēng huǒ", "fr": "les feux de guerre", "emoji": "🔥"}], [{"hanzi": "茅屋", "pinyin": "máo wū", "fr": "la chaumière", "emoji": "🛖"}, {"hanzi": "秋风", "pinyin": "qiū fēng", "fr": "le vent d'automne", "emoji": "🍂"}, {"hanzi": "广厦", "pinyin": "guǎng shà", "fr": "la grande maison", "emoji": "🏛️"}], [{"hanzi": "花灯", "pinyin": "huā dēng", "fr": "les lanternes", "emoji": "🏮"}, {"hanzi": "凤箫", "pinyin": "fèng xiāo", "fr": "la flûte", "emoji": "🪈"}, {"hanzi": "鱼龙", "pinyin": "yú lóng", "fr": "les lanternes poissons et dragons", "emoji": "🐉"}], [{"hanzi": "琵琶", "pinyin": "pí pa", "fr": "le luth pipa", "emoji": "🪕"}, {"hanzi": "弦", "pinyin": "xián", "fr": "la corde", "emoji": "🎻"}, {"hanzi": "珠", "pinyin": "zhū", "fr": "la perle", "emoji": "🦪"}], [{"hanzi": "蜀道", "pinyin": "shǔ dào", "fr": "la route du Shu", "emoji": "🛤️"}, {"hanzi": "青天", "pinyin": "qīng tiān", "fr": "le ciel bleu", "emoji": "🌌"}, {"hanzi": "猿猱", "pinyin": "yuán náo", "fr": "les singes", "emoji": "🐒"}], [{"hanzi": "田园", "pinyin": "tián yuán", "fr": "les champs, la campagne", "emoji": "🌾"}, {"hanzi": "松菊", "pinyin": "sōng jú", "fr": "les pins et les chrysanthèmes", "emoji": "🌲🌼"}, {"hanzi": "稚子", "pinyin": "zhì zǐ", "fr": "le petit enfant", "emoji": "🧒"}], [{"hanzi": "师", "pinyin": "shī", "fr": "le maître", "emoji": "🧑‍🏫"}, {"hanzi": "弟子", "pinyin": "dì zǐ", "fr": "l'élève", "emoji": "🧑‍🎓"}, {"hanzi": "道", "pinyin": "dào", "fr": "la voie, la vérité", "emoji": "🛤️"}], [{"hanzi": "鱼", "pinyin": "yú", "fr": "le poisson", "emoji": "🐟"}, {"hanzi": "熊掌", "pinyin": "xióng zhǎng", "fr": "la patte d'ours", "emoji": "🐾"}, {"hanzi": "义", "pinyin": "yì", "fr": "la justice, le devoir", "emoji": "⚖️"}], [{"hanzi": "醉翁亭", "pinyin": "zuì wēng tíng", "fr": "le pavillon du Vieillard ivre", "emoji": "🛖"}, {"hanzi": "泉", "pinyin": "quán", "fr": "la source", "emoji": "⛲"}, {"hanzi": "太守", "pinyin": "tài shǒu", "fr": "le préfet", "emoji": "🧓"}], [{"hanzi": "沙鸥", "pinyin": "shā ōu", "fr": "la mouette", "emoji": "🕊️"}, {"hanzi": "皓月", "pinyin": "hào yuè", "fr": "la lune brillante", "emoji": "🌕"}, {"hanzi": "岳阳楼", "pinyin": "yuè yáng lóu", "fr": "la tour de Yueyang", "emoji": "🏯"}], [{"hanzi": "蓝", "pinyin": "lán", "fr": "l'indigo (plante)", "emoji": "💙"}, {"hanzi": "冰", "pinyin": "bīng", "fr": "la glace", "emoji": "🧊"}, {"hanzi": "骐骥", "pinyin": "qí jì", "fr": "le cheval rapide", "emoji": "🐎"}], [{"hanzi": "舜", "pinyin": "shùn", "fr": "Shun, un roi sage", "emoji": "👑"}, {"hanzi": "筋骨", "pinyin": "jīn gǔ", "fr": "les muscles et les os", "emoji": "💪"}, {"hanzi": "忧患", "pinyin": "yōu huàn", "fr": "les soucis et les dangers", "emoji": "😟"}], [{"hanzi": "上善", "pinyin": "shàng shàn", "fr": "le bien suprême", "emoji": "🌟"}, {"hanzi": "万物", "pinyin": "wàn wù", "fr": "tous les êtres", "emoji": "🌏"}, {"hanzi": "不争", "pinyin": "bù zhēng", "fr": "ne pas rivaliser", "emoji": "🕊️"}], [{"hanzi": "回眸", "pinyin": "huí móu", "fr": "se retourner pour regarder", "emoji": "👀"}, {"hanzi": "比翼鸟", "pinyin": "bǐ yì niǎo", "fr": "les oiseaux inséparables", "emoji": "🕊️"}, {"hanzi": "连理枝", "pinyin": "lián lǐ zhī", "fr": "les branches entrelacées", "emoji": "🌳"}], [{"hanzi": "明德", "pinyin": "míng dé", "fr": "la vertu lumineuse", "emoji": "✨"}, {"hanzi": "本末", "pinyin": "běn mò", "fr": "l'essentiel et l'accessoire", "emoji": "🌳"}, {"hanzi": "修身", "pinyin": "xiū shēn", "fr": "se perfectionner soi-même", "emoji": "🧘"}], [{"hanzi": "中和", "pinyin": "zhōng hé", "fr": "l'équilibre et l'harmonie", "emoji": "☯️"}, {"hanzi": "慎独", "pinyin": "shèn dú", "fr": "rester droit même seul", "emoji": "👁️"}, {"hanzi": "喜怒哀乐", "pinyin": "xǐ nù āi lè", "fr": "joie, colère, tristesse, plaisir", "emoji": "🎭"}], [{"hanzi": "大同", "pinyin": "dà tóng", "fr": "la Grande Harmonie", "emoji": "🤝"}, {"hanzi": "天下为公", "pinyin": "tiān xià wéi gōng", "fr": "le monde appartient à tous", "emoji": "🌏"}, {"hanzi": "讲信修睦", "pinyin": "jiǎng xìn xiū mù", "fr": "être loyal et vivre en paix", "emoji": "🕊️"}], [{"hanzi": "庄子", "pinyin": "Zhuāng zǐ", "fr": "Zhuangzi (philosophe)", "emoji": "🧓"}, {"hanzi": "从容", "pinyin": "cóng róng", "fr": "tranquille, sans hâte", "emoji": "😌"}, {"hanzi": "鱼之乐", "pinyin": "yú zhī lè", "fr": "la joie des poissons", "emoji": "🐟"}], [{"hanzi": "贤臣", "pinyin": "xián chén", "fr": "le ministre sage", "emoji": "🧑‍💼"}, {"hanzi": "草庐", "pinyin": "cǎo lú", "fr": "la chaumière", "emoji": "🛖"}, {"hanzi": "布衣", "pinyin": "bù yī", "fr": "l'homme du peuple", "emoji": "👕"}], [{"hanzi": "鲲", "pinyin": "kūn", "fr": "Kun, le poisson géant", "emoji": "🐋"}, {"hanzi": "鹏", "pinyin": "péng", "fr": "Peng, l'oiseau géant", "emoji": "🦅"}, {"hanzi": "南冥", "pinyin": "nán míng", "fr": "la mer du Sud", "emoji": "🌊"}], [{"hanzi": "崇山峻岭", "pinyin": "chóng shān jùn lǐng", "fr": "hautes montagnes et crêtes", "emoji": "🏔️"}, {"hanzi": "天朗气清", "pinyin": "tiān lǎng qì qīng", "fr": "ciel clair, air pur", "emoji": "☀️"}, {"hanzi": "惠风", "pinyin": "huì fēng", "fr": "la brise douce", "emoji": "🍃"}], [{"hanzi": "泛舟", "pinyin": "fàn zhōu", "fr": "se promener en barque", "emoji": "🛶"}, {"hanzi": "徘徊", "pinyin": "pái huái", "fr": "aller et venir", "emoji": "🔄"}, {"hanzi": "沧海一粟", "pinyin": "cāng hǎi yí sù", "fr": "un grain dans l'océan", "emoji": "🌊"}], [{"hanzi": "阿房宫", "pinyin": "Ē páng gōng", "fr": "le palais Epang", "emoji": "🏯"}, {"hanzi": "钩心斗角", "pinyin": "gōu xīn dòu jiǎo", "fr": "intriguer (sens actuel)", "emoji": "🧩"}, {"hanzi": "五步一楼", "pinyin": "wǔ bù yì lóu", "fr": "un pavillon tous les cinq pas", "emoji": "🏯"}], [{"hanzi": "落霞", "pinyin": "luò xiá", "fr": "les nuages du couchant", "emoji": "🌅"}, {"hanzi": "孤鹜", "pinyin": "gū wù", "fr": "le canard sauvage solitaire", "emoji": "🦆"}, {"hanzi": "人杰地灵", "pinyin": "rén jié dì líng", "fr": "une terre riche en grands hommes", "emoji": "⛰️"}], [{"hanzi": "席卷天下", "pinyin": "xí juǎn tiān xià", "fr": "conquérir le monde entier", "emoji": "🗺️"}, {"hanzi": "囊括", "pinyin": "náng kuò", "fr": "englober", "emoji": "🎒"}, {"hanzi": "攻守", "pinyin": "gōng shǒu", "fr": "l'attaque et la défense", "emoji": "🛡️"}], [{"hanzi": "离骚", "pinyin": "lí sāo", "fr": "« Tristesse de la séparation »", "emoji": "📜"}, {"hanzi": "求索", "pinyin": "qiú suǒ", "fr": "chercher sans relâche", "emoji": "🔍"}, {"hanzi": "迟暮", "pinyin": "chí mù", "fr": "le soir de la vie", "emoji": "🥀"}]];
 // Révisions pour les vacances (zone C) : elles s'ajoutent à la fin du menu, après la leçon 14
@@ -959,7 +1035,7 @@ function toutLeVocab() {
   const suivant = () => {
     if (i >= cartes.length) return;
     const c = cartes[i]; c.classList.add('joue'); c.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    jouerAvecFr(liste[i], () => { c.classList.remove('joue'); i++; setTimeout(suivant, 500); });
+    jouerAvecFr(liste[i], () => { c.classList.remove('joue'); i++; setTimeout(suivant, pause(500)); });
   };
   suivant();
 }
@@ -977,7 +1053,7 @@ function tousLesMots() {
   const suivant = () => {
     if (i >= cartes.length) return;
     const c = cartes[i]; c.classList.add('joue'); c.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    jouerAvecFr(MOTS()[i], () => { c.classList.remove('joue'); i++; setTimeout(suivant, 500); });
+    jouerAvecFr(MOTS()[i], () => { c.classList.remove('joue'); i++; setTimeout(suivant, pause(500)); });
   };
   suivant();
 }
@@ -1019,12 +1095,12 @@ function parcourirMorceaux(aToi, apres) {
     cartes.forEach(x => x.classList.remove('allume-m')); c.classList.add('allume-m'); c.scrollIntoView({ behavior: 'smooth', block: 'center' });
     parler(h, 'zh', () => {
       if (!morceauxActif) return;
-      if (!aToi) { i++; setTimeout(suivant, 500); return; }
+      if (!aToi) { i++; setTimeout(suivant, pause(500)); return; }
       at.classList.add('visible');
-      setTimeout(() => { at.classList.remove('visible'); i++; if (morceauxActif) setTimeout(suivant, 300); }, (1400 + h.length * (etat.lent ? 900 : 700)) * (etat.modeAide ? 1.5 : 1));
+      setTimeout(() => { at.classList.remove('visible'); i++; if (morceauxActif) setTimeout(suivant, pause(300)); }, (1400 + h.length * (etat.lent ? 900 : 700)) * (etat.modeAide ? 1.5 : 1));
     });
   };
-  if (aToi) parler("Écoute, puis répète après moi en chinois.", 'fr', () => { if (morceauxActif) setTimeout(suivant, 200); });
+  if (aToi) parler("Écoute, puis répète après moi en chinois.", 'fr', () => { if (morceauxActif) setTimeout(suivant, pause(200)); });
   else suivant();
 }
 const ecouterMorceaux = () => parcourirMorceaux(false);
@@ -1047,14 +1123,14 @@ function rendreComptine() {
     <div class="langues"><button class="btn-langue" data-l="zh" aria-label="Écouter la comptine en chinois">🇨🇳<small>中文</small></button><button class="btn-langue" data-l="fr" aria-label="Écouter en français">🇫🇷<small>français</small></button></div></div>`;
   z.querySelectorAll('.btn-langue').forEach(b => b.onclick = e => {
     e.stopPropagation(); b.classList.add('joue'); setTimeout(() => b.classList.remove('joue'), 450);
-    if (b.dataset.l === 'zh') comptineChinois(); else { stopTout(); karaokeActif = true; enchainer(p.lignes.map(l => n => parler(l.fr, 'fr', () => karaokeActif && setTimeout(n, 250))), arreterKaraoke); }
+    if (b.dataset.l === 'zh') comptineChinois(); else { stopTout(); karaokeActif = true; enchainer(p.lignes.map(l => n => parler(l.fr, 'fr', () => karaokeActif && setTimeout(n, pause(250)))), arreterKaraoke); }
   });
 }
 // La comptine en chinois, d'un seul trait, avec les caractères qui s'allument
 function comptineChinois(fin) {
   stopTout(); const p = L().poeme; if (!p) return; karaokeActif = true;
   const lignes = [...document.querySelectorAll('#comptine-entiere .ligne-c')];
-  const pas = etat.lent ? 650 : etat.rapide ? 340 : 420;
+  const pas = etat.lent ? 650 : 420;
   enchainer(p.lignes.map((l, i) => n => {
     if (!karaokeActif) return;
     const el = lignes[i], spans = [...el.querySelectorAll('span.c')]; let k = 0;
@@ -1062,7 +1138,7 @@ function comptineChinois(fin) {
     clearInterval(karaokeTimer);
     const allumer = () => { if (k < spans.length) spans[k++].classList.add('allume'); else clearInterval(karaokeTimer); };
     allumer(); karaokeTimer = setInterval(allumer, pas);
-    jouerLigne(l, () => { clearInterval(karaokeTimer); spans.forEach(s => s.classList.add('allume')); if (karaokeActif) setTimeout(n, 150); });
+    jouerLigne(l, () => { clearInterval(karaokeTimer); spans.forEach(s => s.classList.add('allume')); if (karaokeActif) setTimeout(n, pause(150)); });
   }), () => {
     if (!karaokeActif) return;
     setTimeout(() => { document.querySelectorAll('#comptine-entiere span.allume').forEach(s => s.classList.remove('allume')); lignes.forEach(x => x.classList.remove('actif')); if (fin) fin(); else arreterKaraoke(); }, 400);
@@ -1070,7 +1146,7 @@ function comptineChinois(fin) {
 }
 function comptineEntiere(aToi) {
   const p = L().poeme; if (!p) return;
-  if (!aToi) return comptineChinois(() => enchainer(p.lignes.map(l => n => parler(l.fr, 'fr', () => karaokeActif && setTimeout(n, 250))), arreterKaraoke));
+  if (!aToi) return comptineChinois(() => enchainer(p.lignes.map(l => n => parler(l.fr, 'fr', () => karaokeActif && setTimeout(n, pause(250)))), arreterKaraoke));
   stopTout();
   parler("Écoute, puis répète après moi en chinois.", 'fr', () => setTimeout(() => comptineChinois(() => {
     const at = document.getElementById('a-toi'); at.classList.add('visible');
@@ -1106,19 +1182,19 @@ function karaokeLigne(i, fin) {
   const el = document.querySelectorAll('#liste-vers .vers')[i], spans = [...el.querySelectorAll('span.c')], ligne = L().poeme.lignes[i];
   el.classList.add('actif'); el.scrollIntoView({ behavior: 'smooth', block: 'center' });
   let k = 0; clearInterval(karaokeTimer);
-  const pas = etat.lent ? 650 : etat.rapide ? 340 : 420;
+  const pas = etat.lent ? 650 : 420;
   const allumer = () => { if (k < spans.length) spans[k++].classList.add('allume'); else clearInterval(karaokeTimer); };
   setTimeout(() => { if (!karaokeActif) return; allumer(); karaokeTimer = setInterval(allumer, pas); }, 250);
   const terminer = () => { el.classList.remove('actif'); spans.forEach(s => s.classList.remove('allume')); if (karaokeActif && fin) fin(); };
   jouerLigne(ligne, () => {
     clearInterval(karaokeTimer); spans.forEach(s => s.classList.add('allume'));
-    if (karaokeActif) setTimeout(() => parler(ligne.fr, 'fr', terminer), 300);
+    if (karaokeActif) setTimeout(() => parler(ligne.fr, 'fr', terminer), pause(300));
   });
 }
 function toutEcouter() {
   stopTout(); if (!L().poeme) return; karaokeActif = true;
   const n = L().poeme.lignes.length; let i = 0;
-  const suivant = () => { if (!karaokeActif) return; karaokeLigne(i, () => { i++; if (i < n) setTimeout(suivant, 350); else arreterKaraoke(); }); };
+  const suivant = () => { if (!karaokeActif) return; karaokeLigne(i, () => { i++; if (i < n) setTimeout(suivant, pause(350)); else arreterKaraoke(); }); };
   suivant();
 }
 function repeteApresMoi() {
@@ -1129,10 +1205,10 @@ function repeteApresMoi() {
     karaokeLigne(i, () => {
       const at = document.getElementById('a-toi'); at.classList.add('visible');
       const nb = [...lignes[i].hanzi].filter(estHanzi).length;
-      setTimeout(() => { at.classList.remove('visible'); i++; if (i < lignes.length && karaokeActif) setTimeout(suivant, 300); else arreterKaraoke(); }, 1200 + nb * (etat.lent ? 800 : 600));
+      setTimeout(() => { at.classList.remove('visible'); i++; if (i < lignes.length && karaokeActif) setTimeout(suivant, pause(300)); else arreterKaraoke(); }, 1200 + nb * (etat.lent ? 800 : 600));
     });
   };
-  parler("Écoute, puis répète après moi en chinois.", 'fr', () => { if (karaokeActif) setTimeout(suivant, 200); });
+  parler("Écoute, puis répète après moi en chinois.", 'fr', () => { if (karaokeActif) setTimeout(suivant, pause(200)); });
 }
 
 // ---------- Écrire : ordre des traits (Hanzi Writer, tracés Make Me a Hanzi) ----------
@@ -1385,7 +1461,7 @@ function rendreLimites(id) {
 }
 function lireEcrans() {
   stopTout();
-  enchainer([0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => n => parlerFr(ECRANS_LUS[i], () => setTimeout(n, 350))));
+  enchainer([0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => n => parlerFr(ECRANS_LUS[i], () => setTimeout(n, pause(350)))));
 }
 // toujours en français, même si les consignes sont en chinois
 const parlerFr = (t, fin) => { const c = etat.consignes; etat.consignes = 'fr'; parler(t, 'fr', fin); etat.consignes = c; };
@@ -1538,7 +1614,7 @@ function question(premiere) {
   const dire = () => jouer(cible);
   const consigne = t === 'panda' ? (jeu.niveau === 3 ? "Donne au dragon le bon caractère." : "Écoute, et donne au dragon le bon dessin.") : CONSIGNES[t];
   jeu.consigne = consigne;
-  if (premiere) parler(consigne, 'fr', () => setTimeout(dire, 250)); else setTimeout(dire, 500);
+  if (premiere) parler(consigne, 'fr', () => setTimeout(dire, pause(250))); else setTimeout(dire, pause(500));
 }
 function repondre(m, btn) {
   if (jeu.bloque) return;
@@ -1667,9 +1743,9 @@ function questionCache(premiere) {
     const d = hasard(debuts), extrait = lignes.slice(d, d + 2), kTrou = Math.floor(Math.random() * extrait.length);
     unite = { blocs: extrait.map(x => x.hanzi), ligneTrou: kTrou, emoji: extrait.map(x => x.emoji || '').join(' '), entier: true,
       frs: extrait.map(x => x.fr),
-      zh: f => enchainer(extrait.map(x => n => jouerLigne(x, () => setTimeout(n, 250))), f),
-      frv: f => enchainer(extrait.map(x => n => parler(x.fr, 'fr', () => setTimeout(n, 200))), f),
-      dire: f => enchainer(extrait.map(x => n => jouerLigneAvecFr(x, () => setTimeout(n, 300))), f) };
+      zh: f => enchainer(extrait.map(x => n => jouerLigne(x, () => setTimeout(n, pause(250)))), f),
+      frv: f => enchainer(extrait.map(x => n => parler(x.fr, 'fr', () => setTimeout(n, pause(200)))), f),
+      dire: f => enchainer(extrait.map(x => n => jouerLigneAvecFr(x, () => setTimeout(n, pause(300)))), f) };
   }
   const kb = unite.entier ? unite.ligneTrou : 0, chars = [...unite.blocs[kb]];
   const k = hasard(chars.map((c, j) => estHanzi(c) ? j : -1).filter(j => j >= 0)), bon = chars[k];
@@ -1703,7 +1779,7 @@ function questionCache(premiere) {
     }
   });
   jeu.consigne = "Écoute le poème. Quel caractère manque ?";
-  if (premiere) parler(jeu.consigne, 'fr', () => setTimeout(() => unite.dire(), 250)); else setTimeout(() => unite.dire(), 500);
+  if (premiere) parler(jeu.consigne, 'fr', () => setTimeout(() => unite.dire(), pause(250))); else setTimeout(() => unite.dire(), pause(500));
 }
 function direConsigne() { if (jeu.consigne && !jeu.bloque) { stopTout(); parler(jeu.consigne, 'fr'); } }
 function rejouerSon() {
@@ -1722,13 +1798,21 @@ function ficheTete(k, n, titre, consigne) {
 }
 const imgFiche = m => dessin(m.emoji || '❔').replace('class="dessin"', '');
 const piedFiche = '<div class="fiche-pied">🐲 加油！ Bravo, tu as bien travaillé !</div>';
+// Chaque leçon a ses propres exercices, toujours les mêmes d'une impression (et d'un téléphone) à l'autre :
+// le hasard part d'un numéro fixe, celui de la leçon.
 function fichesLecon() {
+  const vrai = Math.random; let g = (etat.lecon + 1) * 7919;
+  Math.random = () => { g = (g + 0x6D2B79F5) | 0; let t = Math.imul(g ^ (g >>> 15), 1 | g); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  try { return tirerFiches(); } finally { Math.random = vrai; }
+}
+function tirerFiches() {
   const tous = MOTS().filter(m => [...m.hanzi].length === 1);
-  const mots = L().revision ? melanger(tous).slice(0, 10) : tous.slice(0, 10);
+  const mots = L().revision ? differents(melanger(tous), 10) : tous.slice(0, 10); // en révision : jamais deux fois le même dessin
   const groupes = [mots.slice(0, 5), mots.slice(5, 10)].filter(g => g.length);
-  const pages = [];
+  const pages = [], rep = { mots, relier: [], entoure: [], comptine: [] }; // rep = les réponses, pour le corrigé
   const relier = (g, gauche, droite, titre, consigne) => {
     const d = melanger(g);
+    rep.relier.push({ num: pages.length + 1, titre, g, d, gauche, droite });
     pages.push((k, n) => `${ficheTete(k, n, titre, consigne)}
       <div class="relier">${g.map((m, i) => `<div class="item g">${gauche(m)}<span class="pt"></span></div><div class="item"><span class="pt"></span>${droite(d[i])}</div>`).join('')}</div>`);
   };
@@ -1738,8 +1822,12 @@ function fichesLecon() {
   groupes.forEach(g => pages.push((k, n) => `${ficheTete(k, n, "J'écris les caractères", 'Repasse sur les caractères gris, puis écris-les tout seul dans les cases vides.')}
     <div class="ecrire">${g.map(m => [0, 1].map(r => `<div class="ligne"><div class="modele">${r ? '' : `<div class="hz">${m.hanzi}</div><div class="py">${m.pinyin || ''}</div><div class="fr">${m.fr || ''}</div>`}</div>${[0, 1, 2, 3, 4, 5, 6, 7].map(j => `<div class="tzg petite${r && j < 2 ? ' clair' : ''}">${(r ? j < 2 : j < 4) ? m.hanzi : ''}</div>`).join('')}</div>`).join('')).join('')}</div>`));
   // 5-6. Entourer le bon caractère
-  groupes.forEach(g => pages.push((k, n) => `${ficheTete(k, n, 'Entoure le bon caractère', 'Regarde le dessin, puis entoure le caractère qui va avec.')}
-    <div class="entoure">${g.map(m => `<div class="q">${imgFiche(m)}<div class="opts">${melanger([m, ...differents(melanger(mots.filter(x => x !== m)), 2, [m])]).map(x => `<span class="hz">${x.hanzi}</span>`).join('')}</div></div>`).join('')}</div>`));
+  groupes.forEach(g => {
+    const qs = g.map(m => ({ m, opts: melanger([m, ...differents(melanger(mots.filter(x => x !== m)), 2, [m])]) }));
+    rep.entoure.push({ num: pages.length + 1, qs });
+    pages.push((k, n) => `${ficheTete(k, n, 'Entoure le bon caractère', 'Regarde le dessin, puis entoure le caractère qui va avec.')}
+    <div class="entoure">${qs.map(({ m, opts }) => `<div class="q">${imgFiche(m)}<div class="opts">${opts.map(x => `<span class="hz">${x.hanzi}</span>`).join('')}</div></div>`).join('')}</div>`);
+  });
   // 7-8. Pinyin, avec un parent
   groupes.forEach(g => relier(g, m => `<span class="hz">${m.hanzi}</span>`, m => `<span class="pyg">${m.pinyin}</span>`, 'Relie le caractère à son pinyin', '👪 Avec un parent : le parent lit le pinyin à voix haute, l\'enfant dit le mot et relie.'));
   // 9-10. La comptine en deux moitiés
@@ -1749,33 +1837,75 @@ function fichesLecon() {
     const moities = ls.length > 1 ? [ls.slice(0, mil), ls.slice(mil)] : [ls, ls];
     moities.forEach((lignes, h) => {
       lignes = lignes.slice(0, 6);
+      const long = Math.max(...lignes.map(l => [...l.hanzi].length)); // vers longs : écrits plus petit pour tenir sur une ligne
       const trous = lignes.map(l => hasard([...l.hanzi].map((c, j) => estHanzi(c) ? j : -1).filter(j => j >= 0)));
-      pages.push((k, n) => `${ficheTete(k, n, `La comptine (${h ? 'deuxième' : 'première'} partie) : écris le caractère qui manque`, 'Récite la comptine et écris le caractère caché dans la case.')}
-        <div class="trous">${lignes.map((l, x) => `<div class="vt">${[...l.hanzi].map((c, j) => j === trous[x] ? '<span class="tzg petite"></span>' : `<span>${c}</span>`).join('')}</div>`).join('')}</div>
+      const titre = `La comptine (${h ? 'deuxième' : 'première'} partie) : écris le caractère qui manque`;
+      rep.comptine.push({ num: pages.length + 1, titre, lignes, trous });
+      pages.push((k, n) => `${ficheTete(k, n, titre, 'Récite la comptine et écris le caractère caché dans la case.')}
+        <div class="trous${lignes.length > 4 || long > 13 ? ' serre' : ''}${long > 18 ? ' mini' : ''}">${lignes.map((l, x) => `<div class="vt">${[...l.hanzi].map((c, j) => j === trous[x] ? '<span class="tzg petite"></span>' : `<span>${c}</span>`).join('')}</div>`).join('')}</div>
         <div class="ex-titre" style="margin-top:6mm">🖍️ Dessine ce passage de la comptine</div><div class="cadre"></div>`);
     });
   }
   // 11. Colorie le bon dessin (caractère → 3 dessins)
+  const qsColorie = differents(melanger(mots), 5).map(m => ({ m, opts: melanger([m, ...differents(melanger(mots.filter(x => x !== m)), 2, [m])]) }));
+  rep.colorie = { num: pages.length + 1, qs: qsColorie };
   pages.push((k, n) => `${ficheTete(k, n, 'Colorie le bon dessin', 'Lis le caractère, puis colorie ou entoure le dessin qui va avec.')}
-    <div class="colorie">${differents(melanger(mots), 5).map(m => `<div class="q"><span class="hz">${m.hanzi}</span><div class="opts">${melanger([m, ...differents(melanger(mots.filter(x => x !== m)), 2, [m])]).map(x => imgFiche(x).replace('<img ', '<img data-contour="1" ')).join('')}</div></div>`).join('')}</div>`);
+    <div class="colorie">${qsColorie.map(({ m, opts }) => `<div class="q"><span class="hz">${m.hanzi}</span><div class="opts">${opts.map(x => imgFiche(x).replace('<img ', '<img data-contour="1" ')).join('')}</div></div>`).join('')}</div>`);
   // 12. Trouve les caractères pareils
+  const rangs = melanger(mots).slice(0, 7).map(m => { const autres = mots.filter(x => x !== m); const nb = 2 + Math.floor(Math.random() * 2);
+    return { m, ligne: melanger([...Array(nb).fill(m), ...Array(7 - nb).fill(0).map(() => hasard(autres))]) }; });
+  rep.pareils = { num: pages.length + 1, rangs };
   pages.push((k, n) => `${ficheTete(k, n, 'Trouve les caractères pareils', 'Regarde le caractère dans le rond. Entoure tous les mêmes sur la ligne.')}
-    <div class="pareils">${melanger(mots).slice(0, 7).map(m => { const autres = mots.filter(x => x !== m); const nb = 2 + Math.floor(Math.random() * 2);
-      const ligne = melanger([...Array(nb).fill(m), ...Array(7 - nb).fill(0).map(() => hasard(autres))]);
-      return `<div class="lp"><span class="rond">${m.hanzi}</span>${ligne.map(x => `<span class="hz">${x.hanzi}</span>`).join('')}</div>`; }).join('')}</div>`);
+    <div class="pareils">${rangs.map(({ m, ligne }) => `<div class="lp"><span class="rond">${m.hanzi}</span>${ligne.map(x => `<span class="hz">${x.hanzi}</span>`).join('')}</div>`).join('')}</div>`);
   // 13. Coloriage magique
   const couleurs = [['rouge', '#E25C4B'], ['bleu', '#4A86C5'], ['vert', '#5FA35F']], cibles = differents(melanger(mots), 3);
+  const cases = Array.from({ length: 36 }, () => Math.random() < 0.6 ? hasard(cibles) : hasard(mots));
+  rep.magique = { num: pages.length + 1, cases, cibles, couleurs };
   pages.push((k, n) => `${ficheTete(k, n, 'Le coloriage magique', 'Colorie chaque case de la bonne couleur. Les autres cases restent blanches.')}
     <div class="legende">${cibles.map((m, i) => `<span><span class="pastille" style="background:${couleurs[i][1]}"></span><b class="hz">${m.hanzi}</b> = ${couleurs[i][0]}</span>`).join('')}</div>
-    <div class="magique">${Array.from({ length: 36 }, () => `<span class="hz">${(Math.random() < 0.6 ? hasard(cibles) : hasard(mots)).hanzi}</span>`).join('')}</div>`);
+    <div class="magique">${cases.map(m => `<span class="hz">${m.hanzi}</span>`).join('')}</div>`);
   // 14. Écris le caractère sous le dessin
+  const dessins = melanger(mots);
+  rep.sousDessin = { num: pages.length + 1, dessins };
   pages.push((k, n) => `${ficheTete(k, n, 'Écris le caractère sous le dessin', 'Dis le mot, puis écris son caractère dans la case. Le pinyin peut t\'aider.')}
-    <div class="sousdessin">${melanger(mots).map(m => `<div class="sd">${imgFiche(m)}<div class="tzg"></div><div class="py">${m.pinyin}</div></div>`).join('')}</div>`);
+    <div class="sousdessin">${dessins.map(m => `<div class="sd">${imgFiche(m)}<div class="tzg"></div><div class="py">${m.pinyin}</div></div>`).join('')}</div>`);
   // 15. Mon petit dictionnaire
   pages.push((k, n) => `${ficheTete(k, n, 'Mon petit dictionnaire', 'Dessine ce que veut dire chaque caractère.')}
     <div class="dico">${mots.map(m => `<div class="dc"><div class="tete"><span class="hz">${m.hanzi}</span> <span class="py">${m.pinyin}</span></div><div class="zone"></div></div>`).join('')}</div>`);
-  // Version gratuite : les 5 premières fiches seulement. Les autres ne sont même pas fabriquées (rien à voir ni à imprimer).
-  return complet() ? pages : pages.slice(0, NB_FICHES_GRATUITES);
+  // Version gratuite : les 5 premières fiches et leur corrigé seulement. Les autres ne sont même pas fabriquées (rien à voir ni à imprimer).
+  const max = complet() ? pages.length : NB_FICHES_GRATUITES;
+  return { exercices: pages.slice(0, max), corriges: pagesCorrige(rep, max) };
+}
+// Corrigé pour les parents, à la fin des fiches : même tirage que les exercices, réponses en rouge,
+// avec le pinyin et la traduction pour un parent qui ne lit pas le chinois.
+const ROUGE_CORRIGE = '#D0342C';
+function pagesCorrige(rep, max) {
+  const visibles = l => l.filter(x => x.num <= max);
+  const bloc = (num, titre, contenu) => `<div class="co-bloc"><div class="co-titre"><span class="num">${num}</span><span>${titre}</span></div>${contenu}</div>`;
+  const sens = m => `<span class="co-sens"><b>${m.pinyin}</b><span>${m.fr || ''}</span></span>`;
+  const H = 13; // hauteur d'une ligne à relier, en mm
+  const relier = x => { const h = H * x.g.length;
+    return bloc(x.num, x.titre, `<div class="co-relier"><div>${x.g.map(m => `<div class="co-l">${x.gauche(m)}</div>`).join('')}</div>
+      <svg width="24mm" height="${h}mm" viewBox="0 0 24 ${h}">${x.g.map((m, i) => `<line x1="1" y1="${(i + .5) * H}" x2="23" y2="${(x.d.indexOf(m) + .5) * H}" stroke="${ROUGE_CORRIGE}" stroke-width=".7" stroke-linecap="round"/>`).join('')}</svg>
+      <div>${x.d.map(m => `<div class="co-l">${x.droite(m)}</div>`).join('')}</div></div>`); };
+  const choix = (m, opts, avant, option) => `<div class="co-q">${avant}<span class="co-opts">${opts.map(o => `<span class="co-o${o === m ? ' juste' : ''}">${option(o)}</span>`).join('')}</span></div>`;
+  const hz = m => `<span class="hz">${m.hanzi}</span>`;
+  const { colorie, pareils, magique, sousDessin } = rep;
+  const pages = [
+    `<div class="co-titre">Les mots de la leçon (${complet() ? 'pour les pages 3, 4 et 15' : 'pour les pages 3 et 4'})</div>
+      <div class="co-mots">${rep.mots.map(m => `<div class="co-mot">${imgFiche(m)}${hz(m)}${sens(m)}</div>`).join('')}</div>
+      <div class="co-deux">${visibles(rep.relier.slice(0, -rep.relier.length / 2)).map(relier).join('')}</div>`,
+    `<div class="co-deux">${visibles(rep.entoure).map(x => bloc(x.num, 'Entoure le bon caractère', x.qs.map(({ m, opts }) => choix(m, opts, imgFiche(m), hz)).join(''))).join('')}</div>
+      <div class="co-deux">${visibles(rep.relier.slice(-rep.relier.length / 2)).map(relier).join('')}</div>`,
+    ...(visibles(rep.comptine).length ? [rep.comptine.map(x => bloc(x.num, x.titre, x.lignes.map((l, i) => `<div class="co-vers"><div class="hz">${[...l.hanzi].map((c, j) => j === x.trous[i] ? `<b class="co-manque">${c}</b>` : c).join('')}</div><div class="py">${l.pinyin || ''}</div><div class="fr">${l.fr || ''}</div></div>`).join(''))).join('')] : []),
+    ...(colorie.num > max ? [] : [`<div class="co-deux">${bloc(colorie.num, 'Colorie le bon dessin', colorie.qs.map(({ m, opts }) => choix(m, opts, hz(m), imgFiche)).join(''))}
+      ${bloc(pareils.num, 'Trouve les caractères pareils', pareils.rangs.map(({ m, ligne }) => `<div class="co-pareils"><span class="co-o hz">${m.hanzi}</span>${ligne.map(x => `<span class="co-o hz${x === m ? ' juste' : ''}">${x.hanzi}</span>`).join('')}</div>`).join(''))}</div>
+      <div class="co-deux">${bloc(magique.num, 'Le coloriage magique', `<div class="co-magique">${magique.cases.map(m => { const i = magique.cibles.indexOf(m); return `<span class="hz"${i < 0 ? '' : ` style="background:${magique.couleurs[i][1]};color:#fff"`}>${m.hanzi}</span>`; }).join('')}</div>`)}
+      ${bloc(sousDessin.num, 'Écris le caractère sous le dessin', `<div class="co-dessins">${sousDessin.dessins.map(m => `<div>${imgFiche(m)}<b class="hz">${m.hanzi}</b><span class="py">${m.pinyin}</span></div>`).join('')}</div>`)}</div>`])
+  ];
+  return pages.map((p, i) => `<div class="fiche-tete"><div><h1>Corrigé pour les parents</h1><div class="sous">${L().titre || L().nom}</div><div class="sous">Corrigé ${i + 1} sur ${pages.length}</div></div>
+    <div class="nom">${dessin('🐲').replace('class="dessin"', 'class="panda"')}</div></div>
+    <p class="co-rouge">En rouge : la bonne réponse.</p>${p}`);
 }
 // Pour colorier : on transforme le dessin en couleur en simples contours noirs sur fond blanc
 const contours = {};
@@ -1806,8 +1936,9 @@ async function mettreContours() {
 }
 async function ouvrirImpression() {
   stopTout();
-  const pages = fichesLecon();
-  document.getElementById('imp-fiches').innerHTML = pages.map((f, k) => `<div class="fiche">${f(k + 1, pages.length)}${piedFiche}</div>`).join('');
+  const { exercices: pages, corriges } = fichesLecon();
+  document.getElementById('imp-fiches').innerHTML = pages.map((f, k) => `<div class="fiche">${f(k + 1, pages.length)}${piedFiche}</div>`).join('')
+    + corriges.map(c => `<div class="fiche corrige">${c}</div>`).join('');
   const im = document.getElementById('impression'); im.classList.add('visible'); im.scrollTop = 0;
   ajusterFiches(); await mettreContours(); preparerPdf();
   if (!(history.state && history.state.imp)) history.pushState({ imp: 1 }, '');
@@ -1836,7 +1967,7 @@ async function fabriquerPdf() {
     if (k) doc.addPage();
     doc.addImage(canvas.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, 210, 297);
   }
-  const nom = 'Petit-Panda-lecon-' + (etat.lecon + 1) + '-' + (L().nom || 'fiches').replace(/[^\wÀ-ÿ]+/g, '-') + '.pdf';
+  const nom = 'Dragon-Chinois-lecon-' + (etat.lecon + 1) + '-' + (L().nom || 'fiches').replace(/[^\wÀ-ÿ]+/g, '-') + '.pdf';
   return new File([doc.output('blob')], nom, { type: 'application/pdf' });
 }
 function preparerPdf() {
@@ -1928,7 +2059,7 @@ function recompense() {
   const phrases = ['Bravo ! Un nouvel autocollant pour ton album.'];
   if (grandi) phrases.push('Ton dragon a grandi !');
   if (nouveauBadge) phrases.push('Tu as gagné un nouveau badge !');
-  setTimeout(() => parler('很棒！', 'zh', () => enchainer(phrases.map(t => n => parler(t, 'fr', () => setTimeout(n, 250))))), 700);
+  setTimeout(() => parler('很棒！', 'zh', () => enchainer(phrases.map(t => n => parler(t, 'fr', () => setTimeout(n, pause(250)))))), 700);
 }
 function retourJeu() { if (jeu.parcours) { jeu.parcours = null; jeu.revueCibles = null; aller('jour'); } else aller('jeux'); }
 function fermerRecompense() { document.getElementById('recompense').classList.remove('visible'); if (jeu.parcours) { jeu.parcours = null; jeu.revueCibles = null; aller('jour'); setTimeout(direJour, 400); } else aller('jeux'); }
@@ -2091,7 +2222,7 @@ function unMot(btn) {
   jouerAvecFr(motTire);
 }
 function reecouterMot() { if (motTire) { stopTout(); jouerAvecFr(motTire); } }
-function lireJeuParents(k) { stopTout(); const g = JEUX_PARENTS[k]; enchainer([g.titre, ...g.etapes].map(t => n => parler(t, 'fr', () => setTimeout(n, 300)))); }
+function lireJeuParents(k) { stopTout(); const g = JEUX_PARENTS[k]; enchainer([g.titre, ...g.etapes].map(t => n => parler(t, 'fr', () => setTimeout(n, pause(300))))); }
 const RIEN_A_REVOIR = "Rien à réviser aujourd'hui. On passe à la suite !";
 function rendreJour() {
   const l = L(), j = journee(), aRevoir = motsARevoir();
@@ -2156,10 +2287,10 @@ function ecouteRepeteMots(mon, depart) {
     jouerAvecFr(m, () => vivant() && setTimeout(() => vivant() && jouer(m, () => {
       if (!vivant()) return;
       at.classList.add('visible');
-      setTimeout(() => { at.classList.remove('visible'); i++; setTimeout(suivant, 300); }, (etat.lent ? 2800 : 2200) * (etat.modeAide ? 1.5 : 1));
+      setTimeout(() => { at.classList.remove('visible'); i++; setTimeout(suivant, pause(300)); }, (etat.lent ? 2800 : 2200) * (etat.modeAide ? 1.5 : 1));
     }), 300));
   };
-  if (depart) suivant(); else parler(ETAPES.find(x => x.id === 'mots').voix, 'fr', () => setTimeout(suivant, 200));
+  if (depart) suivant(); else parler(ETAPES.find(x => x.id === 'mots').voix, 'fr', () => setTimeout(suivant, pause(200)));
 }
 
 // ---------- Démarrage ----------
@@ -2218,7 +2349,7 @@ document.getElementById('maj-appli').onclick = async () => {
 };
 // Nouvelle version en ligne ? On compare avec version.txt sur internet (sans internet : rien ne s'affiche).
 // ⚠️ À chaque envoi : mettre la même date ici, dans #version-appli et dans version.txt
-const VERSION_APPLI = '28/12, 12h30';
+const VERSION_APPLI = '28/12, 19h45';
 function verifierVersion() {
   if (!navigator.onLine) return;
   fetch('version.txt?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.text() : null).then(t => {
