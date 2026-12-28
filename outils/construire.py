@@ -41,6 +41,10 @@ def textes(lecons, html):
     for s in ['Bravo ! Un nouvel autocollant pour ton album.', 'Ton dragon a grandi !', 'Tu as gagné un nouveau badge !',
               "Oups ! La bonne réponse, c'est :", 'Donne au dragon le bon caractère.', 'Écoute, et donne au dragon le bon dessin.']:
         t.add(('fr', s))
+    return t | textes_lecons(lecons)
+
+def textes_lecons(lecons):
+    t = set()
     for l in lecons:
         for m in l['mots'] + l.get('vocab', []):
             t.add(('zh', m['hanzi'])); t.add(('fr', m['fr']))
@@ -199,12 +203,21 @@ def main():
     html = remplace(r'^const IMAGES = .*$', 'const IMAGES = new Set(' + json.dumps(images) + ');')
     open(p, 'w', encoding='utf-8').write(html)
     fichiers = ['./', 'index.html', 'manifest.json', 'icone-192.png', 'icone-512.png', 'traits/hanzi-writer.min.js', 'traits/donnees.js', 'impression/html2canvas.min.js', 'impression/jspdf.umd.min.js', 'langues/langues.js'] + [f'langues/{x}.js' for x in ('en', 'es', 'pt', 'ar', 'zh', 'ja')] + \
-               [f'sons/{s}.mp3' for s in sons] + [f'images/{i}.webp' for i in images]
-    h = hashlib.sha1()
+               [f'images/{i}.webp' for i in images]
+    # Les sons ne sont pas dans la liste de départ (il y en a des milliers) : le téléphone prend ceux du niveau en cours
+    presents = set(sons)
+    def cles(t): return sorted({cle_son(x, lang) for lang, x in t} & presents)
+    niveaux = {n: cles(textes_lecons([l for l in lecons if l.get('hsk', 1) == n]))
+               for n in sorted({l.get('hsk', 1) for l in lecons})}
+    niveaux[0] = cles(textes([], html))
+    version_sons = re.search(r'^const VERSION_SONS = (\d+);', html, re.M).group(1)
+    modele = open(os.path.join(ICI, 'outils', 'sw-modele.js'), encoding='utf-8').read()
+    h = hashlib.sha1(modele.encode('utf-8'))
     for f in fichiers[1:]:
         h.update(open(os.path.join(ICI, f), 'rb').read())
-    modele = open(os.path.join(ICI, 'outils', 'sw-modele.js'), encoding='utf-8').read()
+    h.update(json.dumps(niveaux, sort_keys=True).encode())
     sw = modele.replace('__VERSION__', 'dragon-' + h.hexdigest()[:10]).replace('__FICHIERS__', json.dumps(fichiers))
+    sw = sw.replace('__VERSION_SONS__', version_sons).replace('__SONS_NIVEAUX__', json.dumps(niveaux, sort_keys=True))
     open(os.path.join(ICI, 'sw.js'), 'w', encoding='utf-8').write(sw)
     v = re.search(r'id="version-appli">Version du ([^<]+)<', html).group(1).strip()
     open(os.path.join(ICI, 'version.txt'), 'w', encoding='utf-8').write(v + '\n')
