@@ -201,9 +201,12 @@ def main():
     ecrire_traits(lecons)
     html = remplace(r'^const SONS = .*$', 'const SONS = new Set(' + json.dumps(sons) + ');')
     html = remplace(r'^const IMAGES = .*$', 'const IMAGES = new Set(' + json.dumps(images) + ');')
+    # Dessins aquarelle des mots : images/mots/<code du mot>.webp (nom = codes Unicode du mot, ex. 4e1c pour 东)
+    mots = sorted(f[:-5] for f in os.listdir(os.path.join(ICI, 'images', 'mots')) if f.endswith('.webp'))
+    html = remplace(r'^const AQUARELLES = .*$', 'const AQUARELLES = new Set(' + json.dumps(mots) + ');')
     open(p, 'w', encoding='utf-8').write(html)
     fichiers = ['./', 'index.html', 'manifest.json', 'icone-192.png', 'icone-512.png', 'traits/hanzi-writer.min.js', 'traits/donnees.js', 'impression/html2canvas.min.js', 'impression/jspdf.umd.min.js', 'langues/langues.js'] + [f'langues/{x}.js' for x in ('en', 'es', 'pt', 'ar', 'zh', 'ja')] + \
-               [f'images/{i}.webp' for i in images]
+               [f'images/{i}.webp' for i in images] + [f'images/mots/{i}.webp' for i in mots]
     # Les sons ne sont pas dans la liste de départ (il y en a des milliers) : le téléphone prend ceux du niveau en cours
     presents = set(sons)
     def cles(t): return sorted({cle_son(x, lang) for lang, x in t} & presents)
