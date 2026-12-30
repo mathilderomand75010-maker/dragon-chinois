@@ -195,5 +195,6 @@ Tous les auteurs sont morts il y a plus de 200 ans (le plus récent, Yuan Mei, e
 
 ## Autres éléments
 - Dessins : Fluent Emoji 3D de Microsoft, licence MIT (usage commercial permis).
+- Dessins aquarelle des mots du HSK 1, leçons 1 à 7 (images/mots/) : découpés dans la planche « hsk1-apercu-1 » fournie par le propriétaire de l'appli. Outil de création et conditions d'utilisation à confirmer avant la vente.
 - Ordre des traits : hanzi-writer (MIT) et Make Me a Hanzi / hanzi-writer-data (Arphic Public License, usage commercial permis, garder le fichier de licence).
 - Voix : Microsoft Azure (Xiaoxiao, Vivienne), sons fabriqués avec le compte Azure de l'autrice ; les conditions Azure permettent de les utiliser dans une appli.
